@@ -22,8 +22,8 @@
   {
     "nom": "H1 lot 1 - Intégrité : ce qui est benché est ce qui est servi",
     "statut": "termine",
-    "horizon": "Livré et mergé le 16/07 (6 PRs, gates verts, juge groundedness 0.951 hors artefact vs baseline 0.945)",
-    "resume": "Règles de citation portées dans le prompt réellement servi (verrouillé CI), vérification déterministe de chaque chiffre contre sa source citée (0 LLM, 0 coût), bench en conditions de serving, guardrails dormants statués, modèles pinnés avec empreinte de traçabilité par réponse, serveur multi-workers débloqué. 6 PRs, toutes auditées. Mergé sur main (b1be983). Mise en prod : en attente du go Matteo (déploiement de code nouveau).",
+    "horizon": "EN PROD depuis le 16/07 après-midi (déploiement validé par fingerprints + batterie 6 questions)",
+    "resume": "Règles de citation portées dans le prompt réellement servi (verrouillé CI), vérification déterministe de chaque chiffre contre sa source citée (0 LLM, 0 coût), bench en conditions de serving, guardrails dormants statués, modèles pinnés avec empreinte de traçabilité par réponse, serveur multi-workers débloqué. 6 PRs, toutes auditées. Mergé sur main (b1be983). Déployé en prod le 16/07 : règles de citation et vérification des chiffres actives pour les vrais utilisateurs, multi-tour passé de blocage sec à dégradation honnête, latences 4.7-6.3s sur la batterie.",
     "liens": [
       {
         "label": "PRs #168 à #173",
@@ -72,5 +72,11 @@
     "statut": "termine",
     "horizon": "V1 en ligne le 16/07",
     "resume": "Source de référence partagée Matteo / Ella / Jarvis : vision, décisions, chantiers, activité, noms. Contenu versionné dans le repo orientai-hq, mis à jour par Jarvis à chaque décision et chaque étape. Évolution possible : data room investisseurs."
+  },
+  {
+    "nom": "Fiabiliser ou remplacer l'hébergement backend (Railway)",
+    "statut": "attente",
+    "horizon": "Backlog, à instruire à froid",
+    "resume": "Agacement fondateur acté le 16/07 : échecs de deploy récurrents, env PR parasites, incidents passés (502, volume). Chantier d'instruction : diagnostiquer les causes, comparer les options (Railway durci, alternative EU type Scaleway/OVH cohérente souveraineté), sans urgence tant que le canary veille."
   }
 ]

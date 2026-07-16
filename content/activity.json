@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-07-16T08:46:24Z",
+ "genere_le": "2026-07-16T11:55:15Z",
  "prs": [
   {
    "mergedAt": null,
@@ -32,6 +32,14 @@
    "title": "docs(animation): 3 directions design animation page discussion [WIP for Matteo review]",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/34",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-07-16T11:41:59Z",
+   "number": 174,
+   "state": "MERGED",
+   "title": "Script de deploiement lot 1 prod (defensif, validation par fingerprint)",
+   "url": "https://github.com/matjussu/OrientAI/pull/174",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-07-16T08:43:02Z",
@@ -247,14 +255,6 @@
    "state": "MERGED",
    "title": "feat(rag): flag ORIENTIA_DENSE_SIGLE default-OFF — neutralise le sigle dense parké (option A, ordre 0825)",
    "url": "https://github.com/matjussu/OrientAI/pull/150",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-06-12T07:26:41Z",
-   "number": 149,
-   "state": "MERGED",
-   "title": "test(eval): CI minimale golden 50q — gate non-régression retrieval (ordre 0825 Phase 4)",
-   "url": "https://github.com/matjussu/OrientAI/pull/149",
    "repo": "OrientAI"
   },
   {
