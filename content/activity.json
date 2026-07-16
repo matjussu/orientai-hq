@@ -1,54 +1,6 @@
 {
- "genere_le": "2026-07-16T08:34:20Z",
+ "genere_le": "2026-07-16T08:46:24Z",
  "prs": [
-  {
-   "mergedAt": null,
-   "number": 173,
-   "state": "OPEN",
-   "title": "H1 lot 1.6 : answer() pur via RequestTrace (fin des last_* serves) + multi-workers uvicorn valide",
-   "url": "https://github.com/matjussu/OrientAI/pull/173",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": null,
-   "number": 172,
-   "state": "OPEN",
-   "title": "H1 lot 1.5 : pin des versions modeles (fin des -latest) + fingerprint de provenance par reponse",
-   "url": "https://github.com/matjussu/OrientAI/pull/172",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": null,
-   "number": 171,
-   "state": "OPEN",
-   "title": "H1 lot 1.4 : statue les guardrails dormants (fact_checker, fetch_stat, retry-with-hint)",
-   "url": "https://github.com/matjussu/OrientAI/pull/171",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": null,
-   "number": 170,
-   "state": "OPEN",
-   "title": "H1 lot 1.3 : bench golden en conditions de serving (answer_stream + temp 0.3)",
-   "url": "https://github.com/matjussu/OrientAI/pull/170",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": null,
-   "number": 169,
-   "state": "OPEN",
-   "title": "H1 lot 1.2 : verification deterministe chiffre-vs-source-citee (validator + chemin stream)",
-   "url": "https://github.com/matjussu/OrientAI/pull/169",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": null,
-   "number": 168,
-   "state": "OPEN",
-   "title": "H1 lot 1.1 : porte R8 (alternative cadree) + R9 (citation entrelacee) dans le prompt servi, gate CI d'inclusion, mesure avant/apres",
-   "url": "https://github.com/matjussu/OrientAI/pull/168",
-   "repo": "OrientAI"
-  },
   {
    "mergedAt": null,
    "number": 155,
@@ -80,6 +32,54 @@
    "title": "docs(animation): 3 directions design animation page discussion [WIP for Matteo review]",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/34",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-07-16T08:43:02Z",
+   "number": 173,
+   "state": "MERGED",
+   "title": "H1 lot 1.6 : answer() pur via RequestTrace (fin des last_* serves) + multi-workers uvicorn valide",
+   "url": "https://github.com/matjussu/OrientAI/pull/173",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-07-16T08:40:05Z",
+   "number": 172,
+   "state": "MERGED",
+   "title": "H1 lot 1.5 : pin des versions modeles (fin des -latest) + fingerprint de provenance par reponse",
+   "url": "https://github.com/matjussu/OrientAI/pull/172",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-07-16T08:39:53Z",
+   "number": 171,
+   "state": "MERGED",
+   "title": "H1 lot 1.4 : statue les guardrails dormants (fact_checker, fetch_stat, retry-with-hint)",
+   "url": "https://github.com/matjussu/OrientAI/pull/171",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-07-16T08:39:41Z",
+   "number": 170,
+   "state": "MERGED",
+   "title": "H1 lot 1.3 : bench golden en conditions de serving (answer_stream + temp 0.3)",
+   "url": "https://github.com/matjussu/OrientAI/pull/170",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-07-16T08:39:29Z",
+   "number": 169,
+   "state": "MERGED",
+   "title": "H1 lot 1.2 : verification deterministe chiffre-vs-source-citee (validator + chemin stream)",
+   "url": "https://github.com/matjussu/OrientAI/pull/169",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-07-16T08:39:06Z",
+   "number": 168,
+   "state": "MERGED",
+   "title": "H1 lot 1.1 : porte R8 (alternative cadree) + R9 (citation entrelacee) dans le prompt servi, gate CI d'inclusion, mesure avant/apres",
+   "url": "https://github.com/matjussu/OrientAI/pull/168",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-07-15T13:40:13Z",
