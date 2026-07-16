@@ -35,7 +35,7 @@
     "nom": "H1 lot 2 - Retrieval anti-refus (priorité fondateur)",
     "statut": "en_cours",
     "horizon": "Démarré le 16/07 (go Jarvis post-rafale)",
-    "resume": "Répondre à plus de questions sans perdre la véracité : set de pertinence labellisé par agents, fix racine de la verbalisation des fiches annexes puis simplification des 6 index, fix du routing salaire, multi-tour fiable (réécriture standalone conditionnelle), évaluation d'un reranker. Cible chiffrée : baisse nette des refus sur le banc 497 questions à groundedness constante."
+    "resume": "Répondre à plus de questions sans perdre la véracité : set de pertinence labellisé par agents, fix racine de la verbalisation des fiches annexes puis simplification des 6 index, fix du routing salaire, multi-tour fiable (réécriture standalone conditionnelle), évaluation d'un reranker. Cible chiffrée : baisse nette des refus sur le banc 497 questions à groundedness constante. Extension 16/07 (session utilisateur 8 questions) : données coûts de scolarité, fiches concept génériques (BUT vs BTS, PASS), géo confirmée priorité 1 (le récit Nantes comparé à Draguignan/Paris est le seul raté de la session)."
   },
   {
     "nom": "H1 lot 3 - Socle mémoire de trajectoire",
