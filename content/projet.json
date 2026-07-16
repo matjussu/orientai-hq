@@ -1,0 +1,19 @@
+{
+  "phase": "H1 - produit montrable (lot 1 intégrité livré, lot 2 retrieval à venir)",
+  "jalon_central": "Produit renommé, refait, de vraie qualité = ticket d'entrée pour la levée. Avant cela : premier client payant visé sous 12 mois (institutions).",
+  "maj": "2026-07-16",
+  "metriques": [
+    { "label": "Groundedness (réponses affirmatives)", "valeur": "0.945", "note": "banc gelé 497 questions, re-gel 12/06" },
+    { "label": "Hallucinations chiffrées", "valeur": "6 / 497", "note": "était 78 au premier passage de juin" },
+    { "label": "Refus + alternatives faibles", "valeur": "~214 / 497", "note": "cible du lot 2 : baisse nette sans perdre la véracité" },
+    { "label": "Latence", "valeur": "p50 5.7 s / p95 11.4 s", "note": "multi-workers débloqué au lot 1.6, activation ops à venir" },
+    { "label": "Coût par réponse", "valeur": "0,0025 EUR", "note": "~90 EUR/mois à 1 000 réponses/jour : jamais le problème" },
+    { "label": "Canary prod", "valeur": "NON ARMÉ", "note": "secret GitHub ORIENTIA_API_KEY à poser (Matteo)" }
+  ],
+  "attentes": [
+    { "qui": "Matteo", "quoi": "Poser le secret GitHub ORIENTIA_API_KEY (armer le canary prod)" },
+    { "qui": "Matteo + Ella", "quoi": "Présélectionner 3 noms dans la shortlist, puis antériorité INPI manuelle" },
+    { "qui": "Matteo", "quoi": "Trancher le gratuit individuel (option A ou C, tendance C)" },
+    { "qui": "Matteo", "quoi": "Présenter la vision à Ella et remonter ses retours" }
+  ]
+}

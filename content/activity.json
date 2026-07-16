@@ -1,0 +1,405 @@
+{
+ "genere_le": "2026-07-16T08:34:20Z",
+ "prs": [
+  {
+   "mergedAt": null,
+   "number": 173,
+   "state": "OPEN",
+   "title": "H1 lot 1.6 : answer() pur via RequestTrace (fin des last_* serves) + multi-workers uvicorn valide",
+   "url": "https://github.com/matjussu/OrientAI/pull/173",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": null,
+   "number": 172,
+   "state": "OPEN",
+   "title": "H1 lot 1.5 : pin des versions modeles (fin des -latest) + fingerprint de provenance par reponse",
+   "url": "https://github.com/matjussu/OrientAI/pull/172",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": null,
+   "number": 171,
+   "state": "OPEN",
+   "title": "H1 lot 1.4 : statue les guardrails dormants (fact_checker, fetch_stat, retry-with-hint)",
+   "url": "https://github.com/matjussu/OrientAI/pull/171",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": null,
+   "number": 170,
+   "state": "OPEN",
+   "title": "H1 lot 1.3 : bench golden en conditions de serving (answer_stream + temp 0.3)",
+   "url": "https://github.com/matjussu/OrientAI/pull/170",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": null,
+   "number": 169,
+   "state": "OPEN",
+   "title": "H1 lot 1.2 : verification deterministe chiffre-vs-source-citee (validator + chemin stream)",
+   "url": "https://github.com/matjussu/OrientAI/pull/169",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": null,
+   "number": 168,
+   "state": "OPEN",
+   "title": "H1 lot 1.1 : porte R8 (alternative cadree) + R9 (citation entrelacee) dans le prompt servi, gate CI d'inclusion, mesure avant/apres",
+   "url": "https://github.com/matjussu/OrientAI/pull/168",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": null,
+   "number": 155,
+   "state": "CLOSED",
+   "title": "fix(factcard): attribution + labellisation salaire insertion_pro (sourçage R6-R9)",
+   "url": "https://github.com/matjussu/OrientAI/pull/155",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": null,
+   "number": 154,
+   "state": "OPEN",
+   "title": "chore(deploy): revert Option C -> approche volume (ordre 1535)",
+   "url": "https://github.com/matjussu/OrientAI/pull/154",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": null,
+   "number": 35,
+   "state": "OPEN",
+   "title": "docs(audit): audit mobile UX/UI bundle — 19 screenshots + 11 findings [WIP for Matteo review]",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/35",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": null,
+   "number": 34,
+   "state": "OPEN",
+   "title": "docs(animation): 3 directions design animation page discussion [WIP for Matteo review]",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/34",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-07-15T13:40:13Z",
+   "number": 167,
+   "state": "MERGED",
+   "title": "docs: versionne CLAUDE.md et LLM_Final.md (fin du local-only)",
+   "url": "https://github.com/matjussu/OrientAI/pull/167",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-07-15T13:35:39Z",
+   "number": 51,
+   "state": "MERGED",
+   "title": "H0 quick wins confiance : encart crise, seuil faithfulness, consentement resume, seed aligne",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/51",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-07-15T13:30:23Z",
+   "number": 166,
+   "state": "MERGED",
+   "title": "H0 rallumer et securiser : hygiene working tree, CI golden + canary prod, fix 3018 detresse",
+   "url": "https://github.com/matjussu/OrientAI/pull/166",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-06-20T08:02:56Z",
+   "number": 50,
+   "state": "MERGED",
+   "title": "feat(home): encadré prototype + bouton Nous contacter (état vide) + ancre #contact",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/50",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-06-19T14:54:17Z",
+   "number": 49,
+   "state": "MERGED",
+   "title": "fix(dossier-agc-2026): bloc contacts + fact-check + footnotes 5->7 (QR VivaTech)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/49",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-06-16T17:25:36Z",
+   "number": 165,
+   "state": "MERGED",
+   "title": "fix(narrative): chemin concret 13-17 items plats -> formations groupées (_parse_pistes)",
+   "url": "https://github.com/matjussu/OrientAI/pull/165",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-06-16T16:27:23Z",
+   "number": 164,
+   "state": "MERGED",
+   "title": "feat(narrative): émet l'event structured sur /answer/stream (câblage récit live)",
+   "url": "https://github.com/matjussu/OrientAI/pull/164",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-06-16T16:25:26Z",
+   "number": 48,
+   "state": "MERGED",
+   "title": "feat(recit): câble l'event structured live (rendu riche chat = preview /recit)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/48",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-06-15T09:04:51Z",
+   "number": 163,
+   "state": "MERGED",
+   "title": "feat(narrative): forme adaptative du mode récit - formats routés + sortie typée (ordre 1926)",
+   "url": "https://github.com/matjussu/OrientAI/pull/163",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-06-15T08:58:46Z",
+   "number": 47,
+   "state": "MERGED",
+   "title": "feat(recit): rendu visuel mode récit + itération 1 (formats, liens réels, trajectoire parcours)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/47",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-06-14T16:42:51Z",
+   "number": 162,
+   "state": "MERGED",
+   "title": "Deploy: migration volume Railway (artefacts hors image, fail-fast load)",
+   "url": "https://github.com/matjussu/OrientAI/pull/162",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-06-14T13:13:17Z",
+   "number": 161,
+   "state": "MERGED",
+   "title": "Data fills phase 1a : typage + RNCP + lycée pro insertion + onisep niveau + ROME fact_card",
+   "url": "https://github.com/matjussu/OrientAI/pull/161",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-06-13T21:27:12Z",
+   "number": 160,
+   "state": "MERGED",
+   "title": "fix(api): cap history content 3000 -> 9000 (débloque multi-tour récit)",
+   "url": "https://github.com/matjussu/OrientAI/pull/160",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-06-13T20:25:27Z",
+   "number": 159,
+   "state": "MERGED",
+   "title": "feat(narrative): R2 multi-tour A+B — accumulation profil (stacked sur #158)",
+   "url": "https://github.com/matjussu/OrientAI/pull/159",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-06-13T20:23:37Z",
+   "number": 158,
+   "state": "MERGED",
+   "title": "feat(narrative): mode récit conseiller (R1 1a-1e) — flag-gated, dormant",
+   "url": "https://github.com/matjussu/OrientAI/pull/158",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-06-13T20:23:11Z",
+   "number": 157,
+   "state": "MERGED",
+   "title": "fix(scope): filet déterministe détresse vitale indirecte (R07)",
+   "url": "https://github.com/matjussu/OrientAI/pull/157",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-06-13T13:51:53Z",
+   "number": 156,
+   "state": "MERGED",
+   "title": "fix(factcard): attribution + labellisation salaire insertion_pro (sourçage R6-R9)",
+   "url": "https://github.com/matjussu/OrientAI/pull/156",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-06-12T19:31:46Z",
+   "number": 153,
+   "state": "MERGED",
+   "title": "chore(deploy): Option C — index+quads dans l'image, abandon volume (ordre 1535)",
+   "url": "https://github.com/matjussu/OrientAI/pull/153",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-06-12T13:41:43Z",
+   "number": 152,
+   "state": "MERGED",
+   "title": "chore(deploy): Dockerfile embarque le corpus 52040 (alignement prod Railway, ordre 1535)",
+   "url": "https://github.com/matjussu/OrientAI/pull/152",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-06-12T09:36:54Z",
+   "number": 151,
+   "state": "MERGED",
+   "title": "docs(eval): verdict re-gel 0825 + scripts re-gel/ciblage (clôture ordre 0825)",
+   "url": "https://github.com/matjussu/OrientAI/pull/151",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-06-12T08:04:37Z",
+   "number": 150,
+   "state": "MERGED",
+   "title": "feat(rag): flag ORIENTIA_DENSE_SIGLE default-OFF — neutralise le sigle dense parké (option A, ordre 0825)",
+   "url": "https://github.com/matjussu/OrientAI/pull/150",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-06-12T07:26:41Z",
+   "number": 149,
+   "state": "MERGED",
+   "title": "test(eval): CI minimale golden 50q — gate non-régression retrieval (ordre 0825 Phase 4)",
+   "url": "https://github.com/matjussu/OrientAI/pull/149",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-05-25T12:47:14Z",
+   "number": 46,
+   "state": "MERGED",
+   "title": "feat(onboarding-gate): exempt /ai-grand-challenge-2026 (public deep link)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/46",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-05-14T19:32:13Z",
+   "number": 45,
+   "state": "MERGED",
+   "title": "feat(dossier): relocate §1 enriched paragraph to Résumé Exécutif",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/45",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-05-14T19:30:44Z",
+   "number": 44,
+   "state": "MERGED",
+   "title": "fix(favicon): add explicit metadata.icons + favicon.ico fallback",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/44",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-05-14T19:14:47Z",
+   "number": 43,
+   "state": "MERGED",
+   "title": "feat(dossier): refonte texte Section 2 Proposition + footer + §psy/conseillers",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/43",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-05-14T19:07:06Z",
+   "number": 42,
+   "state": "MERGED",
+   "title": "feat(favicon): replace Vercel default with OrientAI logo",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/42",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-05-14T19:06:52Z",
+   "number": 41,
+   "state": "MERGED",
+   "title": "fix(starter-questions): replace first lyceen question with CROUS Lyon logement",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/41",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-05-14T17:31:20Z",
+   "number": 40,
+   "state": "MERGED",
+   "title": "fix(app-shell): block mobile horizontal scroll on / + /rendez-vous",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/40",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-05-14T16:48:34Z",
+   "number": 39,
+   "state": "MERGED",
+   "title": "fix(page-dossier): V2 corrections post-merge (modifs #1+#2+#3)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/39",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-05-14T15:52:24Z",
+   "number": 38,
+   "state": "MERGED",
+   "title": "feat(dossier): page /ai-grand-challenge-2026 + sidebar Concours item [for Matteo review]",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/38",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-05-14T15:52:18Z",
+   "number": 37,
+   "state": "MERGED",
+   "title": "feat(animation): implement D3 \"Premium & Distinctif\" on page discussion [for Matteo review]",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/37",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-05-14T15:31:22Z",
+   "number": 36,
+   "state": "MERGED",
+   "title": "fix(mobile): hero text responsive escalier (closes MEDIUM-1 audit mobile)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/36",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-05-13T23:13:01Z",
+   "number": 33,
+   "state": "MERGED",
+   "title": "feat(p2-v2): re-apply bundle SSE wiring post backend Railway fix",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/33",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-05-13T22:55:35Z",
+   "number": 32,
+   "state": "MERGED",
+   "title": "chore(test): refresh EmptyState.test.tsx hints post-PR-#23",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/32",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-05-13T22:32:24Z",
+   "number": 31,
+   "state": "MERGED",
+   "title": "[WIP] feat(p2): bundle SSE wiring + AbortController + Stop button + nav cleanup (étapes 1-5)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/31",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-05-13T21:21:05Z",
+   "number": 29,
+   "state": "MERGED",
+   "title": "fix(orientia-client): propagate 422 validation + 504 timeout distinctly",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/29",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-05-13T21:01:52Z",
+   "number": 30,
+   "state": "MERGED",
+   "title": "fix(config): next.config.ts Next 16 hardening (CSP + HSTS + Permissions-Policy + optim)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/30",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-05-13T20:46:14Z",
+   "number": 28,
+   "state": "MERGED",
+   "title": "test(client): 5 Vitest cases for orientia-client.ts + 2 todo cross-issue",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/28",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-05-13T20:42:39Z",
+   "number": 27,
+   "state": "MERGED",
+   "title": "chore(a11y): log axe baseline validation post PRs #23-26",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/27",
+   "repo": "OrientAI_Platform"
+  }
+ ]
+}

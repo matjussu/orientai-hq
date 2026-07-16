@@ -1,0 +1,93 @@
+[
+  {
+    "date": "2026-07-16",
+    "titre": "QG projet : site interne comme source de référence partagée",
+    "statut": "acte",
+    "qui": "Matteo (proposition Jarvis)",
+    "pourquoi": "Garder une trace visuelle et à jour des décisions, chantiers et PRs pour les trois. Contenu structuré versionné dans le repo orientai-hq = source canonique, le vault Jarvis pointe dessus. Construit par Jarvis sur demande explicite."
+  },
+  {
+    "date": "2026-07-16",
+    "titre": "Nom : option B (marque évocatrice) en français",
+    "statut": "acte",
+    "qui": "Matteo",
+    "pourquoi": "Argument souveraineté assumé, marché France d'abord. Pas de descriptif plat ni de suffixe AI qui vieillit mal. Shortlist de 16 candidats vérifiés livrée (voir page Noms), choix final Matteo + Ella."
+  },
+  {
+    "date": "2026-07-16",
+    "titre": "Reconversion adulte : phase 1.5",
+    "statut": "acte",
+    "qui": "Matteo (100% d'accord avec la proposition)",
+    "pourquoi": "Le modèle répond à toutes les questions reconversion sans brider (le corpus couvre déjà ROME et France Travail), mais la marque, la DA et le marketing ciblent les jeunes d'abord. Missions locales = cible commerciale opportuniste. Ouverture pleine adultes = chantier de marque phase 2."
+  },
+  {
+    "date": "2026-07-16",
+    "titre": "Gratuit individuel hors académie : option A ou C",
+    "statut": "ouvert",
+    "qui": "Matteo (tendance C, non tranché)",
+    "pourquoi": "Le freemium (option B) est exclu des deux côtés : friction et signal social contraire à la mission. Reste à choisir entre gratuit total (A) et gratuit avec features avancées réservées aux académies clientes (C). Ne bloque rien à court terme."
+  },
+  {
+    "date": "2026-07-15",
+    "titre": "Direction startup : infrastructure de confiance institutionnelle",
+    "statut": "acte",
+    "qui": "Matteo (interview vision)",
+    "pourquoi": "Le B2C massif face à la plateforme gratuite de l'État (Avenir(s), 5M d'élèves) est perdu d'avance et on veut rester gratuit pour les jeunes. Cible de fond : les académies (licences). Nuance actée : viser en parallèle un acheteur agile (région, mission locale, écoles privées) pour le premier client payant sous 12 mois."
+  },
+  {
+    "date": "2026-07-15",
+    "titre": "Privacy-first strict côté institutions",
+    "statut": "acte",
+    "qui": "Position Jarvis adoptée (avis Matteo non tranché au départ)",
+    "pourquoi": "L'établissement ne voit jamais les conversations ni rien d'individuel : stats de cohorte anonymisées uniquement. Partage individuel seulement à l'initiative de l'élève (mécanisme de consentement livré le 15/07). Pas d'alertes nominatives : la surveillance tuerait la confiance qui fait la valeur du produit, et alourdirait la case AI Act. Argument commercial : surveillance zéro by design."
+  },
+  {
+    "date": "2026-07-15",
+    "titre": "Réduire les refus par le retrieval, pas par l'assouplissement des garde-fous",
+    "statut": "acte",
+    "qui": "Matteo (interview) + audit technique convergents",
+    "pourquoi": "4 réponses sur 10 en refus ou réorientation n'est pas une fierté, mais le système ne ment pas : il ne trouve pas. Le chantier est la couverture de données et le retrieval (lot 2 de H1), jamais la baisse des exigences de véracité."
+  },
+  {
+    "date": "2026-07-15",
+    "titre": "Relais humain central : le Doctolib de l'orientation",
+    "statut": "acte",
+    "qui": "Matteo (interview)",
+    "pourquoi": "L'accès ultra simple à un conseiller d'orientation est un des points les plus forts de la plateforme. S'y ajoute un dashboard dédié aux conseillers (gestion des rendez-vous, suivi des jeunes aidés, veille du domaine) : troisième surface produit avec l'élève et l'institution."
+  },
+  {
+    "date": "2026-07-15",
+    "titre": "Souveraineté maximale, pragmatisme au cas par cas",
+    "statut": "acte",
+    "qui": "Matteo (interview)",
+    "pourquoi": "100% Mistral/EU reste un argument commercial et d'identité. Une brique vraiment non sensible peut se discuter pour un gain réel, jamais par défaut. Conséquence assumée : on ne vend jamais l'intelligence brute (écart mesuré vs frontier), on vend l'architecture, la confiance et la conformité."
+  },
+  {
+    "date": "2026-07-15",
+    "titre": "Zéro dépense one-shot avant les premiers revenus",
+    "statut": "acte",
+    "qui": "Matteo (interview)",
+    "pourquoi": "Pas de fine-tuning payé ni de labelling payé tant que la boîte ne gagne rien. La roadmap technique doit être du travail d'agents. Seule exception actée : un re-embed unique du corpus (~5-10 EUR) au lot 2, signalé avant exécution."
+  },
+  {
+    "date": "2026-07-15",
+    "titre": "Versionner les docs canoniques du repo IA",
+    "statut": "acte",
+    "qui": "Matteo (reco Jarvis)",
+    "pourquoi": "CLAUDE.md et LLM_Final.md étaient gitignorés depuis le concours et avaient dérivé de 2 mois (47k fiches affichées contre 52 040 réelles), ce qui a failli fausser l'audit. Un doc non versionné dérive en silence. Mergé le 15/07 (PR #167)."
+  },
+  {
+    "date": "2026-07-15",
+    "titre": "Thèse produit : le conseiller de trajectoire",
+    "statut": "acte",
+    "qui": "Proposition Jarvis validée par l'interview Matteo",
+    "pourquoi": "L'orientation est un parcours de 9 à 24 mois, pas une question isolée. Différenciation défendable : mémoire longitudinale du parcours (comptes persistants, RGPD mineurs, EduConnect à explorer), fidélité par construction, relances liées aux échéances, et la donnée d'outcomes que personne d'autre ne possède."
+  },
+  {
+    "date": "2026-04-28",
+    "titre": "Pivot historique : conseiller conversationnel, pas Q&A documentaire",
+    "statut": "acte",
+    "qui": "Équipe (époque concours)",
+    "pourquoi": "Sur le factuel pur contre les frontier models + RAG sur les mêmes bases publiques, on ne gagne jamais. La différenciation passe par la posture conseiller et l'architecture. Ce constat de 2026 reste le socle de toute la stratégie modèle."
+  }
+]

@@ -1,0 +1,45 @@
+[
+  {
+    "titre": "Le but",
+    "paragraphes": [
+      "Succès à 12 mois, priorité numéro 1 : un premier client payant. Une levée serait excellente, espérée avant 12 mois, mais le client prime : c'est lui qui prouve que le business est lancé et le produit fini.",
+      "Chemin vers la grosse boîte : une infrastructure de confiance vendue aux institutions, pas un B2C massif. Cible de fond : les académies, qui paient des licences, proposent la solution aux élèves et font le lien avec les conseillers d'orientation. En parallèle, un acheteur agile (région, mission locale, réseau d'écoles privées) pour le premier revenu, car les cycles de vente de l'Éducation nationale sont longs.",
+      "Équipe : Matteo, cofondateur, tout le technique (plateforme, modèle IA). Ella, cofondatrice complète, vision entreprise, relations et démarche commerciale, menée à deux."
+    ]
+  },
+  {
+    "titre": "Le produit",
+    "paragraphes": [
+      "Devenir LA référence pour toute question d'orientation en France : post-bac, licence, master, prépa, et orientation professionnelle jusqu'à la reconversion. Dès que la question touche le domaine, le réflexe doit être notre produit plutôt que ChatGPT. Hors domaine, ChatGPT sans problème.",
+      "La mémoire de trajectoire est le coeur : des comptes persistants qui évoluent avec l'utilisateur, du lycée à la licence, au master, au métier. Le produit connaît l'élève, reprend chaque conversation où la précédente s'est arrêtée, et le relance aux échéances qui comptent (voeux Parcoursup, MonMaster) selon où il en est. Comptes via établissements type EduConnect à explorer.",
+      "Le refus honnête reste un principe (ne jamais inventer un chiffre), mais 4 réponses sur 10 en refus n'est pas une fierté : on doit répondre à toutes les questions du domaine, en réduisant les refus par la couverture de données et le retrieval, jamais en baissant l'exigence de véracité.",
+      "Le relais humain est central : le Doctolib de l'orientation. Accès ultra simple à un conseiller, résumé de conversation partagé uniquement avec le consentement explicite de l'élève, et un dashboard dédié aux conseillers pour gérer leurs rendez-vous, suivre les jeunes qu'ils aident et rester à jour."
+    ]
+  },
+  {
+    "titre": "La plateforme",
+    "paragraphes": [
+      "App native indispensable (les utilisateurs vivent dans les apps), même produit que le client web, notifications natives en bonus.",
+      "Renaming complet : nouveau nom, nouvelle direction artistique, plateforme repensée, professionnelle, qui séduit investisseurs et clients.",
+      "Côté institutions : privacy-first strict. L'établissement ne voit jamais les conversations, uniquement des statistiques de cohorte anonymisées. La promesse est explicite dans l'interface côté élève. Surveillance zéro by design, et c'est un argument de vente."
+    ]
+  },
+  {
+    "titre": "Les contraintes",
+    "paragraphes": [
+      "Souveraineté maximale (Mistral, données publiques françaises, infra EU) : c'est un argument commercial et une identité. Pragmatisme possible au cas par cas sur une brique vraiment non sensible, jamais par défaut.",
+      "Zéro dépense one-shot tant qu'il n'y a pas de revenus. La roadmap technique est du travail d'agents, pas de l'argent.",
+      "Propriété intellectuelle : enveloppe e-Soleau déposée (code + dossier). À la création de la société : apport de la PI à la boîte, clause standard à régler avec un avocat.",
+      "Aucune obligation liée au prix INRIA."
+    ]
+  },
+  {
+    "titre": "Le business",
+    "paragraphes": [
+      "Pricing, intuition de départ : licence par académie par an. Toujours gratuit pour les étudiants dont l'académie paie. Le cas de l'individuel hors académie reste à trancher (gratuit total ou features avancées réservées aux clients).",
+      "Démarche commerciale menée par Ella, à deux avec Matteo. Pas encore de contacts chauds : à construire.",
+      "Financement non-dilutif à instruire (France 2030 Pionniers de l'IA, Pépite, bourse French Tech).",
+      "La levée : pas de fourchette arrêtée (minimum : couvrir les frais de R&D). Le jalon de légitimité pour aller pitcher : un produit renommé, refait, de vraie qualité. C'est le milestone qui ordonne tout le reste."
+    ]
+  }
+]

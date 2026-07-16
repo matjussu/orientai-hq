@@ -1,0 +1,59 @@
+[
+  {
+    "nom": "H0 - Rallumer et sécuriser",
+    "statut": "termine",
+    "horizon": "Livré le 15/07 (journée)",
+    "resume": "Panne prod diagnostiquée et résolue (impayé Mistral), canary horaire sur vraie question, baselines d'éval sauvées, CI branchée, fix des numéros détresse, seuil de confiance recalibré, encart de crise, consentement RGPD du résumé conseiller, docs canoniques versionnées.",
+    "liens": [
+      { "label": "PR #166 backend", "url": "https://github.com/matjussu/OrientAI/pull/166" },
+      { "label": "PR #51 front", "url": "https://github.com/matjussu/OrientAI_Platform/pull/51" },
+      { "label": "PR #167 docs", "url": "https://github.com/matjussu/OrientAI/pull/167" }
+    ]
+  },
+  {
+    "nom": "H1 lot 1 - Intégrité : ce qui est benché est ce qui est servi",
+    "statut": "en_cours",
+    "horizon": "Livré le 16/07 matin, merge en rafale en cours",
+    "resume": "Règles de citation portées dans le prompt réellement servi (verrouillé CI), vérification déterministe de chaque chiffre contre sa source citée (0 LLM, 0 coût), bench en conditions de serving, guardrails dormants statués, modèles pinnés avec empreinte de traçabilité par réponse, serveur multi-workers débloqué. 6 PRs, toutes auditées.",
+    "liens": [
+      { "label": "PRs #168 à #173", "url": "https://github.com/matjussu/OrientAI/pulls?q=is%3Apr+168..173" }
+    ]
+  },
+  {
+    "nom": "H1 lot 2 - Retrieval anti-refus (priorité fondateur)",
+    "statut": "a_venir",
+    "horizon": "Démarre après la rafale lot 1",
+    "resume": "Répondre à plus de questions sans perdre la véracité : set de pertinence labellisé par agents, fix racine de la verbalisation des fiches annexes puis simplification des 6 index, fix du routing salaire, multi-tour fiable (réécriture standalone conditionnelle), évaluation d'un reranker. Cible chiffrée : baisse nette des refus sur le banc 497 questions à groundedness constante."
+  },
+  {
+    "nom": "H1 lot 3 - Socle mémoire de trajectoire",
+    "statut": "a_venir",
+    "horizon": "Après lot 2",
+    "resume": "Conception d'abord : contrat d'API profil/trajectoire (RGPD mineurs by design), note de faisabilité EduConnect/GAR, puis implémentation du socle backend seulement. L'UX attendra le replatform pour ne rien construire de jetable."
+  },
+  {
+    "nom": "Renaming et replatform",
+    "statut": "en_cours",
+    "horizon": "Choix du nom en cours (Matteo + Ella)",
+    "resume": "Renaming complet acté : nouveau nom (option B, évocateur, français), nouvelle DA, plateforme repensée avec app native (même produit que le web). Shortlist de 16 noms vérifiés livrée. Le gros du replatform démarre une fois le nom choisi.",
+    "liens": [{ "label": "Page Noms", "url": "/noms" }]
+  },
+  {
+    "nom": "Financement non-dilutif",
+    "statut": "attente",
+    "horizon": "Proposé, en attente de go",
+    "resume": "France 2030 Pionniers de l'IA (phase 1 financée à 100%), statut étudiant-entrepreneur Pépite, bourse French Tech. Dossier d'instruction à monter par Jarvis sur go de Matteo. Lèverait la contrainte budget sans dilution."
+  },
+  {
+    "nom": "Étude pricing",
+    "statut": "attente",
+    "horizon": "Proposé, en attente de go",
+    "resume": "Benchmark des CGV établissement des concurrents (Impala, Hello Charly) pour calibrer la licence académie/région. Intuition fondateur : par académie par an, gratuit pour les élèves dont l'académie paie."
+  },
+  {
+    "nom": "QG projet (ce site)",
+    "statut": "en_cours",
+    "horizon": "V1 le 16/07",
+    "resume": "Source de référence partagée Matteo / Ella / Jarvis : vision, décisions, chantiers, activité, noms. Contenu versionné dans le repo orientai-hq, mis à jour par Jarvis à chaque décision et chaque étape. Évolution possible : data room investisseurs."
+  }
+]
