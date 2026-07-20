@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-07-20",
+    "titre": "OrientAI en pause ~2 semaines : priorite au projet App Desktop Multi-Agents",
+    "statut": "acte",
+    "qui": "Matteo (vocal du 20/07 au matin)",
+    "pourquoi": "Fenetre de ~2 semaines de soirees disponibles hors annee scolaire, envie de changer de projet. Le nouveau projet (packager le systeme multi-agents Jarvis en app desktop open-source, cible power-users Claude Code) devient le focus principal cette semaine. Reprise des chantiers OrientAI au signal explicite de Matteo. Le P0 prod Mistral reste le premier item au retour."
+  },
+  {
     "date": "2026-07-16",
     "titre": "QG projet : site interne comme source de référence partagée",
     "statut": "acte",
