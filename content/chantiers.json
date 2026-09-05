@@ -1,5 +1,71 @@
 [
   {
+    "nom": "Lot 0 (09/2026) - Le banc devient le gate",
+    "statut": "propose",
+    "horizon": "1 a 2 j Claudette, ~3 USD par passage",
+    "resume": "Batterie 60 conversations + juge Opus + controle deterministe des chiffres cites = gate de tout merge. Reference : local 2,04. Cible lot 2 >= 3,3, finale >= 4,0.",
+    "liens": [
+      {
+        "label": "Rapport section 7",
+        "url": "https://github.com/matjussu/OrientAI/tree/jarvis/analyse-2026-09-05/results/jarvis_analyse_2026-09-05/RAPPORT.md"
+      }
+    ]
+  },
+  {
+    "nom": "Lot 1 (09/2026) - Dire vrai et dire tout dans les fiches",
+    "statut": "propose",
+    "horizon": "3 a 5 j Claudette, ~10 USD de re-embedding",
+    "resume": "Textualisation complete (fili_code, LAS, taux, places, cout, ville), re-embedding, V4_MAX_SOURCES, standalone rewrite de la requete, fix RRF _orig_index, tokenisation Lyon1.",
+    "liens": [
+      {
+        "label": "Scout data",
+        "url": "https://github.com/matjussu/OrientAI/tree/jarvis/analyse-2026-09-05/results/jarvis_analyse_2026-09-05/scouts/01-data.md"
+      },
+      {
+        "label": "Scout retrieval code",
+        "url": "https://github.com/matjussu/OrientAI/tree/jarvis/analyse-2026-09-05/results/jarvis_analyse_2026-09-05/scouts/02b-retrieval-code.md"
+      }
+    ]
+  },
+  {
+    "nom": "Lot 2 (09/2026) - La generation arrete de detruire",
+    "statut": "propose",
+    "horizon": "5 a 8 j Claudette, ~5 USD",
+    "resume": "Retrait du strict v4, prompt conseiller, corpus_check et policy corriges, streaming = chemin complet, clarification. Gate : >= 3,3, refus < 10 %, erreurs factuelles <= 16 %. Depend de la decision 1 (modele).",
+    "liens": [
+      {
+        "label": "Scout generation",
+        "url": "https://github.com/matjussu/OrientAI/tree/jarvis/analyse-2026-09-05/results/jarvis_analyse_2026-09-05/scouts/03-generation.md"
+      }
+    ]
+  },
+  {
+    "nom": "Lot 3 (09-10/2026) - Lookup structure a la place du RAG plat",
+    "statut": "propose",
+    "horizon": "10 a 15 j Claudette",
+    "resume": "Agent a outils (search_formations, get_fiche, compare) sur le corpus structure, comme le spike. Depend des decisions 1 et 2.",
+    "liens": [
+      {
+        "label": "Spike",
+        "url": "https://github.com/matjussu/OrientAI/tree/jarvis/analyse-2026-09-05/results/jarvis_analyse_2026-09-05/spike_agent.py"
+      }
+    ]
+  },
+  {
+    "nom": "Lot 4 (parallele) - Data manquante",
+    "statut": "propose",
+    "horizon": "5 j, Claudette + Matteo",
+    "resume": "Parcoursup complet, LAS (286 fiches contre plusieurs centaines reelles), cout et ville (12 831 fiches sans ville).",
+    "liens": []
+  },
+  {
+    "nom": "Lot 5 - Evaluation humaine et memoire profil",
+    "statut": "propose",
+    "horizon": "Apres lot 3",
+    "resume": "Tests avec de vrais lyceens/etudiants (les 'tests utilisateurs' passes etaient des personas LLM), memoire de profil.",
+    "liens": []
+  },
+  {
     "nom": "H0 - Rallumer et sécuriser",
     "statut": "termine",
     "horizon": "Livré le 15/07 (journée)",

@@ -5,6 +5,7 @@ const STATUT: Record<string, { label: string; cls: string }> = {
   en_cours: { label: "En cours", cls: "doing" },
   a_venir: { label: "À venir", cls: "waiting" },
   attente: { label: "Attente go", cls: "waiting" },
+  propose: { label: "Proposé", cls: "waiting" },
 }
 
 export default function ChantiersPage() {

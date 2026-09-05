@@ -1,32 +1,32 @@
 {
-  "phase": "H1 - lot 1 intégrité EN PROD, lot 2 retrieval en cours",
+  "phase": "Analyse complete livree (05/09) : 3 decisions a trancher avant de dispatcher les lots 0-5",
   "jalon_central": "Produit renommé, refait, de vraie qualité = ticket d'entrée pour la levée. Avant cela : premier client payant visé sous 12 mois (institutions).",
-  "maj": "2026-07-16",
+  "maj": "2026-09-05",
   "metriques": [
     {
-      "label": "Groundedness (réponses affirmatives)",
-      "valeur": "0.945",
-      "note": "banc gelé 497 questions, re-gel 12/06"
+      "label": "Batterie Jarvis 05/09 (juge Opus 5, 67 tours, moy. 4 criteres /5)",
+      "valeur": "2,04",
+      "note": "GPT-5.5 sans donnee 4,28 ; Sonnet 5 sans donnee 3,98 ; agent a outils Sonnet 4,01 ; agent Mistral 3,28"
     },
     {
-      "label": "Hallucinations chiffrées",
-      "valeur": "6 / 497",
-      "note": "était 78 au premier passage de juin"
+      "label": "Refus (pipeline servi)",
+      "valeur": "40 %",
+      "note": "0 % pour tous les modeles seuls"
     },
     {
-      "label": "Refus + alternatives faibles",
-      "valeur": "~214 / 497",
-      "note": "cible du lot 2 : baisse nette sans perdre la véracité"
+      "label": "Erreurs factuelles",
+      "valeur": "16 % (servi) / 62 % (Mistral libere) / 21 % (agent Sonnet) / 1 % (GPT seul)",
+      "note": "le mode strict etait le seul garde-fou de Mistral medium"
     },
     {
-      "label": "Latence",
-      "valeur": "4.7-6.3 s (batterie 16/07)",
-      "note": "était p95 11.4s ; multi-workers encore à activer côté ops"
+      "label": "Apport des fiches retrouvees a Sonnet 5",
+      "valeur": "-0,12 en references",
+      "note": "3,47 sans fiche, 3,35 avec : contribution nulle ou negative du retrieval actuel"
     },
     {
-      "label": "Coût par réponse",
-      "valeur": "0,0025 EUR",
-      "note": "~90 EUR/mois à 1 000 réponses/jour : jamais le problème"
+      "label": "Cout de l'analyse",
+      "valeur": "~19 USD",
+      "note": "sous les 20 EUR ; credits OpenAI epuises (contre-juge partiel)"
     },
     {
       "label": "Canary prod",
@@ -35,6 +35,18 @@
     }
   ],
   "attentes": [
+    {
+      "qui": "Matteo + Ella",
+      "quoi": "Trancher les 3 decisions du 05/09 (modele, lookup structure, ce qu'on vend)"
+    },
+    {
+      "qui": "Matteo",
+      "quoi": "Go pour dispatcher le lot 0 a Claudette (independant des decisions)"
+    },
+    {
+      "qui": "Matteo",
+      "quoi": "Recharger les credits OpenAI si on veut completer le contre-juge GPT"
+    },
     {
       "qui": "Matteo",
       "quoi": "Poser le secret GitHub ORIENTIA_API_KEY (armer le canary prod)"
