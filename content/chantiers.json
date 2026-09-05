@@ -1,5 +1,21 @@
 [
   {
+    "nom": "Point de reprise (05/09) - REPRISE.md sur main",
+    "statut": "termine",
+    "horizon": "lu en premier par quiconque reprend le projet",
+    "resume": "Ce qui est etabli, ce qui est perime (CLAUDE.md 16/04, STRATEGIE_VISION, SESSION_HANDOFF, roadmap H0/H1/H2, gel 11/06), ou vit chaque chose, par quoi on commence. Menage paliers 1-2 faits (36 bancs archives, pitch regroupe, 10,4 G d'archives supprimees) ; palier 3 avec le lot 0.",
+    "liens": [
+      {
+        "label": "REPRISE.md",
+        "url": "https://github.com/matjussu/OrientAI/blob/main/results/jarvis_analyse_2026-09-05/REPRISE.md"
+      },
+      {
+        "label": "Rapport lisible",
+        "url": "https://claude.ai/code/artifact/4046b246-e9db-412a-b16f-0e200a2819b2"
+      }
+    ]
+  },
+  {
     "nom": "Lot 0 (09/2026) - Le banc devient le gate",
     "statut": "propose",
     "horizon": "1 a 2 j Claudette, ~3 USD par passage",
@@ -7,7 +23,7 @@
     "liens": [
       {
         "label": "Rapport section 7",
-        "url": "https://github.com/matjussu/OrientAI/tree/jarvis/analyse-2026-09-05/results/jarvis_analyse_2026-09-05/RAPPORT.md"
+        "url": "https://github.com/matjussu/OrientAI/blob/main/results/jarvis_analyse_2026-09-05/RAPPORT.md"
       }
     ]
   },
@@ -19,11 +35,11 @@
     "liens": [
       {
         "label": "Scout data",
-        "url": "https://github.com/matjussu/OrientAI/tree/jarvis/analyse-2026-09-05/results/jarvis_analyse_2026-09-05/scouts/01-data.md"
+        "url": "https://github.com/matjussu/OrientAI/blob/main/results/jarvis_analyse_2026-09-05/scouts/01-data.md"
       },
       {
         "label": "Scout retrieval code",
-        "url": "https://github.com/matjussu/OrientAI/tree/jarvis/analyse-2026-09-05/results/jarvis_analyse_2026-09-05/scouts/02b-retrieval-code.md"
+        "url": "https://github.com/matjussu/OrientAI/blob/main/results/jarvis_analyse_2026-09-05/scouts/02b-retrieval-code.md"
       }
     ]
   },
@@ -35,7 +51,7 @@
     "liens": [
       {
         "label": "Scout generation",
-        "url": "https://github.com/matjussu/OrientAI/tree/jarvis/analyse-2026-09-05/results/jarvis_analyse_2026-09-05/scouts/03-generation.md"
+        "url": "https://github.com/matjussu/OrientAI/blob/main/results/jarvis_analyse_2026-09-05/scouts/03-generation.md"
       }
     ]
   },
@@ -47,7 +63,7 @@
     "liens": [
       {
         "label": "Spike",
-        "url": "https://github.com/matjussu/OrientAI/tree/jarvis/analyse-2026-09-05/results/jarvis_analyse_2026-09-05/spike_agent.py"
+        "url": "https://github.com/matjussu/OrientAI/blob/main/results/jarvis_analyse_2026-09-05/spike_agent.py"
       }
     ]
   },
