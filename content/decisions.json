@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-09-23",
+    "titre": "Objectif : reussir une demo investisseurs dans quelques mois (qualite des reponses + proprete technique)",
+    "statut": "acte",
+    "qui": "Matteo",
+    "pourquoi": "Matteo 23/09 : le modele en ligne est mauvais (2,04/5 mesure le 05/09) et un projet techniquement brouillon ne passera pas. Pistes : reprendre tout le pipeline, se limiter d'abord a quelques domaines (ex. Maths, Info, Medecine post-bac) pour y avoir les meilleures reponses du marche."
+  },
+  {
+    "date": "2026-09-23",
+    "titre": "Perimetre vertical : quels 2-3 domaines pour la demo ?",
+    "statut": "ouvert",
+    "qui": "Matteo",
+    "pourquoi": "Proposition Jarvis : choisir sur mesure (couverture de la base par domaine + volume de questions lyceens), mesure en cours. Date de la demo a preciser."
+  },
+  {
     "date": "2026-09-05",
     "titre": "Analyse complete de la chaine de reponse (Jarvis, nuit du 04 au 05/09) : verdict 2,04/5 contre 4,28 pour GPT-5.5 sans donnee",
     "statut": "acte",
@@ -7,25 +21,25 @@
     "pourquoi": "60 conversations lyceen/etudiant (67 tours), 6 systemes, juge Opus 5 aveugle + contre-juge GPT-5.5. Le produit servi est le pire des six sur les 4 criteres (references 2,04, refus 40 %). Les fiches retrouvees n'apportent rien meme a Sonnet 5 (3,47 sans fiche, 3,35 avec) ; le mode strict v4 detruit le reste ; Mistral medium libere invente (62 % d'erreurs). Rapport : ~/projets/OrientIA/results/jarvis_analyse_2026-09-05/RAPPORT.md, sur main depuis le 05/09 (PR #176), point de reprise REPRISE.md dans le meme dossier."
   },
   {
-    "date": "2026-09-05",
-    "titre": "Decision 1 en attente : modele de generation (A Sonnet 5 reco, B Mistral medium + garde-fous, C Mistral Large / open-weights a mesurer)",
-    "statut": "a_trancher",
-    "qui": "Matteo + Ella",
-    "pourquoi": "Mesure : agent Sonnet 5 4,01 / 21 % d'erreurs / 18 s ; agent Mistral medium 3,28 / 62 % d'erreurs / 8,5 s ; pipeline actuel 2,04 / 16 % / 40 % de refus. A sort de la souverainete Mistral (argument INRIA) ; B plafonne a 3,28 mesure ; C non mesure."
+    "date": "2026-09-23",
+    "titre": "Modele de generation : Mistral ou open-weights, jamais un modele americain proprietaire",
+    "statut": "acte",
+    "qui": "Matteo",
+    "pourquoi": "Arbitrage Matteo 23/09 (Telegram). Consequence mesuree le 05/09 : Mistral medium libere = 3,28 et 62 % d'erreurs factuelles, donc la qualite doit venir de la donnee (chiffres tires d'une base verifiee, pas generes), pas des connaissances du modele. Choix precis (Mistral Large, open-weights) a mesurer au banc. Open-weights americain ou chinois : question posee a Matteo, en attente."
   },
   {
-    "date": "2026-09-05",
-    "titre": "Decision 2 en attente : remplacer le RAG plat par un lookup structure (agent a outils) et sortir l'embedding de Mistral",
-    "statut": "a_trancher",
-    "qui": "Matteo + Ella",
-    "pourquoi": "Le spike retrouve la LAS Psycho Bordeaux et la Licence Info Toulouse III que le pipeline declarait inexistantes. Dense 2023 : ecart rang 1 / rang 100 de 3,2 %, ecrase par les priors du reranker (67 %). Hybride BM25 mort (RRF ne fusionne rien)."
+    "date": "2026-09-23",
+    "titre": "Remplacer le RAG plat par une recherche structuree : go, meilleure solution, tout est ouvert",
+    "statut": "acte",
+    "qui": "Matteo",
+    "pourquoi": "Arbitrage Matteo 23/09. Base : le spike du 05/09 retrouve la LAS Psycho Bordeaux et la Licence Info Toulouse III que le pipeline declarait inexistantes ; hybride BM25 mort, dense 2023 peu discriminant (3,2 % d'ecart rang 1 / rang 100)."
   },
   {
-    "date": "2026-09-05",
-    "titre": "Decision 3 en attente : ce qu'on vend = chiffres 2025-2026 verifies contre le corpus + evaluation publique, pas 'un RAG'",
-    "statut": "a_trancher",
-    "qui": "Matteo + Ella",
-    "pourquoi": "Un juge LLM ne voit pas la valeur des chiffres : agent Sonnet avec corpus 4,01 = Sonnet sans corpus 3,98. La seule preuve possible est un controle deterministe des chiffres cites (lot 0). C'est aussi la seule chose qu'un frontier model ne peut pas offrir."
+    "date": "2026-09-23",
+    "titre": "Ce qu'on vend = la plateforme ; son argument pour la demo = chaque chiffre verifiable, prouve par un score mesure",
+    "statut": "acte",
+    "qui": "Matteo",
+    "pourquoi": "Matteo 23/09 : on vend la plateforme. L'argument (chiffres verifies contre la base, comparaison mesuree face a un modele generaliste) est la reformulation Jarvis de l'ancienne decision 3, a confirmer."
   },
   {
     "date": "2026-07-20",
