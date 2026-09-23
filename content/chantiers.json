@@ -30,8 +30,8 @@
   {
     "nom": "Donnee verticale Info + Sante + Maths (09/2026)",
     "statut": "en_cours",
-    "horizon": "Cahier des charges + banc dedie : Jarvis 23/09 ; execution Claudette apres le lot 0",
-    "resume": "Ajouter ce qui manque (reussite PASS/LAS, Parcoursup 2026, couts, insertion paramedicale), corriger la textualisation (type de formation tu), base structuree interrogeable par filtres, banc d'une quarantaine de conversations avec chiffres attendus verifies aux sources officielles.",
+    "horizon": "Cahier des charges (etapes A corriger / B completer / C base structuree) + banc de 42 conversations prets a relire le 23/09 ; execution Claudette apres le lot 0, estimation 6 a 10 j non mesuree",
+    "resume": "Point de depart mesure le 23/09 sur 2 267 formations : texte lu par le modele faux sur 2 261 (repartition des admis appelee taux d'acces), 1 787 'origine Ile-de-France' hors IDF, 973 mal classees, 0 cout, 0 reussite PASS/LAS. Sources officielles inventoriees (couts ONISEP + Service-Public, capacites MMOPK par universite, taux nationaux SIES ; pas de reussite PASS/LAS par universite). Reforme sante 2027 (voie unique) annoncee le 17/04/2026, texte non publie. Revue Matteo a chaque etape via l'explorateur prive.",
     "liens": []
   },
   {
