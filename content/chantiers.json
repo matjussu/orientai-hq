@@ -17,8 +17,8 @@
   },
   {
     "nom": "Lot 0 (09/2026) - Le banc devient le gate",
-    "statut": "en_cours",
-    "horizon": "Livre le 23/09 (PR #177, 4,80 USD mesures), en attente du go merge de Matteo",
+    "statut": "termine",
+    "horizon": "Livre et merge le 23/09 (PR #177, commit 89e0f27, 4,80 USD)",
     "resume": "Banc industrialise (src/eval/battery, une commande, 33 tests), reproduit a l'identique les moyennes du 05/09. Resultats 23/09 : prod 1,99 (bruit vs 2,04) ; Mistral Large seul 3,20 mais 94 % des tours avec erreur factuelle et 0 chiffre verifiable ; prod : 58 % des chiffres cites retrouves dans une fiche exposee (hasard 33 %). recall@10 serving 0,616 (86 q, borne basse). Conclusion : un Mistral seul n'est pas presentable, la donnee verifiee est le produit.",
     "liens": [
       {
@@ -30,7 +30,7 @@
   {
     "nom": "Donnee verticale Info + Sante + Maths (09/2026)",
     "statut": "en_cours",
-    "horizon": "Cahier des charges (etapes A corriger / B completer / C base structuree) + banc de 42 conversations prets a relire le 23/09 ; execution Claudette apres le lot 0, estimation 6 a 10 j non mesuree",
+    "horizon": "Etape A (corriger) dispatchee a Claudette le 23/09 (ordre 2026-09-23-0958, 1-2 j estime, cout 0) ; puis B completer, C base structuree, D format ; audit d'exactitude et validation Matteo a chaque etape",
     "resume": "Point de depart mesure le 23/09 sur 2 267 formations : texte lu par le modele faux sur 2 261 (repartition des admis appelee taux d'acces), 1 787 'origine Ile-de-France' hors IDF, 973 mal classees, 0 cout, 0 reussite PASS/LAS. Sources officielles inventoriees (couts ONISEP + Service-Public, capacites MMOPK par universite, taux nationaux SIES ; pas de reussite PASS/LAS par universite). Reforme sante 2027 (voie unique) annoncee le 17/04/2026, texte non publie. Revue Matteo a chaque etape via l'explorateur prive.",
     "liens": []
   },
