@@ -60,6 +60,13 @@
     ]
   },
   {
+    "nom": "A evaluer apres D : outils de construction du modele (DSPy, fine-tuning)",
+    "statut": "propose",
+    "horizon": "Apres l'etape D ; fine-tuning apres la demo (donnees reelles)",
+    "resume": "Question Matteo 23/09 (Telegram 10640). DSPy : optimisation automatique du prompt contre le critere du banc (chiffres cites justes), banc coupe en deux (optimisation / verification) pour ne pas l'apprendre par coeur. Cerveau : appel d'outils natif de l'API Mistral d'abord, framework d'agents seulement sur probleme mesure. Fine-tuning des open-weights (possible car poids ouverts) une fois des milliers de conversations reelles disponibles. Evaluation : banc + juge a l'aveugle + Langfuse suffisent. Etat des outils a reverifier au moment d'y aller.",
+    "liens": []
+  },
+  {
     "nom": "Lot 1 (09/2026) - Dire vrai et dire tout dans les fiches",
     "statut": "propose",
     "horizon": "3 a 5 j Claudette, ~10 USD de re-embedding",
