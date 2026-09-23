@@ -28,6 +28,13 @@
     ]
   },
   {
+    "nom": "Donnee verticale Info + Sante + Maths (09/2026)",
+    "statut": "en_cours",
+    "horizon": "Cahier des charges + banc dedie : Jarvis 23/09 ; execution Claudette apres le lot 0",
+    "resume": "Ajouter ce qui manque (reussite PASS/LAS, Parcoursup 2026, couts, insertion paramedicale), corriger la textualisation (type de formation tu), base structuree interrogeable par filtres, banc d'une quarantaine de conversations avec chiffres attendus verifies aux sources officielles.",
+    "liens": []
+  },
+  {
     "nom": "Lot 1 (09/2026) - Dire vrai et dire tout dans les fiches",
     "statut": "propose",
     "horizon": "3 a 5 j Claudette, ~10 USD de re-embedding",
