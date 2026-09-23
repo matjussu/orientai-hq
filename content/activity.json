@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-09-23T08:47:46Z",
+ "genere_le": "2026-09-23T10:52:16Z",
  "prs": [
   {
    "mergedAt": null,
@@ -7,14 +7,6 @@
    "state": "CLOSED",
    "title": "fix(factcard): attribution + labellisation salaire insertion_pro (sourçage R6-R9)",
    "url": "https://github.com/matjussu/OrientAI/pull/155",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": null,
-   "number": 154,
-   "state": "OPEN",
-   "title": "chore(deploy): revert Option C -> approche volume (ordre 1535)",
-   "url": "https://github.com/matjussu/OrientAI/pull/154",
    "repo": "OrientAI"
   },
   {
@@ -32,6 +24,14 @@
    "title": "docs(animation): 3 directions design animation page discussion [WIP for Matteo review]",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/34",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-09-23T10:49:49Z",
+   "number": 179,
+   "state": "MERGED",
+   "title": "feat(donnee): etape B-1, cout, alternance et insertion sources (ordre 2026-09-23-1044)",
+   "url": "https://github.com/matjussu/OrientAI/pull/179",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-09-23T08:42:37Z",
