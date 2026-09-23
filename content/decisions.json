@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-09-23",
+    "titre": "Etape D : grille 3 formats x 3 modeles a poids ouverts, via l'API Mistral, budget ~30 USD",
+    "statut": "acte",
+    "qui": "Matteo",
+    "pourquoi": "Le format de fiche depend du modele : on les choisit ensemble, sur le banc vertical, avec une regle de decision ecrite avant le run. Modeles verifies le 23/09 sur notre compte Mistral et leurs licences publiques : mistral-medium-2604 (Medium 3.5, prod, poids ouverts MIT modifiee), mistral-large-2512 (Large 3, Apache 2.0), zai-glm-5-2 (GLM 5.2, MIT). Tous a poids ouverts : hebergeables plus tard en France sans changer de modele. Analyse a trois niveaux : Claudette produit, Jarvis verifie independamment, Matteo lit les reponses cote a cote (Telegram 10626-10629)."
+  },
+  {
+    "date": "2026-09-23",
     "titre": "Etape C : base structuree SQLite, une ligne par chiffre avec sa source, fonctions a filtres fermes pour le modele ; 6 choix du contrat tranches",
     "statut": "acte",
     "qui": "Matteo",
