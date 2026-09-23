@@ -30,7 +30,7 @@
   {
     "nom": "Donnee verticale Info + Sante + Maths (09/2026)",
     "statut": "en_cours",
-    "horizon": "Etape A mergee le 23/09 (PR #178, 7aeed78 ; 60 fiches verifiees 180/180 contre la source officielle ; validee par Matteo). Etape B (completer) lancee le 23/09 (ordre 2026-09-23-1044) : B-1 open data (couts, insertion, Parcoursup 2026, alternance, specialites) puis B-2 sante et suite d'etudes ; cout 0 ; puis C base structuree, D format.",
+    "horizon": "Etape A mergee le 23/09 (PR #178, 7aeed78 ; 60 fiches verifiees 180/180 contre la source officielle ; validee par Matteo). Etape B (completer) lancee le 23/09 (ordre 2026-09-23-1044) : perimetre reduit valide par Matteo : B-1 couts + alternance + insertion, puis B-2 sante ; cout 0 ; puis C base structuree, D format.",
     "resume": "Point de depart mesure le 23/09 sur 2 097 formations (chiffres corriges le 23/09 a 10h) : texte lu par le modele faux sur 2 092 (repartition des admis appelee taux d'acces), 1 652 'origine Ile-de-France' hors IDF, 803 mal classees, 0 cout, 0 reussite PASS/LAS. Sources officielles inventoriees (couts ONISEP + Service-Public, capacites MMOPK par universite, taux nationaux SIES ; pas de reussite PASS/LAS par universite). Reforme sante 2027 (voie unique) annoncee le 17/04/2026, texte non publie. Revue Matteo a chaque etape via l'explorateur prive.",
     "liens": [
       {

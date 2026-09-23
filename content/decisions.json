@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-09-23",
+    "titre": "Etape B donnee reduite a l'essentiel de la demo : couts, alternance, insertion, puis sante",
+    "statut": "acte",
+    "qui": "Matteo",
+    "pourquoi": "Matteo 23/09 : ne pas etre trop gourmand, sinon on finit a moitie partout. Tri sur mesure (manques des 57 questions du banc : cout 12, reussite PASS/LAS 7, alternance 4, insertion 4, specialites 1, Parcoursup 2026 1). Mis de cote : Parcoursup 2026, specialites, fiches Parcoursup, suite d'etudes, insertion regionale ; repris seulement si la demo en a besoin."
+  },
+  {
+    "date": "2026-09-23",
     "titre": "Objectif : reussir une demo investisseurs dans quelques mois (qualite des reponses + proprete technique)",
     "statut": "acte",
     "qui": "Matteo",
