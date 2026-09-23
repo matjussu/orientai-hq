@@ -1,5 +1,5 @@
 {
-  "phase": "Objectif demo investisseurs (Info + Sante, maths en porte d'entree). Donnee verticale : etapes A (corriger) et B (couts, alternance, insertion, sante) terminees et mergees le 23/09. Prochaine etape : C base structuree, puis D format x modele au banc.",
+  "phase": "Objectif demo investisseurs (Info + Sante, maths en porte d'entree). Donnee verticale : etapes A et B mergees le 23/09. Etape C (base structuree) en cours depuis le 23/09 apres-midi : contrat d'architecture chez Claudette, 20 requetes-tests du gate a relire par Matteo. Puis D format x modele au banc.",
   "jalon_central": "Produit renommé, refait, de vraie qualité = ticket d'entrée pour la levée. Avant cela : premier client payant visé sous 12 mois (institutions).",
   "maj": "2026-09-23",
   "metriques": [
@@ -37,7 +37,7 @@
   "attentes": [
     {
       "qui": "Matteo",
-      "quoi": "Go pour l'etape C (base structuree) apres le /clear de Jarvis et Claudette"
+      "quoi": "Relire les 20 requetes-tests de l'etape C dans l'explorateur, puis valider le contrat d'architecture de Claudette (attendu le 23/09 au soir)"
     },
     {
       "qui": "Matteo",
