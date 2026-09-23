@@ -11,7 +11,7 @@
     "titre": "Perimetre de la demo : Informatique + Sante, les maths en porte d'entree",
     "statut": "acte",
     "qui": "Matteo",
-    "pourquoi": "Valide par Matteo 23/09 sur mesure Jarvis (formations.json, 13 011 fiches Parcoursup, classement mots-cles) : Sante 2,0 M voeux 2025 (n°1 sur 11,1 M) mais aucun taux de reussite PASS/LAS ; Informatique le plus complet (insertion 29 %, 1 031 masters) ; Maths 490 fiches dont 245 CPGE, recoupe info et ingenieur. Aucun cout de scolarite dans la base. Prochaine etape : donnee des 3 domaines + banc dedie."
+    "pourquoi": "Valide par Matteo 23/09 sur mesure Jarvis (formations.json, 13 011 fiches Parcoursup, classement mots-cles) : Sante 2,0 M voeux 2025 (n°1 sur 11,1 M) mais aucun taux de reussite PASS/LAS ; Informatique bien couvert (insertion 21 %, 606 masters ; chiffres corriges le 23/09 a 10h, la 1re mesure comptait a tort Information-communication) ; Maths 490 fiches dont 245 CPGE, recoupe info et ingenieur. Aucun cout de scolarite dans la base. Prochaine etape : donnee des 3 domaines + banc dedie."
   },
   {
     "date": "2026-09-05",
