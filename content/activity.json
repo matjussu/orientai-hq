@@ -1,6 +1,14 @@
 {
- "genere_le": "2026-09-23T08:01:24Z",
+ "genere_le": "2026-09-23T08:36:38Z",
  "prs": [
+  {
+   "mergedAt": null,
+   "number": 178,
+   "state": "OPEN",
+   "title": "feat(donnee): étape A, texte Parcoursup défini et sourcé, domaines par table, couverture complète",
+   "url": "https://github.com/matjussu/OrientAI/pull/178",
+   "repo": "OrientAI"
+  },
   {
    "mergedAt": null,
    "number": 155,
@@ -247,14 +255,6 @@
    "state": "MERGED",
    "title": "fix(factcard): attribution + labellisation salaire insertion_pro (sourçage R6-R9)",
    "url": "https://github.com/matjussu/OrientAI/pull/156",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-06-12T19:31:46Z",
-   "number": 153,
-   "state": "MERGED",
-   "title": "chore(deploy): Option C — index+quads dans l'image, abandon volume (ordre 1535)",
-   "url": "https://github.com/matjussu/OrientAI/pull/153",
    "repo": "OrientAI"
   },
   {

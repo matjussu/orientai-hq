@@ -30,9 +30,14 @@
   {
     "nom": "Donnee verticale Info + Sante + Maths (09/2026)",
     "statut": "en_cours",
-    "horizon": "Etape A (corriger) dispatchee a Claudette le 23/09 (ordre 2026-09-23-0958, 1-2 j estime, cout 0) ; puis B completer, C base structuree, D format ; audit d'exactitude et validation Matteo a chaque etape",
+    "horizon": "Etape A livree le 23/09 (PR #178), verifiee par Jarvis (60 fiches, 180/180 valeurs = source officielle), en attente de la validation de Matteo ; puis B completer, C base structuree, D format",
     "resume": "Point de depart mesure le 23/09 sur 2 097 formations (chiffres corriges le 23/09 a 10h) : texte lu par le modele faux sur 2 092 (repartition des admis appelee taux d'acces), 1 652 'origine Ile-de-France' hors IDF, 803 mal classees, 0 cout, 0 reussite PASS/LAS. Sources officielles inventoriees (couts ONISEP + Service-Public, capacites MMOPK par universite, taux nationaux SIES ; pas de reussite PASS/LAS par universite). Reforme sante 2027 (voie unique) annoncee le 17/04/2026, texte non publie. Revue Matteo a chaque etape via l'explorateur prive.",
-    "liens": []
+    "liens": [
+      {
+        "label": "PR #178",
+        "url": "https://github.com/matjussu/OrientAI/pull/178"
+      }
+    ]
   },
   {
     "nom": "Lot 1 (09/2026) - Dire vrai et dire tout dans les fiches",
@@ -167,5 +172,12 @@
     "statut": "attente",
     "horizon": "Backlog, à instruire à froid",
     "resume": "Agacement fondateur acté le 16/07 : échecs de deploy récurrents, env PR parasites, incidents passés (502, volume). Chantier d'instruction : diagnostiquer les causes, comparer les options (Railway durci, alternative EU type Scaleway/OVH cohérente souveraineté), sans urgence tant que le canary veille."
+  },
+  {
+    "nom": "Dette : mise en ligne automatique de la prod en echec",
+    "statut": "a_venir",
+    "horizon": "A regler avant la demo",
+    "resume": "Le build Railway declenche par chaque merge echoue systematiquement (au moins depuis le 05/09 : formations.json est gitignore, le COPY echoue). La prod ne change qu'avec un deploiement manuel. Mesure : statuts GitHub deployments lus par Claudette le 23/09 (echecs 05/09 12:46Z et 13:37Z, 23/09 07:49Z).",
+    "liens": []
   }
 ]
