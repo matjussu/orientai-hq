@@ -1,6 +1,14 @@
 {
- "genere_le": "2026-09-23T06:53:08Z",
+ "genere_le": "2026-09-23T07:45:35Z",
  "prs": [
+  {
+   "mergedAt": null,
+   "number": 177,
+   "state": "OPEN",
+   "title": "feat(eval): lot 0, banc versionné + contrôle des chiffres + clé stable des fiches",
+   "url": "https://github.com/matjussu/OrientAI/pull/177",
+   "repo": "OrientAI"
+  },
   {
    "mergedAt": null,
    "number": 155,
@@ -247,14 +255,6 @@
    "state": "MERGED",
    "title": "chore(deploy): Option C — index+quads dans l'image, abandon volume (ordre 1535)",
    "url": "https://github.com/matjussu/OrientAI/pull/153",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-06-12T13:41:43Z",
-   "number": 152,
-   "state": "MERGED",
-   "title": "chore(deploy): Dockerfile embarque le corpus 52040 (alignement prod Railway, ordre 1535)",
-   "url": "https://github.com/matjussu/OrientAI/pull/152",
    "repo": "OrientAI"
   },
   {

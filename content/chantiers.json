@@ -18,12 +18,12 @@
   {
     "nom": "Lot 0 (09/2026) - Le banc devient le gate",
     "statut": "en_cours",
-    "horizon": "Dispatche a Claudette le 23/09 (ordre 2026-09-23-0817), estimation 1 a 2 j, plafond 10 USD",
-    "resume": "Banc du 05/09 industrialise dans src/eval/battery/ (commande unique, agregation par domaine), controle deterministe des chiffres cites en metrique de tete, relevance_set rapatrie et cle d'id corrigee, reference local 2,04 rejouee, premier point Mistral Large. Sert aussi le tableau comparatif de la demo investisseurs.",
+    "horizon": "Livre le 23/09 (PR #177, 4,80 USD mesures), en attente du go merge de Matteo",
+    "resume": "Banc industrialise (src/eval/battery, une commande, 33 tests), reproduit a l'identique les moyennes du 05/09. Resultats 23/09 : prod 1,99 (bruit vs 2,04) ; Mistral Large seul 3,20 mais 94 % des tours avec erreur factuelle et 0 chiffre verifiable ; prod : 58 % des chiffres cites retrouves dans une fiche exposee (hasard 33 %). recall@10 serving 0,616 (86 q, borne basse). Conclusion : un Mistral seul n'est pas presentable, la donnee verifiee est le produit.",
     "liens": [
       {
-        "label": "Rapport section 7",
-        "url": "https://github.com/matjussu/OrientAI/blob/main/results/jarvis_analyse_2026-09-05/RAPPORT.md"
+        "label": "PR #177",
+        "url": "https://github.com/matjussu/OrientAI/pull/177"
       }
     ]
   },
