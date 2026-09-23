@@ -30,7 +30,7 @@
   {
     "nom": "Donnee verticale Info + Sante + Maths (09/2026)",
     "statut": "en_cours",
-    "horizon": "Etape A mergee (7aeed78). Etape B-1 (couts, alternance, insertion) mergee le 23/09 (PR #179, 7629780 ; verifiee 127/127 contre les sources publiques ; validee par Matteo). Etape B-2 (sante : passage MMOPK national, places et taux publies par 10 universites, reforme 2027) lancee le 23/09 (ordre 2026-09-23-1252). Puis C base structuree, D format x modele.",
+    "horizon": "Etapes A et B terminees et mergees le 23/09 (A 7aeed78 ; B-1 couts/alternance/insertion 7629780 ; B-2 sante a0ee8a6). Chaque etape verifiee independamment par Jarvis contre les sources officielles et validee par Matteo dans l'explorateur. Suite proposee : C base structuree, puis D format x modele au banc (premiere mesure du gain sur les reponses).",
     "resume": "Point de depart mesure le 23/09 sur 2 097 formations (chiffres corriges le 23/09 a 10h) : texte lu par le modele faux sur 2 092 (repartition des admis appelee taux d'acces), 1 652 'origine Ile-de-France' hors IDF, 803 mal classees, 0 cout, 0 reussite PASS/LAS. Sources officielles inventoriees (couts ONISEP + Service-Public, capacites MMOPK par universite, taux nationaux SIES ; pas de reussite PASS/LAS par universite). Reforme sante 2027 (voie unique) annoncee le 17/04/2026, texte non publie. Revue Matteo a chaque etape via l'explorateur prive.",
     "liens": [
       {
@@ -40,6 +40,10 @@
       {
         "label": "PR #179",
         "url": "https://github.com/matjussu/OrientAI/pull/179"
+      },
+      {
+        "label": "PR #180",
+        "url": "https://github.com/matjussu/OrientAI/pull/180"
       }
     ]
   },

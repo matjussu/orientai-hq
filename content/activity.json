@@ -1,14 +1,6 @@
 {
- "genere_le": "2026-09-23T10:52:16Z",
+ "genere_le": "2026-09-23T11:34:15Z",
  "prs": [
-  {
-   "mergedAt": null,
-   "number": 155,
-   "state": "CLOSED",
-   "title": "fix(factcard): attribution + labellisation salaire insertion_pro (sourçage R6-R9)",
-   "url": "https://github.com/matjussu/OrientAI/pull/155",
-   "repo": "OrientAI"
-  },
   {
    "mergedAt": null,
    "number": 35,
@@ -24,6 +16,14 @@
    "title": "docs(animation): 3 directions design animation page discussion [WIP for Matteo review]",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/34",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-09-23T11:32:25Z",
+   "number": 180,
+   "state": "MERGED",
+   "title": "feat(donnee): étape B-2, accès aux études de santé (PASS, LAS)",
+   "url": "https://github.com/matjussu/OrientAI/pull/180",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-09-23T10:49:49Z",
