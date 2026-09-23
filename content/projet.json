@@ -1,51 +1,51 @@
 {
-  "phase": "Analyse complete livree et posee sur main (05/09, REPRISE.md = point de reprise) : 3 decisions a trancher, lot 0 dispatchable",
+  "phase": "Objectif demo investisseurs (Info + Sante, maths en porte d'entree). Donnee verticale : etapes A (corriger) et B (couts, alternance, insertion, sante) terminees et mergees le 23/09. Prochaine etape : C base structuree, puis D format x modele au banc.",
   "jalon_central": "Produit renommé, refait, de vraie qualité = ticket d'entrée pour la levée. Avant cela : premier client payant visé sous 12 mois (institutions).",
-  "maj": "2026-09-05",
+  "maj": "2026-09-23",
   "metriques": [
     {
-      "label": "Batterie Jarvis 05/09 (juge Opus 5, 67 tours, moy. 4 criteres /5)",
-      "valeur": "2,04",
-      "note": "GPT-5.5 sans donnee 4,28 ; Sonnet 5 sans donnee 3,98 ; agent a outils Sonnet 4,01 ; agent Mistral 3,28"
+      "label": "Banc lot 0 (23/09, juge Opus, 67 tours, moy. 4 criteres /5)",
+      "valeur": "1,99 (prod)",
+      "note": "Mistral Large seul 3,20 mais erreur factuelle sur 94 % des tours et 0 chiffre verifiable ; 05/09 : GPT-5.5 seul 4,28"
     },
     {
-      "label": "Refus (pipeline servi)",
-      "valeur": "40 %",
-      "note": "0 % pour tous les modeles seuls"
+      "label": "Chiffres cites retrouves dans une fiche exposee (prod)",
+      "valeur": "58 %",
+      "note": "temoin de hasard 33 % ; Mistral Large seul 0 %"
     },
     {
-      "label": "Erreurs factuelles",
-      "valeur": "16 % (servi) / 62 % (Mistral libere) / 21 % (agent Sonnet) / 1 % (GPT seul)",
-      "note": "le mode strict etait le seul garde-fou de Mistral medium"
+      "label": "Texte des fiches lu par le modele, 3 domaines",
+      "valeur": "100 % juste (etape A)",
+      "note": "avant : 0,2 % sur la repartition des admis, 19,5 % sur l'origine geographique ; verif Jarvis 180/180 valeurs contre l'API officielle"
     },
     {
-      "label": "Apport des fiches retrouvees a Sonnet 5",
-      "valeur": "-0,12 en references",
-      "note": "3,47 sans fiche, 3,35 avec : contribution nulle ou negative du retrieval actuel"
+      "label": "Cout de scolarite renseigne",
+      "valeur": "83 % info / 90 % sante / 93 % maths",
+      "note": "0 % avant ; apprentissage gratuit pour l'apprenti (Code du travail L6211-1) ; verif Jarvis 127/127"
     },
     {
-      "label": "Cout de l'analyse",
-      "valeur": "~19 USD",
-      "note": "sous les 20 EUR ; credits OpenAI epuises (contre-juge partiel)"
+      "label": "Passage PASS/LAS en MMOPK",
+      "valeur": "800/800 fiches (national)",
+      "note": "PASS 47,5 %, LAS 25,7 % (SIES nov. 2025) ; places de 9 universites sur 10 ; verif Jarvis 89 valeurs sur documents officiels"
     },
     {
-      "label": "Canary prod",
-      "valeur": "NON ARMÉ",
-      "note": "secret GitHub ORIENTIA_API_KEY à poser (Matteo)"
+      "label": "Donnee servie en prod",
+      "valeur": "ancienne base (2e4276e6155b)",
+      "note": "les etapes A/B ne sont pas encore en prod ; mise en ligne automatique Railway en echec (dette)"
     }
   ],
   "attentes": [
     {
-      "qui": "Matteo + Ella",
-      "quoi": "Trancher les 3 decisions du 05/09 (modele, lookup structure, ce qu'on vend)"
+      "qui": "Matteo",
+      "quoi": "Go pour l'etape C (base structuree) apres le /clear de Jarvis et Claudette"
     },
     {
       "qui": "Matteo",
-      "quoi": "Go pour dispatcher le lot 0 a Claudette (independant des decisions)"
+      "quoi": "Valider la grille de l'etape D (3 formats x 2-3 modeles au banc)"
     },
     {
-      "qui": "Matteo",
-      "quoi": "Recharger les credits OpenAI si on veut completer le contre-juge GPT"
+      "qui": "Jarvis + Claudette",
+      "quoi": "Reparer la mise en ligne automatique de la prod avant la demo"
     },
     {
       "qui": "Matteo",
@@ -53,15 +53,7 @@
     },
     {
       "qui": "Matteo + Ella",
-      "quoi": "Présélectionner 3 noms dans la shortlist, puis antériorité INPI manuelle"
-    },
-    {
-      "qui": "Matteo",
-      "quoi": "Trancher le gratuit individuel (option A ou C, tendance C)"
-    },
-    {
-      "qui": "Matteo",
-      "quoi": "Présenter la vision à Ella et remonter ses retours"
+      "quoi": "Presenter la direction demo (Info + Sante) a Ella ; noms (shortlist, INPI) ; gratuit individuel A ou C"
     }
   ]
 }
