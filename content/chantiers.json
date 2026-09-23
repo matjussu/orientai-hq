@@ -17,9 +17,9 @@
   },
   {
     "nom": "Lot 0 (09/2026) - Le banc devient le gate",
-    "statut": "propose",
-    "horizon": "1 a 2 j Claudette, ~3 USD par passage",
-    "resume": "Batterie 60 conversations + juge Opus + controle deterministe des chiffres cites = gate de tout merge. Reference : local 2,04. Cible lot 2 >= 3,3, finale >= 4,0.",
+    "statut": "en_cours",
+    "horizon": "Dispatche a Claudette le 23/09 (ordre 2026-09-23-0817), estimation 1 a 2 j, plafond 10 USD",
+    "resume": "Banc du 05/09 industrialise dans src/eval/battery/ (commande unique, agregation par domaine), controle deterministe des chiffres cites en metrique de tete, relevance_set rapatrie et cle d'id corrigee, reference local 2,04 rejouee, premier point Mistral Large. Sert aussi le tableau comparatif de la demo investisseurs.",
     "liens": [
       {
         "label": "Rapport section 7",
@@ -115,9 +115,9 @@
   },
   {
     "nom": "H1 lot 2 - Retrieval anti-refus (priorité fondateur)",
-    "statut": "en_cours",
+    "statut": "termine",
     "horizon": "Démarré le 16/07 (go Jarvis post-rafale)",
-    "resume": "Répondre à plus de questions sans perdre la véracité : set de pertinence labellisé par agents, fix racine de la verbalisation des fiches annexes puis simplification des 6 index, fix du routing salaire, multi-tour fiable (réécriture standalone conditionnelle), évaluation d'un reranker. Cible chiffrée : baisse nette des refus sur le banc 497 questions à groundedness constante. Extension 16/07 (session utilisateur 8 questions) : données coûts de scolarité, fiches concept génériques (BUT vs BTS, PASS), géo confirmée priorité 1 (le récit Nantes comparé à Draguignan/Paris est le seul raté de la session)."
+    "resume": "Remplace par les lots 0-5 de l analyse du 05/09 (non livre en l etat ; set de pertinence 135/387 repris dans le lot 0). Répondre à plus de questions sans perdre la véracité : set de pertinence labellisé par agents, fix racine de la verbalisation des fiches annexes puis simplification des 6 index, fix du routing salaire, multi-tour fiable (réécriture standalone conditionnelle), évaluation d'un reranker. Cible chiffrée : baisse nette des refus sur le banc 497 questions à groundedness constante. Extension 16/07 (session utilisateur 8 questions) : données coûts de scolarité, fiches concept génériques (BUT vs BTS, PASS), géo confirmée priorité 1 (le récit Nantes comparé à Draguignan/Paris est le seul raté de la session)."
   },
   {
     "nom": "H1 lot 3 - Socle mémoire de trajectoire",
