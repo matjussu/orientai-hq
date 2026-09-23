@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-09-23",
+    "titre": "Etape C : base structuree SQLite, une ligne par chiffre avec sa source, fonctions a filtres fermes pour le modele ; 6 choix du contrat tranches",
+    "statut": "acte",
+    "qui": "Matteo",
+    "pourquoi": "Contrat de Claudette (PR #182) relu et contre-verifie par Jarvis. SQLite plutot que DuckDB (0,46 ms contre 5,0 par requete, aucune dependance, ouvrable par Matteo). Matteo 23/09 (Telegram 10619) suit les 6 recos : 480 masters via MonMaster re-telecharge ; perimetre maths tel quel, BCPST compris ; paramedical dedans ; debouches hors base (source non verifiee) ; distance a vol d'oiseau, dite dans la reponse ; chiffres lus dans le corpus B-2 verifie. Exigence Matteo : garder la main (page base en clair, filtres dans l'explorateur, 20 requetes-tests rejouees cote a cote)."
+  },
+  {
+    "date": "2026-09-23",
     "titre": "Etape B donnee reduite a l'essentiel de la demo : couts, alternance, insertion, puis sante",
     "statut": "acte",
     "qui": "Matteo",
