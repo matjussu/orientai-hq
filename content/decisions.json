@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-09-24",
+    "titre": "Hebergement du modele : API Mistral plutot qu'auto-hebergement ; donnees en France a instruire",
+    "statut": "ouvert",
+    "qui": "Matteo (reflexion 24/09, Telegram 10666), avis Jarvis 10667",
+    "pourquoi": "Usage tres saisonnier (Parcoursup, fin d'annee) : l'API se paie a l'usage, un GLM 5.2 auto-heberge demande ~8 GPU H200 allumes en permanence (744B parametres, ~40B actifs, fiche HF ; ~20 k USD/mois estime, non devise). Les poids ouverts restent la porte de sortie (meme modele ailleurs si Mistral change). Tout via l'API Mistral : un seul acteur francais ; GLM 5.2 y est servi sans modification (doc Mistral). Consequence : challengers hors Mistral (GLM-5.3-Flash, MiniMax M3, Qwen3.8-27B) sortis du banc, gardes en veille. Donnees : le point d'acces Europe (api.eu.mistral.ai, annonce 11/08) garantit l'UE, pas la France ; notre code appelle aujourd'hui le point d'acces par defaut (src/api/server.py:148) ; backend sur Railway (societe US) a auditer. RGPD = UE ; France stricte = argument secteur public (SecNumCloud) a confirmer aupres de Mistral."
+  },
+  {
     "date": "2026-09-23",
     "titre": "Etape D : grille 3 formats x 3 modeles a poids ouverts, via l'API Mistral, budget ~30 USD",
     "statut": "acte",

@@ -1,7 +1,7 @@
 {
-  "phase": "Objectif demo investisseurs (Info + Sante, maths en porte d'entree). Donnee verticale A, B, C mergees ; D faite le 23/09 : format actuel garde, choix du modele Medium vs GLM 5.2 a trancher (GLM : autant de chiffres justes, 3x moins d'erreurs de fait au juge). Ensuite le cerveau (outils sur la base).",
+  "phase": "Objectif demo investisseurs (Info + Sante, maths en porte d'entree). Donnee verticale A, B, C mergees ; D faite le 23/09 et mergee le 24/09 : format actuel garde, choix du modele Medium vs GLM 5.2 a trancher (GLM : autant de chiffres justes, 3x moins d'erreurs de fait au juge). Ensuite le cerveau (outils sur la base).",
   "jalon_central": "Produit renommé, refait, de vraie qualité = ticket d'entrée pour la levée. Avant cela : premier client payant visé sous 12 mois (institutions).",
-  "maj": "2026-09-23",
+  "maj": "2026-09-24",
   "metriques": [
     {
       "label": "Base structuree etape C (23/09)",
@@ -47,7 +47,7 @@
   "attentes": [
     {
       "qui": "Matteo",
-      "quoi": "Trancher Medium vs GLM 5.2 (reco : banc de confirmation), et go merge #185"
+      "quoi": "Go banc reduit Medium vs GLM 5.2 vs GLM 5.3 (API Mistral, juge qui voit les fiches) ; hebergement : API Mistral, donnees France a confirmer"
     },
     {
       "qui": "Jarvis + Claudette",

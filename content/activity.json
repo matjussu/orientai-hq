@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-09-23T11:40:47Z",
+ "genere_le": "2026-09-24T07:09:18Z",
  "prs": [
   {
    "mergedAt": null,
@@ -16,6 +16,46 @@
    "title": "docs(animation): 3 directions design animation page discussion [WIP for Matteo review]",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/34",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-09-24T07:06:27Z",
+   "number": 185,
+   "state": "MERGED",
+   "title": "feat(etape-d): grille format x modele au banc vertical (decision : A x Medium ; constat GLM)",
+   "url": "https://github.com/matjussu/OrientAI/pull/185",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-09-23T13:37:29Z",
+   "number": 184,
+   "state": "MERGED",
+   "title": "fix(base-c): indicateurs InserSup perdus, audit des tables annexes (contrat C v1.4)",
+   "url": "https://github.com/matjussu/OrientAI/pull/184",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-09-23T13:03:16Z",
+   "number": 182,
+   "state": "MERGED",
+   "title": "docs(donnee): contrat v0 de l'étape C, base structurée",
+   "url": "https://github.com/matjussu/OrientAI/pull/182",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-09-23T13:03:13Z",
+   "number": 183,
+   "state": "MERGED",
+   "title": "feat(donnee): étape C, base structurée SQLite, outils, gate et audit",
+   "url": "https://github.com/matjussu/OrientAI/pull/183",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-09-23T11:46:58Z",
+   "number": 181,
+   "state": "MERGED",
+   "title": "docs(reprise): état au 23/09/2026 après l'étape B-2",
+   "url": "https://github.com/matjussu/OrientAI/pull/181",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-09-23T11:32:25Z",
@@ -215,46 +255,6 @@
    "state": "MERGED",
    "title": "Data fills phase 1a : typage + RNCP + lycée pro insertion + onisep niveau + ROME fact_card",
    "url": "https://github.com/matjussu/OrientAI/pull/161",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-06-13T21:27:12Z",
-   "number": 160,
-   "state": "MERGED",
-   "title": "fix(api): cap history content 3000 -> 9000 (débloque multi-tour récit)",
-   "url": "https://github.com/matjussu/OrientAI/pull/160",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-06-13T20:25:27Z",
-   "number": 159,
-   "state": "MERGED",
-   "title": "feat(narrative): R2 multi-tour A+B — accumulation profil (stacked sur #158)",
-   "url": "https://github.com/matjussu/OrientAI/pull/159",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-06-13T20:23:37Z",
-   "number": 158,
-   "state": "MERGED",
-   "title": "feat(narrative): mode récit conseiller (R1 1a-1e) — flag-gated, dormant",
-   "url": "https://github.com/matjussu/OrientAI/pull/158",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-06-13T20:23:11Z",
-   "number": 157,
-   "state": "MERGED",
-   "title": "fix(scope): filet déterministe détresse vitale indirecte (R07)",
-   "url": "https://github.com/matjussu/OrientAI/pull/157",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-06-13T13:51:53Z",
-   "number": 156,
-   "state": "MERGED",
-   "title": "fix(factcard): attribution + labellisation salaire insertion_pro (sourçage R6-R9)",
-   "url": "https://github.com/matjussu/OrientAI/pull/156",
    "repo": "OrientAI"
   },
   {
