@@ -46,8 +46,8 @@
   ],
   "attentes": [
     {
-      "qui": "Matteo",
-      "quoi": "Go banc reduit Medium vs GLM 5.2 vs GLM 5.3 (API Mistral, juge qui voit les fiches) ; hebergement : API Mistral, donnees France a confirmer"
+      "qui": "Claudette + Jarvis",
+      "quoi": "Banc de confirmation en cours (ordre 24/09 10h20) : Medium (outil repare), GLM 5.2, GLM 5.3, Small 4 (temoin souverain), API Mistral Europe, juge qui voit les fiches ; gate protocole v0.3 avant la grille"
     },
     {
       "qui": "Jarvis + Claudette",
