@@ -1,5 +1,5 @@
 {
-  "phase": "Objectif demo investisseurs (Info + Sante, maths en porte d'entree). Donnee verticale A, B, C mergees ; D faite le 23/09 et mergee le 24/09 : format actuel garde, choix du modele Medium vs GLM 5.2 a trancher (GLM : autant de chiffres justes, 3x moins d'erreurs de fait au juge). Ensuite le cerveau (outils sur la base).",
+  "phase": "Objectif demo investisseurs (Info + Sante, maths en porte d'entree). Donnee verticale A, B, C mergees ; D faite le 23/09 et mergee le 24/09 : format actuel garde, modele choisi le 24/09 : GLM 5.3 avec outil (12,7 % d'erreurs de fait contre 75,9 % pour Medium). Ensuite le cerveau (outils sur la base).",
   "jalon_central": "Produit renommé, refait, de vraie qualité = ticket d'entrée pour la levée. Avant cela : premier client payant visé sous 12 mois (institutions).",
   "maj": "2026-09-24",
   "metriques": [
@@ -46,8 +46,8 @@
   ],
   "attentes": [
     {
-      "qui": "Claudette + Jarvis",
-      "quoi": "Banc de confirmation en cours (ordre 24/09 10h20) : Medium (outil repare), GLM 5.2, GLM 5.3, Small 4 (temoin souverain), API Mistral Europe, juge qui voit les fiches ; gate protocole v0.3 avant la grille"
+      "qui": "Claudette",
+      "quoi": "Rapport du banc de confirmation, onglet comparatif, PR (modele retenu : GLM 5.3 + outil)"
     },
     {
       "qui": "Matteo",

@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-09-24",
+    "titre": "Modele du cerveau : GLM 5.3 avec outil de lecture des fiches (via l'API Mistral Europe)",
+    "statut": "acte",
+    "qui": "Matteo (Telegram 10697), reco Jarvis",
+    "pourquoi": "Banc de confirmation du 24/09 (protocole v0.3.1 ecrit avant, 8 combinaisons x 79 tours, juge Opus a l'aveugle qui voit les fiches, 632/632 verdicts) : C x GLM 5.3 = 12,7 % de reponses avec erreur de fait contre 75,9 % pour Medium (prod), ecart -63,3 pts [-74,7 ; -51,9] ; chiffres attendus cites justes 80,5 % (non inferieur a 81,7 %) ; note du juge 4,45 contre 3,31 ; outil appele sur 91 % des tours ; 0,027 USD par tour contre 0,021. Recompte independant Jarvis depuis les verdicts bruts : identique. Licence GLM 5.3 : contrainte seulement pour les hebergeurs MaaS au-dela de 10 Md$ de CA, produit final exclu. Temoin souverain Mistral Small 4 ecarte (88 % d'erreurs). Rejugement de controle prepare, non joue (decision Matteo) : accord du juge dans cette configuration non mesure. Limite : exposition gelee (bonnes fiches fournies), donc borne haute ; le bout-en-bout se mesurera avec le cerveau v2. Cout du banc : 10,44 USD."
+  },
+  {
+    "date": "2026-09-24",
     "titre": "Hebergement du modele : API Mistral plutot qu'auto-hebergement ; donnees en France a instruire",
     "statut": "ouvert",
     "qui": "Matteo (reflexion 24/09, Telegram 10666), avis Jarvis 10667",
