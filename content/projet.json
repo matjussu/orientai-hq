@@ -50,6 +50,10 @@
       "quoi": "Banc de confirmation en cours (ordre 24/09 10h20) : Medium (outil repare), GLM 5.2, GLM 5.3, Small 4 (temoin souverain), API Mistral Europe, juge qui voit les fiches ; gate protocole v0.3 avant la grille"
     },
     {
+      "qui": "Matteo",
+      "quoi": "Relire le contrat du cerveau (explorateur, onglet Cerveau) et trancher ses 7 choix"
+    },
+    {
       "qui": "Jarvis + Claudette",
       "quoi": "Reparer la mise en ligne automatique de la prod avant la demo"
     },
