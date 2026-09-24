@@ -46,12 +46,8 @@
   ],
   "attentes": [
     {
-      "qui": "Claudette",
-      "quoi": "Rapport du banc de confirmation, onglet comparatif, PR (modele retenu : GLM 5.3 + outil)"
-    },
-    {
       "qui": "Matteo",
-      "quoi": "Relire le contrat du cerveau (explorateur, onglet Cerveau) et trancher ses 7 choix"
+      "quoi": "Trancher les 7 choix du contrat du cerveau (explorateur, onglet Cerveau)"
     },
     {
       "qui": "Jarvis + Claudette",
