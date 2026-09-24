@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-09-24",
+    "titre": "Contrat du cerveau v2 valide : 7 choix selon la reco",
+    "statut": "acte",
+    "qui": "Matteo (Telegram 10703)",
+    "pourquoi": "(1) v2 construit a cote de la prod, qui reste en ligne tant que le v2 ne la bat pas ; (2) reponse affichee apres verification des chiffres, etapes de recherche visibles pendant l'attente ; (3) profil de l'eleve garde le temps de la conversation ; (4) hors Info/Sante/Maths : reponse generale honnete sans chiffres, ancien RAG de cote ; (5) au plus 6 appels d'outils par message ; (6) chiffre non verifiable : 1 reecriture, sinon phrase retiree et tracee ; (7) masters inclus dans la demo. Contrat : ~/projets/_orientai-ref/cerveau-2026-09/CONTRAT-cerveau.md, gate F 30 questions (sha 5c78dc6e9001)."
+  },
+  {
+    "date": "2026-09-24",
     "titre": "Modele du cerveau : GLM 5.3 avec outil de lecture des fiches (via l'API Mistral Europe)",
     "statut": "acte",
     "qui": "Matteo (Telegram 10697), reco Jarvis",

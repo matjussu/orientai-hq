@@ -66,7 +66,7 @@
   {
     "nom": "Le cerveau : pipeline v2 (09-10/2026)",
     "statut": "en_cours",
-    "horizon": "Contrat v0 ecrit le 24/09, a valider par Matteo (7 choix) ; ensuite instrument multi-version puis v2 minimal",
+    "horizon": "Contrat valide le 24/09 (7 choix selon la reco) ; ensuite instrument multi-version, outils manquants, v2 minimal",
     "resume": "Pipeline v2 construit a cote de la prod (v1 inchange) : filtre de securite repris, cerveau = modele choisi au banc E + outils a filtres fermes sur la base C (chercher_formations, chercher_masters, lire_fiche, trouver_commune, lister_valeurs existants ; trouver_formation, comparer, mettre_a_jour_profil a creer), verificateur de chiffres avant affichage, profil de l'eleve le temps de la conversation, regle de clarification unique. Gate F : 30 questions-tests ecrites avant le code (12 recherche, 8 noms, 5 clarification, 2 multi-tour, 3 honnetete), 102 fiches attendues tirees du gate C et du banc vertical (officiels). Etat des lieux du v1 (17 etages, 67 tours) publie le 24/09 dans l'explorateur, meme format pour suivre chaque version.",
     "liens": []
   },
