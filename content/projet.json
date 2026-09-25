@@ -4,6 +4,11 @@
   "maj": "2026-09-25",
   "metriques": [
     {
+      "label": "v2 minimal (etape 3, 25/09) : erreurs de fait, banc vertical 79 reponses",
+      "valeur": "19 % (prod 32 %)",
+      "note": "echantillon 25 conversations : v2 15 %, prod 29 %, ChatGPT avec recherche 0 % ; note juge 4,27 (prod 2,26, ChatGPT 4,67) ; 2 refus sur 79 (prod 26) ; 100 % des chiffres affiches adosses a la base ; 20 s en mediane, 0,056 USD par reponse. Recompte Jarvis identique."
+    },
+    {
       "label": "Base structuree etape C (23/09)",
       "valeur": "3 945 formations, 172 981 chiffres",
       "note": "chaque chiffre avec source, millesime et ligne officielle ; gate 20/20 ; verif independante Jarvis 0 ecart sur 136 942 valeurs"
@@ -46,8 +51,8 @@
   ],
   "attentes": [
     {
-      "qui": "Claudette, puis Jarvis et Matteo",
-      "quoi": "Etape 3 (v2 minimal) : contrat valide par Matteo le 25/09 a 19h47 (6 choix, budget 15 USD Mistral). En cours : merge des 2 PR du contrat (#190, #191), puis code et mesure par paliers (essai a blanc, gate F, bancs). Juge sur go separe de Matteo."
+      "qui": "Matteo",
+      "quoi": "Etape 3 (v2 minimal) livree et mesuree le 25/09 : go merge de la PR #192 (tests verts, rien en prod). Ensuite etape 4 : prompt de conseiller, connaissances generales cadrees, vitesse."
     },
     {
       "qui": "Jarvis + Claudette",
