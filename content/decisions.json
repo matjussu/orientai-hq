@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-09-25",
+    "titre": "Etape 3 : contrat valide (6 choix) ; 2026 : on garde ce que le modele voit deja",
+    "statut": "acte",
+    "qui": "Matteo (Telegram 10783)",
+    "pourquoi": "Contrat de l'etape 3 relu par Jarvis (recompte independant : 341 chiffres attendus du banc vertical, dont 130 taux d'acces et 130 places ; fiche Parcoursup de 43 a 10 chiffres en mediane). Choix : fiche = l'essentiel par defaut (taux d'acces, places, repartition des admis par bac, candidats, capacite des masters, chiffres nationaux sante), detail a la demande ; insertion dans l'essentiel, cout a la demande ; un chiffre cite par l'eleve peut etre repris, marque comme tel ; pas de route d'API en prod a cette etape ; lot 0 non juge ; budget Mistral 15 USD par paliers avec arret automatique, juge sur go separe. Precision sur 2026 : 'rien de 2026' veut dire ne pas ajouter de donnees 2026, pas retirer ce qui est deja montre (capacites 2026 des masters, capacites sante rentree 2026, couts, presence de la fiche) ; but : ne pas regresser. Places et voeux 2026 restent non montres."
+  },
+  {
+    "date": "2026-09-25",
     "titre": "Pas de rotation de la cle ORIENTIA_API_KEY",
     "statut": "acte",
     "qui": "Matteo (Telegram 10778)",

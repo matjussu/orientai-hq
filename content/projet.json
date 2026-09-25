@@ -47,7 +47,7 @@
   "attentes": [
     {
       "qui": "Claudette, puis Jarvis et Matteo",
-      "quoi": "Etape 3 (v2 minimal) lancee le 25/09 a 19h07 (ordre 2026-09-25-1907) : phase A en cours = contrat ecrit avant tout code (outils a creer, verificateur, prompt v0, liste 'essentiel de la fiche' mesuree sur les attendus des bancs, regle de decision et budget). Relecture Jarvis, choix a valider par Matteo, puis code."
+      "quoi": "Etape 3 (v2 minimal) : contrat valide par Matteo le 25/09 a 19h47 (6 choix, budget 15 USD Mistral). En cours : merge des 2 PR du contrat (#190, #191), puis code et mesure par paliers (essai a blanc, gate F, bancs). Juge sur go separe de Matteo."
     },
     {
       "qui": "Jarvis + Claudette",
