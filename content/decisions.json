@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-09-25",
+    "titre": "Pas de rotation de la cle ORIENTIA_API_KEY",
+    "statut": "acte",
+    "qui": "Matteo (Telegram 10778)",
+    "pourquoi": "La cle Bearer de l'API (service Railway orientia-api) s'est affichee dans le terminal local de Claudette le 25/09 vers 11h28, sans sortir de la machine. Matteo juge que ce n'est pas un probleme : pas de rotation."
+  },
+  {
+    "date": "2026-09-25",
     "titre": "Rien de 2026 pour l'instant : on reste sur la session 2025",
     "statut": "acte",
     "qui": "Matteo (Telegram 10773)",

@@ -46,8 +46,8 @@
   ],
   "attentes": [
     {
-      "qui": "Jarvis + Claudette",
-      "quoi": "Etape 3 (v2 minimal) au prochain demarrage : contrat avant code, avec la liste 'essentiel de la fiche' mesuree sur les attendus des bancs, a valider par Matteo"
+      "qui": "Claudette, puis Jarvis et Matteo",
+      "quoi": "Etape 3 (v2 minimal) lancee le 25/09 a 19h07 (ordre 2026-09-25-1907) : phase A en cours = contrat ecrit avant tout code (outils a creer, verificateur, prompt v0, liste 'essentiel de la fiche' mesuree sur les attendus des bancs, regle de decision et budget). Relecture Jarvis, choix a valider par Matteo, puis code."
     },
     {
       "qui": "Jarvis + Claudette",
