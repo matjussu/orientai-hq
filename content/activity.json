@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-09-25T11:26:43Z",
+ "genere_le": "2026-09-25T12:35:07Z",
  "prs": [
   {
    "mergedAt": null,
@@ -16,6 +16,14 @@
    "title": "docs(animation): 3 directions design animation page discussion [WIP for Matteo review]",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/34",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-09-25T12:26:20Z",
+   "number": 188,
+   "state": "MERGED",
+   "title": "feat(eval): instrument multi-version et référence figée du cerveau v2 (étape 1)",
+   "url": "https://github.com/matjussu/OrientAI/pull/188",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-09-25T11:24:39Z",
@@ -240,14 +248,6 @@
    "title": "feat(recit): câble l'event structured live (rendu riche chat = preview /recit)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/48",
    "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-06-15T09:04:51Z",
-   "number": 163,
-   "state": "MERGED",
-   "title": "feat(narrative): forme adaptative du mode récit - formats routés + sortie typée (ordre 1926)",
-   "url": "https://github.com/matjussu/OrientAI/pull/163",
-   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-06-15T08:58:46Z",
