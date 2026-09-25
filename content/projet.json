@@ -46,8 +46,8 @@
   ],
   "attentes": [
     {
-      "qui": "Matteo",
-      "quoi": "Go merge #187 (etape 0 : contrat et gate F versionnes dans docs/cerveau/, verifie par Jarvis) ; recharger les credits OpenAI et go etape 1 (instrument multi-version, ~5 USD OpenAI estime, plafond propose 8 USD)"
+      "qui": "Jarvis + Claudette",
+      "quoi": "Etape 1 en cours (instrument multi-version, go Matteo 25/09 11h24, plafond OpenAI 8 USD) : protocole relu par Jarvis avant tout appel payant, puis run prod + ChatGPT seul sur les deux bancs"
     },
     {
       "qui": "Jarvis + Claudette",

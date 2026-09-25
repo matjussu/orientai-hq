@@ -1,14 +1,6 @@
 {
- "genere_le": "2026-09-25T10:41:09Z",
+ "genere_le": "2026-09-25T11:26:43Z",
  "prs": [
-  {
-   "mergedAt": null,
-   "number": 187,
-   "state": "OPEN",
-   "title": "docs(cerveau): contrat v1.1 et gate F dans docs/cerveau/ (étape 0)",
-   "url": "https://github.com/matjussu/OrientAI/pull/187",
-   "repo": "OrientAI"
-  },
   {
    "mergedAt": null,
    "number": 35,
@@ -24,6 +16,14 @@
    "title": "docs(animation): 3 directions design animation page discussion [WIP for Matteo review]",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/34",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-09-25T11:24:39Z",
+   "number": 187,
+   "state": "MERGED",
+   "title": "docs(cerveau): contrat v1.1 et gate F dans docs/cerveau/ (étape 0)",
+   "url": "https://github.com/matjussu/OrientAI/pull/187",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-09-24T15:05:57Z",
