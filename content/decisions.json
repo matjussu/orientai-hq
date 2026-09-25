@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-09-25",
+    "titre": "Reference de mesure du v2 : prod telle que servie + ChatGPT avec recherche web, figees une fois",
+    "statut": "acte",
+    "qui": "Matteo (Telegram 10728-10730)",
+    "pourquoi": "Le but est de battre ce que les gens utilisent : la cible devient GPT-5.5 AVEC l'outil de recherche web (API Responses, l'IA decide seule de chercher), pas le modele seul (lecture initiale de Jarvis, corrigee). La prod est rejouee une fois car jamais mesuree telle que l'eleve la voit : le run du 23/09 passait par pipeline.answer (avec controles), l'app appelle answer_stream (sans) ; jamais jouee sur le banc vertical ni avec le juge qui voit les fiches. Les deux runs sont la reference FIGEE pour toute la construction du v2 : reponses, traces et manifeste versionnes ; chaque version du v2 passe par le meme lanceur, memes bancs, meme juge, meme rubrique ; si le juge change, on rejuge les reponses stockees sans regenerer. Limite : ChatGPT evolue, la reference est une photo datee. Budget : OpenAI 15 USD max (web search 10 USD / 1000 appels + contenu lu au prix d'entree, page officielle relue le 25/09), Mistral 8 USD max. Juge : reco Jarvis = vertical seulement (158 reponses, un passage), go de Matteo redemande apres les runs."
+  },
+  {
     "date": "2026-09-24",
     "titre": "Contrat du cerveau v2 valide : 7 choix selon la reco",
     "statut": "acte",
