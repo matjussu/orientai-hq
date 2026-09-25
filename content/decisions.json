@@ -1,10 +1,10 @@
 [
   {
     "date": "2026-09-25",
-    "titre": "Ouverte : definition des chiffres de la base C (propositions, admis) et correction du juge",
-    "statut": "ouvert",
-    "qui": "Jarvis (reco), Matteo (a trancher, Telegram 10742)",
-    "pourquoi": "Arbitrage des 8 erreurs de fait de ChatGPT (sous-agent + 2 cas relus par Jarvis : fiches Parcoursup 26037 IFE CHU Rouen, 11236 Villetaneuse) : 8/8 sont des ecarts de definition. La fiche publique Parcoursup affiche '72 candidats ont pu recevoir une proposition' ; la base C porte prop_tot de l'open data (58) sous le libelle 'Propositions d'admission'. Idem pour les admis ('ont choisi d'integrer' contre acc_tot) et la part de bac pro. Risque produit : un eleve qui compare notre chiffre a la page Parcoursup croira que nous nous trompons. Risque de mesure : le juge compte ces ecarts comme des erreurs. Reco : (1) corriger le juge (fiches avec l'indicateur public, consigne : un chiffre officiel correctement nomme n'est pas une erreur) et rejuger les 113 reponses stockees ; (2) nommer les chiffres de la base comme la page publique ou les completer par ceux-ci, avant l'etape 3."
+    "titre": "Chiffres montres = ceux de la page publique (Parcoursup, MonMaster), libelle exact, sans date a l'ecran",
+    "statut": "acte",
+    "qui": "Matteo (Telegram 10744-10753)",
+    "pourquoi": "Arbitrage des 8 erreurs de fait de ChatGPT (sous-agent + 2 cas relus par Jarvis : fiches Parcoursup 26037 IFE CHU Rouen, 11236 Villetaneuse) : 8/8 sont des ecarts de definition. La fiche publique Parcoursup affiche '72 candidats ont pu recevoir une proposition' ; la base C porte prop_tot de l'open data (58) sous le libelle 'Propositions d'admission'. Idem pour les admis ('ont choisi d'integrer' contre acc_tot) et la part de bac pro. Risque produit : un eleve qui compare notre chiffre a la page Parcoursup croira que nous nous trompons. Risque de mesure : le juge compte ces ecarts comme des erreurs. Reco : (1) corriger le juge (fiches avec l'indicateur public, consigne : un chiffre officiel correctement nomme n'est pas une erreur) et rejuger les 113 reponses stockees ; (2) nommer les chiffres de la base comme la page publique ou les completer par ceux-ci, avant l'etape 3. Tranche le 25/09 : on affiche exactement le chiffre et le libelle de la page publique ; la date de releve reste interne ; l'open data reste la source de ce que la page n'affiche pas (taux d'acces Parcoursup absent de 88/88 pages, mentions, historique, filtres) ; le bilan final n'est plus montre quand la page affiche l'equivalent. Inventaires Jarvis : Parcoursup 88 fiches (page = fin de phase principale mi-juillet, ecrit sur la page ; 'ont pu recevoir' = somme des rangs du dernier appele 73/82) ; MonMaster 40 masters (candidatures = phases principale + complementaire, rang = phase complementaire si elle existe, capacite = 2026 ; 11/40 sans fiche 2026). Ordre Claudette 2026-09-25-1320."
   },
   {
     "date": "2026-09-25",
