@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-09-25",
+    "titre": "Rien de 2026 pour l'instant : on reste sur la session 2025",
+    "statut": "acte",
+    "qui": "Matteo (Telegram 10773)",
+    "pourquoi": "L'open data 2026 n'est pas sorti ; seules les places et voeux 2026 figurent en tete des pages publiques. On se concentre sur 2025, ou toutes les donnees existent. Les places et voeux 2026 releves restent stockes dans la base, non montres au modele ni a l'eleve."
+  },
+  {
+    "date": "2026-09-25",
     "titre": "Chiffres montres = ceux de la page publique (Parcoursup, MonMaster), libelle exact, sans date a l'ecran",
     "statut": "acte",
     "qui": "Matteo (Telegram 10744-10753)",

@@ -50,10 +50,6 @@
       "quoi": "Etape 3 (v2 minimal) au prochain demarrage : contrat avant code, avec la liste 'essentiel de la fiche' mesuree sur les attendus des bancs, a valider par Matteo"
     },
     {
-      "qui": "Matteo",
-      "quoi": "Rotation de la cle ORIENTIA_API_KEY (affichee dans une session locale le 25/09) : a coordonner Railway + Vercel, deploiement Railway en echec a verifier avant ; decision : montrer les places 2026 ?"
-    },
-    {
       "qui": "Jarvis + Claudette",
       "quoi": "Reparer la mise en ligne automatique de la prod avant la demo"
     },
