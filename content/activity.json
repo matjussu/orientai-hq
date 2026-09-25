@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-09-25T12:35:07Z",
+ "genere_le": "2026-09-25T16:50:14Z",
  "prs": [
   {
    "mergedAt": null,
@@ -16,6 +16,14 @@
    "title": "docs(animation): 3 directions design animation page discussion [WIP for Matteo review]",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/34",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-09-25T16:38:57Z",
+   "number": 189,
+   "state": "MERGED",
+   "title": "feat(base-c): concordance avec la page publique, contrôle 100 % et rejugement",
+   "url": "https://github.com/matjussu/OrientAI/pull/189",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-09-25T12:26:20Z",
@@ -231,14 +239,6 @@
    "state": "MERGED",
    "title": "fix(narrative): chemin concret 13-17 items plats -> formations groupées (_parse_pistes)",
    "url": "https://github.com/matjussu/OrientAI/pull/165",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-06-16T16:27:23Z",
-   "number": 164,
-   "state": "MERGED",
-   "title": "feat(narrative): émet l'event structured sur /answer/stream (câblage récit live)",
-   "url": "https://github.com/matjussu/OrientAI/pull/164",
    "repo": "OrientAI"
   },
   {

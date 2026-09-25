@@ -47,7 +47,11 @@
   "attentes": [
     {
       "qui": "Jarvis + Claudette",
-      "quoi": "Chantier concordance page publique en cours (ordre 2026-09-25-1320) : contrat relu par Jarvis, releve des pages Parcoursup + MonMaster, base alignee sur la page, controle 100 %, juge corrige et rejugement ; avant l'etape 3"
+      "quoi": "Etape 3 (v2 minimal) au prochain demarrage : contrat avant code, avec la liste 'essentiel de la fiche' mesuree sur les attendus des bancs, a valider par Matteo"
+    },
+    {
+      "qui": "Matteo",
+      "quoi": "Rotation de la cle ORIENTIA_API_KEY (affichee dans une session locale le 25/09) : a coordonner Railway + Vercel, deploiement Railway en echec a verifier avant ; decision : montrer les places 2026 ?"
     },
     {
       "qui": "Jarvis + Claudette",
