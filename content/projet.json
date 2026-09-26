@@ -51,8 +51,8 @@
   ],
   "attentes": [
     {
-      "qui": "Jarvis + Claudette (demain)",
-      "quoi": "Reprise 27/09 : lot technique C (question sans reponse, vitesse, recherche exhaustive), contrat d'abord ; puis etape 6 (procedures sourcees), puis etape 5. Ordre valide par Matteo (10836). PR #195 (doc de cloture de l'etape 4) en attente de son go."
+      "qui": "Claudette, puis Matteo",
+      "quoi": "Lot technique C lance le 26/09 a 20h31 (Matteo 10840) : question sans reponse, vitesse, recherche exhaustive des ex aequo. Claudette ecrit le contrat (aucun code, aucun appel payant), puis Matteo tranche. Ensuite etape 6 (procedures sourcees), puis etape 5. PR #195 (doc de cloture de l'etape 4) mergee (0cb7023)."
     },
     {
       "qui": "Jarvis + Claudette",
