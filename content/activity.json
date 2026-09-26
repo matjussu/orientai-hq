@@ -1,6 +1,14 @@
 {
- "genere_le": "2026-09-26T16:14:08Z",
+ "genere_le": "2026-09-26T20:04:10Z",
  "prs": [
+  {
+   "mergedAt": null,
+   "number": 195,
+   "state": "OPEN",
+   "title": "docs(v2): contrat de l'étape 4, décision de fin d'étape (12 ter)",
+   "url": "https://github.com/matjussu/OrientAI/pull/195",
+   "repo": "OrientAI"
+  },
   {
    "mergedAt": null,
    "number": 35,
@@ -16,6 +24,14 @@
    "title": "docs(animation): 3 directions design animation page discussion [WIP for Matteo review]",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/34",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-09-26T20:03:34Z",
+   "number": 194,
+   "state": "MERGED",
+   "title": "feat(v2): étape 4 du cerveau, la réponse (prompt v1, vérificateur réglé), mesurée",
+   "url": "https://github.com/matjussu/OrientAI/pull/194",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-09-26T16:13:37Z",
@@ -199,22 +215,6 @@
    "state": "MERGED",
    "title": "H1 lot 1.4 : statue les guardrails dormants (fact_checker, fetch_stat, retry-with-hint)",
    "url": "https://github.com/matjussu/OrientAI/pull/171",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-07-16T08:39:41Z",
-   "number": 170,
-   "state": "MERGED",
-   "title": "H1 lot 1.3 : bench golden en conditions de serving (answer_stream + temp 0.3)",
-   "url": "https://github.com/matjussu/OrientAI/pull/170",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-07-16T08:39:29Z",
-   "number": 169,
-   "state": "MERGED",
-   "title": "H1 lot 1.2 : verification deterministe chiffre-vs-source-citee (validator + chemin stream)",
-   "url": "https://github.com/matjussu/OrientAI/pull/169",
    "repo": "OrientAI"
   },
   {

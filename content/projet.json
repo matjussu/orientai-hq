@@ -51,8 +51,8 @@
   ],
   "attentes": [
     {
-      "qui": "Claudette",
-      "quoi": "Etape 4, code (go Matteo 26/09 16h10, Telegram 10808) : prompt v1, verificateur regle, correctifs d'outils et de boucle, test du raisonnement coupe ; paliers 0, puis au plus 3 passages des questions-tests, puis les bancs une fois. Juge sur go de Matteo."
+      "qui": "Matteo",
+      "quoi": "Etape 4 terminee et mergee le 26/09 (PR #194, 02ea8d5) : erreurs de fait 3,4 % (22 % avant). Suite proposee par Jarvis : lot technique (question sans reponse, vitesse, recherche exhaustive), puis etape 6 (procedures sourcees), puis etape 5. Ordre a valider."
     },
     {
       "qui": "Jarvis + Claudette",

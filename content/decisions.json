@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-09-26",
+    "titre": "Etape 4 validee malgre la note du juge ; PR #194 mergee",
+    "statut": "acte",
+    "qui": "Matteo (Telegram 10833)",
+    "pourquoi": "Mesure recomptee par Jarvis depuis les verdicts bruts : erreurs de fait 2 sur 59 (3,4 %, IC 0,9 a 11,5 %) sur les questions hors reglage, en comptant comme echec la question sans reponse ; etape 3 22 %, prod 34 %. Objectif < 10 % tenu. Garde-fou de la note non tenu (4,13 contre 4,17 ; etape 3 4,27 ; ChatGPT 4,67) : le bot renvoie vers la source officielle au lieu d'inventer, le juge compte une reponse moins complete. Choix : l'absence d'erreur passe avant la note. Restent : lenteur (p90 50 s), une question sans reponse (reflexion qui s'emballe), recherche qui s'arrete a 10 options sur 13. Merge 02ea8d5, prod non touchee."
+  },
+  {
+    "date": "2026-09-26",
     "titre": "Etape 4 : contrat valide (6 choix) et prompt de conseiller v1 valide",
     "statut": "acte",
     "qui": "Matteo (Telegram 10808)",
