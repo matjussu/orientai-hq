@@ -52,7 +52,7 @@
   "attentes": [
     {
       "qui": "Matteo",
-      "quoi": "Lot C livre (PR #196) : go merge demande (reco Jarvis : merger, le recul de la note vient des reponses de secours, donc de l'API). Suite proposee par Jarvis avant l'etape 6 : tester GLM 5.3 chez un autre hebergeur (vitesse et regularite), contrat d'abord. Puis etape 6 (procedures sourcees), puis etape 5."
+      "quoi": "Lot C merge (71d26e1). Question ouverte : test de vitesse d'hebergeurs (Mistral en reference, Scaleway et OVHcloud francais : GLM 5.2 / GLM 5.3 Flash, un modele Mistral qui reflechit moins), vitesse et regularite d'abord sans juge, puis qualite pour le meilleur seulement. Un autre hebergeur gagnerait au mieux x2 sur la vitesse : les 15 s demandent aussi un modele qui ecrit moins. Contrat a lancer (maintenant ou demain), comptes Scaleway/OVH probablement a creer par Matteo."
     },
     {
       "qui": "Jarvis + Claudette",

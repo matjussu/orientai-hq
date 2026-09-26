@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-09-26",
+    "titre": "Lot C merge malgre la note du juge",
+    "statut": "acte",
+    "qui": "Matteo (Telegram 10859)",
+    "pourquoi": "Le code regle ce qu'il visait (0 question sans reponse, 2 minutes au plus, PASS de Lille corrige). Le recul de la note (3,93) et des refus (8) vient des 13 reponses de secours d'un soir ou l'API Mistral etait lente ; sans elles, sur les memes 72 questions, note 4,08 contre 4,13 et refus egaux. Recompte par Jarvis."
+  },
+  {
+    "date": "2026-09-26",
     "titre": "Lot technique C : reponse de secours a 2 minutes, formations a egalite montrees, detecteur d'absence corrige",
     "statut": "acte",
     "qui": "Matteo (Telegram 10846), sur la reco de Claudette et Jarvis",

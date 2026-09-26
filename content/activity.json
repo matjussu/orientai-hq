@@ -1,14 +1,6 @@
 {
- "genere_le": "2026-09-26T22:45:06Z",
+ "genere_le": "2026-09-26T22:54:35Z",
  "prs": [
-  {
-   "mergedAt": null,
-   "number": 196,
-   "state": "OPEN",
-   "title": "feat(v2): lot C, panne supprimée, ex æquo exhaustifs, lexique d'absence (cerveau)",
-   "url": "https://github.com/matjussu/OrientAI/pull/196",
-   "repo": "OrientAI"
-  },
   {
    "mergedAt": null,
    "number": 35,
@@ -24,6 +16,14 @@
    "title": "docs(animation): 3 directions design animation page discussion [WIP for Matteo review]",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/34",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-09-26T22:53:53Z",
+   "number": 196,
+   "state": "MERGED",
+   "title": "feat(v2): lot C, panne supprimée, ex æquo exhaustifs, lexique d'absence (cerveau)",
+   "url": "https://github.com/matjussu/OrientAI/pull/196",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-09-26T20:31:35Z",
