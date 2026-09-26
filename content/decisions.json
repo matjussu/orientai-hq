@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-09-26",
+    "titre": "Lot technique C : reponse de secours a 2 minutes, formations a egalite montrees, detecteur d'absence corrige",
+    "statut": "acte",
+    "qui": "Matteo (Telegram 10846), sur la reco de Claudette et Jarvis",
+    "pourquoi": "Contrat du lot C (689dec0), recompte par Jarvis. Une question pouvait rester 6 minutes sans reponse (3 relances identiques de 2 minutes) : on ne relance plus apres un depassement, et a 2 minutes le bot rend ce qu'il a deja verifie (3 a 5 reponses sur 146 concernees). La recherche montre tout le groupe de formations a egalite jusqu'a 25 (3 PASS de Lille sur 13 etaient coupes). Le detecteur de phrases d'absence passe de 69 % a 88 % de justesse. Vitesse : l'objectif de 15 s au p90 est hors de portee de GLM 5.3 (12 500 jetons ecrits par reponse au p90, il en faudrait 5 fois moins) ; ce lot vise zero reponse au-dela de 2 minutes et pas plus lent qu'a l'etape 4, un banc de modeles ou d'hebergeurs est a planifier. Budget 13,5 USD maximum, juge sur go separe."
+  },
+  {
+    "date": "2026-09-26",
     "titre": "Ordre de la suite : lot technique, puis etape 6, puis etape 5",
     "statut": "acte",
     "qui": "Matteo (Telegram 10836)",

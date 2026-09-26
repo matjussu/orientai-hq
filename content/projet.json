@@ -51,8 +51,8 @@
   ],
   "attentes": [
     {
-      "qui": "Claudette, puis Matteo",
-      "quoi": "Lot technique C lance le 26/09 a 20h31 (Matteo 10840) : question sans reponse, vitesse, recherche exhaustive des ex aequo. Claudette ecrit le contrat (aucun code, aucun appel payant), puis Matteo tranche. Ensuite etape 6 (procedures sourcees), puis etape 5. PR #195 (doc de cloture de l'etape 4) mergee (0cb7023)."
+      "qui": "Claudette",
+      "quoi": "Lot technique C : contrat valide par Matteo le 26/09 (10846), code en cours (echeance de 2 minutes et reponse de secours, formations a egalite jusqu'a 25, detecteur d'absence). Paliers payants annonces avant lancement, juge sur go de Matteo. Ensuite etape 6 (procedures sourcees), puis etape 5 ; idee Jarvis a trancher en fin de lot : tester GLM 5.3 chez un autre hebergeur pour la vitesse."
     },
     {
       "qui": "Jarvis + Claudette",
