@@ -1,6 +1,14 @@
 {
- "genere_le": "2026-09-26T20:33:53Z",
+ "genere_le": "2026-09-26T22:45:06Z",
  "prs": [
+  {
+   "mergedAt": null,
+   "number": 196,
+   "state": "OPEN",
+   "title": "feat(v2): lot C, panne supprimée, ex æquo exhaustifs, lexique d'absence (cerveau)",
+   "url": "https://github.com/matjussu/OrientAI/pull/196",
+   "repo": "OrientAI"
+  },
   {
    "mergedAt": null,
    "number": 35,
@@ -207,14 +215,6 @@
    "state": "MERGED",
    "title": "H1 lot 1.5 : pin des versions modeles (fin des -latest) + fingerprint de provenance par reponse",
    "url": "https://github.com/matjussu/OrientAI/pull/172",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-07-16T08:39:53Z",
-   "number": 171,
-   "state": "MERGED",
-   "title": "H1 lot 1.4 : statue les guardrails dormants (fact_checker, fetch_stat, retry-with-hint)",
-   "url": "https://github.com/matjussu/OrientAI/pull/171",
    "repo": "OrientAI"
   },
   {

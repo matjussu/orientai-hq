@@ -51,8 +51,8 @@
   ],
   "attentes": [
     {
-      "qui": "Claudette",
-      "quoi": "Lot technique C : contrat valide par Matteo le 26/09 (10846), code en cours (echeance de 2 minutes et reponse de secours, formations a egalite jusqu'a 25, detecteur d'absence). Paliers payants annonces avant lancement, juge sur go de Matteo. Ensuite etape 6 (procedures sourcees), puis etape 5 ; idee Jarvis a trancher en fin de lot : tester GLM 5.3 chez un autre hebergeur pour la vitesse."
+      "qui": "Matteo",
+      "quoi": "Lot C livre (PR #196) : go merge demande (reco Jarvis : merger, le recul de la note vient des reponses de secours, donc de l'API). Suite proposee par Jarvis avant l'etape 6 : tester GLM 5.3 chez un autre hebergeur (vitesse et regularite), contrat d'abord. Puis etape 6 (procedures sourcees), puis etape 5."
     },
     {
       "qui": "Jarvis + Claudette",
