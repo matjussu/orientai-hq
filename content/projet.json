@@ -51,8 +51,8 @@
   ],
   "attentes": [
     {
-      "qui": "Matteo",
-      "quoi": "Etape 3 (v2 minimal) livree et mesuree le 25/09 : go merge de la PR #192 (tests verts, rien en prod). Ensuite etape 4 : prompt de conseiller, connaissances generales cadrees, vitesse."
+      "qui": "Jarvis + Matteo",
+      "quoi": "Etape 4 : prompt de conseiller travaille avec Matteo, connaissances generales cadrees (erreurs restantes hors chiffres), vitesse. Etape 3 mergee le 26/09 (PR #192, b1e2986)."
     },
     {
       "qui": "Jarvis + Claudette",
