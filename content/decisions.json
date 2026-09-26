@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-09-26",
+    "titre": "Ordre de la suite : lot technique, puis etape 6, puis etape 5",
+    "statut": "acte",
+    "qui": "Matteo (Telegram 10836)",
+    "pourquoi": "Mesures de l'etape 4 : une question ne recoit jamais de reponse (reflexion qui s'emballe), lenteur (p90 50 s), recherche qui s'arrete a 10 options sur 13 ; la note baisse parce que le bot renvoie vers la source faute d'infos verifiees sur les procedures. Donc : C, un lot technique (plafond et reponse de secours, vitesse, recherche exhaustive), indispensable avant toute mise en prod ; puis B, l'etape 6 (corpus de procedures source, calendrier Parcoursup, admission en sante et reforme 2027, bourses), qui vise l'ecart de note avec ChatGPT ; puis l'etape 5 (conversation sur plusieurs messages), dont le gain attendu est plus faible (clarification deja 5 sur 5)."
+  },
+  {
+    "date": "2026-09-26",
     "titre": "Etape 4 validee malgre la note du juge ; PR #194 mergee",
     "statut": "acte",
     "qui": "Matteo (Telegram 10833)",

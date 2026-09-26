@@ -51,8 +51,8 @@
   ],
   "attentes": [
     {
-      "qui": "Matteo",
-      "quoi": "Etape 4 terminee et mergee le 26/09 (PR #194, 02ea8d5) : erreurs de fait 3,4 % (22 % avant). Suite proposee par Jarvis : lot technique (question sans reponse, vitesse, recherche exhaustive), puis etape 6 (procedures sourcees), puis etape 5. Ordre a valider."
+      "qui": "Jarvis + Claudette (demain)",
+      "quoi": "Reprise 27/09 : lot technique C (question sans reponse, vitesse, recherche exhaustive), contrat d'abord ; puis etape 6 (procedures sourcees), puis etape 5. Ordre valide par Matteo (10836). PR #195 (doc de cloture de l'etape 4) en attente de son go."
     },
     {
       "qui": "Jarvis + Claudette",
