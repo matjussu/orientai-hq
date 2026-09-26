@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-09-26",
+    "titre": "Etape 4 : contrat valide (6 choix) et prompt de conseiller v1 valide",
+    "statut": "acte",
+    "qui": "Matteo (Telegram 10808)",
+    "pourquoi": "Contrat de l'etape 4 relu et recompte par Jarvis (tout identique : 20 des 32 questions-tests sont aussi dans le banc ; le plafond des chiffres justes est de 83 %, car la base montre la page publique ; 90 % du temps passe dans le modele, surtout son raisonnement). Choix : sans outil, seulement une liste de reperes verifies, et selectivite, cout, alternance, region lus dans la base, le reste renvoye a la source officielle ; seuil de 85 % des chiffres justes lu sur les 269 que la base montre a l'identique ; test du raisonnement coupe, juge sur les questions-tests ; definition 'Acces des terminales' corrigee dans la base (c'est une repartition par serie, verifie sur l'open data) ; une absence affirmee sans tout avoir vu est retiree si le detecteur est fiable a 95 % ; critere principal lu sur les 59 questions hors reglage. Relecture Jarvis : repere sante corrige (PASS/LAS remplaces par une voie unique a la rentree 2027, reforme annoncee le 17/04/2026, service-public 29/04/2026). Prompt v1 fige (sha 145f0dd5a53c). Budget Mistral 15 USD, juge sur go separe. Reserve : la regle sur les connaissances generales est une consigne, pas un controle ; le vrai remede est le corpus source de l'etape 6."
+  },
+  {
     "date": "2026-09-25",
     "titre": "Etape 3 : contrat valide (6 choix) ; 2026 : on garde ce que le modele voit deja",
     "statut": "acte",

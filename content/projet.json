@@ -51,8 +51,8 @@
   ],
   "attentes": [
     {
-      "qui": "Claudette puis Matteo",
-      "quoi": "Etape 4 lancee le 26/09 a 15h35 (ordre 2026-09-26-1535, go Matteo 10802) : Claudette ecrit le contrat (diagnostic des 21 erreurs, options de regle pour les connaissances generales, prompt v1, decomposition mesuree de la latence), puis STOP. Matteo tranche la regle et valide le prompt avant tout code."
+      "qui": "Claudette",
+      "quoi": "Etape 4, code (go Matteo 26/09 16h10, Telegram 10808) : prompt v1, verificateur regle, correctifs d'outils et de boucle, test du raisonnement coupe ; paliers 0, puis au plus 3 passages des questions-tests, puis les bancs une fois. Juge sur go de Matteo."
     },
     {
       "qui": "Jarvis + Claudette",
