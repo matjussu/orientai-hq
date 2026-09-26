@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-09-26",
+    "titre": "Vitesse (test d'hebergeurs) reportee, suite = etape 6",
+    "statut": "acte",
+    "qui": "Matteo (Telegram 10862)",
+    "pourquoi": "Chantier juge interessant mais du peaufinage a ce stade ; Matteo suppose que la lenteur de l'API a pu venir en partie de notre usage intensif pendant les tests (non mesure). La suite reste celle du 26/09 (10836) : etape 6 (procedures sourcees), puis etape 5."
+  },
+  {
+    "date": "2026-09-26",
     "titre": "Lot C merge malgre la note du juge",
     "statut": "acte",
     "qui": "Matteo (Telegram 10859)",

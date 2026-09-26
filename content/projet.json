@@ -51,8 +51,8 @@
   ],
   "attentes": [
     {
-      "qui": "Matteo",
-      "quoi": "Lot C merge (71d26e1). Question ouverte : test de vitesse d'hebergeurs (Mistral en reference, Scaleway et OVHcloud francais : GLM 5.2 / GLM 5.3 Flash, un modele Mistral qui reflechit moins), vitesse et regularite d'abord sans juge, puis qualite pour le meilleur seulement. Un autre hebergeur gagnerait au mieux x2 sur la vitesse : les 15 s demandent aussi un modele qui ecrit moins. Contrat a lancer (maintenant ou demain), comptes Scaleway/OVH probablement a creer par Matteo."
+      "qui": "Matteo, puis Claudette",
+      "quoi": "Lot C merge (71d26e1). Suite : etape 6 (procedures sourcees : calendrier Parcoursup, admission en sante et reforme 2027, bourses, apprentissage), contrat d'abord ; moment du lancement a confirmer par Matteo. Vitesse (test d'hebergeurs) reportee (10862)."
     },
     {
       "qui": "Jarvis + Claudette",
