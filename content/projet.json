@@ -51,8 +51,8 @@
   ],
   "attentes": [
     {
-      "qui": "Jarvis + Matteo",
-      "quoi": "Etape 4 : prompt de conseiller travaille avec Matteo, connaissances generales cadrees (erreurs restantes hors chiffres), vitesse. Etape 3 mergee le 26/09 (PR #192, b1e2986)."
+      "qui": "Claudette puis Matteo",
+      "quoi": "Etape 4 lancee le 26/09 a 15h35 (ordre 2026-09-26-1535, go Matteo 10802) : Claudette ecrit le contrat (diagnostic des 21 erreurs, options de regle pour les connaissances generales, prompt v1, decomposition mesuree de la latence), puis STOP. Matteo tranche la regle et valide le prompt avant tout code."
     },
     {
       "qui": "Jarvis + Claudette",

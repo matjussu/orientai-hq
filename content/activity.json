@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-09-25T16:50:14Z",
+ "genere_le": "2026-09-26T15:38:21Z",
  "prs": [
   {
    "mergedAt": null,
@@ -16,6 +16,30 @@
    "title": "docs(animation): 3 directions design animation page discussion [WIP for Matteo review]",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/34",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-09-26T00:34:53Z",
+   "number": 192,
+   "state": "MERGED",
+   "title": "feat(v2): cerveau v2 minimal (étape 3), mesuré au gate F et aux bancs",
+   "url": "https://github.com/matjussu/OrientAI/pull/192",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-09-25T17:53:16Z",
+   "number": 191,
+   "state": "MERGED",
+   "title": "docs(cerveau): contrat de l'étape 3 (v2 minimal) + mesure de l'essentiel de la fiche",
+   "url": "https://github.com/matjussu/OrientAI/pull/191",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-09-25T17:48:41Z",
+   "number": 190,
+   "state": "MERGED",
+   "title": "docs(cerveau): contrat v1.2 versé + correctifs de l'instrument (étape 3, PR docs n°1)",
+   "url": "https://github.com/matjussu/OrientAI/pull/190",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-09-25T16:38:57Z",
@@ -194,28 +218,12 @@
    "repo": "OrientAI"
   },
   {
-   "mergedAt": "2026-07-15T13:40:13Z",
-   "number": 167,
-   "state": "MERGED",
-   "title": "docs: versionne CLAUDE.md et LLM_Final.md (fin du local-only)",
-   "url": "https://github.com/matjussu/OrientAI/pull/167",
-   "repo": "OrientAI"
-  },
-  {
    "mergedAt": "2026-07-15T13:35:39Z",
    "number": 51,
    "state": "MERGED",
    "title": "H0 quick wins confiance : encart crise, seuil faithfulness, consentement resume, seed aligne",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/51",
    "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-07-15T13:30:23Z",
-   "number": 166,
-   "state": "MERGED",
-   "title": "H0 rallumer et securiser : hygiene working tree, CI golden + canary prod, fix 3018 detresse",
-   "url": "https://github.com/matjussu/OrientAI/pull/166",
-   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-06-20T08:02:56Z",
@@ -232,14 +240,6 @@
    "title": "fix(dossier-agc-2026): bloc contacts + fact-check + footnotes 5->7 (QR VivaTech)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/49",
    "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-06-16T17:25:36Z",
-   "number": 165,
-   "state": "MERGED",
-   "title": "fix(narrative): chemin concret 13-17 items plats -> formations groupées (_parse_pistes)",
-   "url": "https://github.com/matjussu/OrientAI/pull/165",
-   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-06-16T16:25:26Z",
