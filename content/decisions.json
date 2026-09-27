@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-09-27",
+    "titre": "Vitesse repoussee ; aujourd'hui etape 5 puis mise en prod de toute la v2",
+    "statut": "acte",
+    "qui": "Matteo (Telegram 10914)",
+    "pourquoi": "Remplace l'ordre de 10905 : le chantier vitesse (hebergeur, modele) est repousse a plus tard. Aujourd'hui : etape 5 (conversation sur plusieurs messages, profil et regle de clarification), contrat d'abord (ordre 2026-09-27-1500), puis une seule mise en prod de toute la v2 avec reparation du build Railway (ordre separe apres le merge de l'etape 5)."
+  },
+  {
+    "date": "2026-09-27",
     "titre": "Suite du cerveau v2 : vitesse, puis etape 5, puis mise en prod de toute la v2",
     "statut": "acte",
     "qui": "Matteo (Telegram 10905)",
