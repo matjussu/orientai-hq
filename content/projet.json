@@ -51,8 +51,8 @@
   ],
   "attentes": [
     {
-      "qui": "Claudette, puis Jarvis et Matteo",
-      "quoi": "Etape 6 (procedures sourcees) : contrat valide par Matteo (10878, tout selon la reco, budget 17,50 USD). Corpus releve par Jarvis : 306 extraits mot pour mot de 91 pages officielles (Parcoursup, MonMaster, service-public, ministeres, Legifrance ; licence ouverte ou texte officiel ; Onisep exclu pour licence), rien de la campagne 2027 non publiee. Test G6 (33 questions, 60 faits attendus) rempli et gele. Claudette code l'outil chercher_connaissance, arret avant tout appel payant. PR #198 (contrat + corpus + test) : go merge de Matteo attendu. Vitesse reportee (10862)."
+      "qui": "Matteo",
+      "quoi": "Etape 6 livree (PR #199, contient #198) : corpus de 306 extraits officiels, outil chercher_connaissance. Juge (159 verdicts) : erreurs de fait sur les procedures 1 contre 4 au lot C ; second banc, questions de procedure : note 3,83 contre 3,09, refus 3 contre 14. Regle ecrite non tenue sur le brut : couverture 3,82 (objectif 4,00), note 3,90 (3,93), refus 11 (8), dont 8 secours dus a la lenteur de l'API Mistral. Reco Jarvis : valider et merger, puis chantier vitesse. Decision de Matteo attendue."
     },
     {
       "qui": "Jarvis + Claudette",

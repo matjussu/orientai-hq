@@ -1,6 +1,14 @@
 {
- "genere_le": "2026-09-27T02:09:38Z",
+ "genere_le": "2026-09-27T10:51:45Z",
  "prs": [
+  {
+   "mergedAt": null,
+   "number": 199,
+   "state": "OPEN",
+   "title": "feat(cerveau): étape 6, procédures sourcées (chercher_connaissance, contrôles C1 à C3), mesurée",
+   "url": "https://github.com/matjussu/OrientAI/pull/199",
+   "repo": "OrientAI"
+  },
   {
    "mergedAt": null,
    "number": 198,
@@ -207,14 +215,6 @@
    "state": "MERGED",
    "title": "chore(results): archive 36 benchs et audits d'avril-mai 2026",
    "url": "https://github.com/matjussu/OrientAI/pull/175",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-07-16T11:41:59Z",
-   "number": 174,
-   "state": "MERGED",
-   "title": "Script de deploiement lot 1 prod (defensif, validation par fingerprint)",
-   "url": "https://github.com/matjussu/OrientAI/pull/174",
    "repo": "OrientAI"
   },
   {
