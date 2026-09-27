@@ -52,7 +52,7 @@
   "attentes": [
     {
       "qui": "Claudette, puis Jarvis et Matteo",
-      "quoi": "Etape 6 lancee le 27/09 a 2h (go Matteo 10872, ordre 2026-09-27-0201) : procedures sourcees (calendrier Parcoursup, admission en sante et reforme 2027, bourses, cesure) et outil chercher_connaissance. Contrat d'abord (inventaire des questions de procedure, perimetre du corpus, format des sources, options de recherche, campagne decrite = choix de Matteo), puis STOP. Sources relevees et verifiees par Jarvis. Vitesse (test d'hebergeurs) reportee (10862)."
+      "quoi": "Etape 6 (procedures sourcees) : contrat valide par Matteo (10878, tout selon la reco, budget 17,50 USD). Corpus releve par Jarvis : 306 extraits mot pour mot de 91 pages officielles (Parcoursup, MonMaster, service-public, ministeres, Legifrance ; licence ouverte ou texte officiel ; Onisep exclu pour licence), rien de la campagne 2027 non publiee. Test G6 (33 questions, 60 faits attendus) rempli et gele. Claudette code l'outil chercher_connaissance, arret avant tout appel payant. PR #198 (contrat + corpus + test) : go merge de Matteo attendu. Vitesse reportee (10862)."
     },
     {
       "qui": "Jarvis + Claudette",

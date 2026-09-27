@@ -1,6 +1,14 @@
 {
- "genere_le": "2026-09-27T00:03:01Z",
+ "genere_le": "2026-09-27T02:09:38Z",
  "prs": [
+  {
+   "mergedAt": null,
+   "number": 198,
+   "state": "OPEN",
+   "title": "docs(cerveau): contrat de l'étape 6 v1, procédures sourcées",
+   "url": "https://github.com/matjussu/OrientAI/pull/198",
+   "repo": "OrientAI"
+  },
   {
    "mergedAt": null,
    "number": 35,
@@ -207,14 +215,6 @@
    "state": "MERGED",
    "title": "Script de deploiement lot 1 prod (defensif, validation par fingerprint)",
    "url": "https://github.com/matjussu/OrientAI/pull/174",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-07-16T08:43:02Z",
-   "number": 173,
-   "state": "MERGED",
-   "title": "H1 lot 1.6 : answer() pur via RequestTrace (fin des last_* serves) + multi-workers uvicorn valide",
-   "url": "https://github.com/matjussu/OrientAI/pull/173",
    "repo": "OrientAI"
   },
   {
