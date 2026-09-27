@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-09-27",
+    "titre": "Etape 6 validee et mergee (#199, 76ab752)",
+    "statut": "acte",
+    "qui": "Matteo (Telegram 10903)",
+    "pourquoi": "Corpus de 306 extraits officiels + outil chercher_connaissance. Juge : erreurs de fait sur les questions de procedure 1 contre 4 au lot C ; second banc (40 questions de procedure) note 3,83 contre 3,09, refus 3 contre 14 ; renvois vers la source divises par deux environ. Regle ecrite non tenue sur le brut (couverture 3,82 pour 4,00, note 3,90 pour 3,93, refus 11 pour 8, dont 8 secours dus a la lenteur de l'API) : Matteo valide quand meme. Refus du prompt v2.1 (10889) : pas d'effort sur les domaines non couverts."
+  },
+  {
     "date": "2026-09-26",
     "titre": "Vitesse (test d'hebergeurs) reportee, suite = etape 6",
     "statut": "acte",
