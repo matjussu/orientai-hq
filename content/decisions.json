@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-09-27",
+    "titre": "Suite du cerveau v2 : vitesse, puis etape 5, puis mise en prod de toute la v2",
+    "statut": "acte",
+    "qui": "Matteo (Telegram 10905)",
+    "pourquoi": "La vitesse est le frein principal (8 des 11 refus de l'etape 6 dus a la lenteur de l'API) : a traiter quand Matteo est devant son PC. Ensuite l'etape 5 (conversation : profil sur plusieurs messages, clarification), puis une seule mise en prod de toute la v2, qui bat deja la prod (note 3,90 contre 2,26, erreurs 3 % contre 32 %)."
+  },
+  {
+    "date": "2026-09-27",
     "titre": "Etape 6 validee et mergee (#199, 76ab752)",
     "statut": "acte",
     "qui": "Matteo (Telegram 10903)",
