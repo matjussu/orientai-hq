@@ -1,6 +1,14 @@
 {
- "genere_le": "2026-09-27T11:39:44Z",
+ "genere_le": "2026-09-27T21:57:23Z",
  "prs": [
+  {
+   "mergedAt": null,
+   "number": 202,
+   "state": "OPEN",
+   "title": "docs(cerveau): clôture de l'étape 5 dans REPRISE",
+   "url": "https://github.com/matjussu/OrientAI/pull/202",
+   "repo": "OrientAI"
+  },
   {
    "mergedAt": null,
    "number": 35,
@@ -16,6 +24,22 @@
    "title": "docs(animation): 3 directions design animation page discussion [WIP for Matteo review]",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/34",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-09-27T21:53:31Z",
+   "number": 201,
+   "state": "MERGED",
+   "title": "feat(cerveau): étape 5, la conversation (v2e5)",
+   "url": "https://github.com/matjussu/OrientAI/pull/201",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-09-27T12:29:04Z",
+   "number": 200,
+   "state": "MERGED",
+   "title": "docs(cerveau): clôture de l'étape 6 (REPRISE, contrat 6 ter.20)",
+   "url": "https://github.com/matjussu/OrientAI/pull/200",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-09-27T10:59:58Z",
@@ -191,30 +215,6 @@
    "state": "MERGED",
    "title": "feat(donnee): étape A, texte Parcoursup défini et sourcé, domaines par table, couverture complète",
    "url": "https://github.com/matjussu/OrientAI/pull/178",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-09-23T07:48:55Z",
-   "number": 177,
-   "state": "MERGED",
-   "title": "feat(eval): lot 0, banc versionné + contrôle des chiffres + clé stable des fiches",
-   "url": "https://github.com/matjussu/OrientAI/pull/177",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-09-05T13:36:37Z",
-   "number": 176,
-   "state": "MERGED",
-   "title": "docs: point de reprise 05/09 (analyse complete + REPRISE.md + banniere CLAUDE.md)",
-   "url": "https://github.com/matjussu/OrientAI/pull/176",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-09-05T12:45:47Z",
-   "number": 175,
-   "state": "MERGED",
-   "title": "chore(results): archive 36 benchs et audits d'avril-mai 2026",
-   "url": "https://github.com/matjussu/OrientAI/pull/175",
    "repo": "OrientAI"
   },
   {

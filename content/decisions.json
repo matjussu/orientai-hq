@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-09-27",
+    "titre": "Etape 5 validee et mergee (#201, e592279) ; mise en prod de toute la v2 demain",
+    "statut": "acte",
+    "qui": "Matteo (Telegram 10941)",
+    "pourquoi": "Conversation sur plusieurs messages. Nouveau banc de 12 conversations (45 tours), avant/apres : profil bien rempli 84 % -> 94 % (seuil 95 % non tenu d'une attente), recherches au bon endroit 21/25 -> 25/25, reponse d'abord et au plus 2 questions 43 -> 44/45, 0 redemande, 0 perte de profil, secours 8 -> 3. Gate F sans regression (fiches 97,1 % contre 96,1 %, multi-tour 7/8 contre 6/8). Liste chiffree sans zone : 3 cas sur 5 corriges (seuil non tenu). Pas de juge : erreurs de fait et note non mesurees, reportees au chantier vitesse. Cout 8,42 USD (plafond 13). Recompte Jarvis identique. Backlog : filtre d'entree qui coupe une presentation, parent note lyceen, question de ville repetee, listes nationales non demandees."
+  },
+  {
+    "date": "2026-09-27",
     "titre": "Contrat etape 5 valide, mesure reduite (plafond 13 USD)",
     "statut": "acte",
     "qui": "Matteo (Telegram 10922)",
