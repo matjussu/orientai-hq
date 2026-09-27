@@ -51,8 +51,8 @@
   ],
   "attentes": [
     {
-      "qui": "Matteo, puis Claudette",
-      "quoi": "Lot C merge (71d26e1). Suite : etape 6 (procedures sourcees : calendrier Parcoursup, admission en sante et reforme 2027, bourses, apprentissage), contrat d'abord ; moment du lancement a confirmer par Matteo. Vitesse (test d'hebergeurs) reportee (10862)."
+      "qui": "Claudette, puis Jarvis et Matteo",
+      "quoi": "Etape 6 lancee le 27/09 a 2h (go Matteo 10872, ordre 2026-09-27-0201) : procedures sourcees (calendrier Parcoursup, admission en sante et reforme 2027, bourses, cesure) et outil chercher_connaissance. Contrat d'abord (inventaire des questions de procedure, perimetre du corpus, format des sources, options de recherche, campagne decrite = choix de Matteo), puis STOP. Sources relevees et verifiees par Jarvis. Vitesse (test d'hebergeurs) reportee (10862)."
     },
     {
       "qui": "Jarvis + Claudette",
