@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-09-27",
+    "titre": "Contrat etape 5 valide, mesure reduite (plafond 13 USD)",
+    "statut": "acte",
+    "qui": "Matteo (Telegram 10922)",
+    "pourquoi": "Contrat de l'etape 5 recompte identique par Jarvis. Choix : pas de liste chiffree sans zone ou domaine (sauf demande nationale), champ zone visee au profil, descriptions de l'outil de profil, mise a jour partielle et niveau seconde, memoire de conversation cote serveur (2 h). Matteo juge 22,50 USD trop cher : mesure reduite a un nouveau banc de 12 conversations joue avant/apres, le gate F et les seuls tours touches par la regle des listes ; pas de juge ni de bancs complets, reportes au chantier vitesse."
+  },
+  {
+    "date": "2026-09-27",
     "titre": "Vitesse repoussee ; aujourd'hui etape 5 puis mise en prod de toute la v2",
     "statut": "acte",
     "qui": "Matteo (Telegram 10914)",
