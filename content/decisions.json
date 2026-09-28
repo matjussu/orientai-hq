@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-09-28",
+    "titre": "Contrat de mise en prod v2 valide (reco partout) ; depot backend repasse en prive ; lot 1 menage lance",
+    "statut": "acte",
+    "qui": "Matteo (Telegram 10964, 10967)",
+    "pourquoi": "Le depot matjussu/OrientAI etait public (signale par Claudette, verifie) : repasse en prive (temoin anonyme 404), scan gitleaks de tout l'historique = aucune cle a changer (1 faux positif, 1 cle Langfuse locale non utilisee). Contrat (PR docs #203) : build Railway casse sur formations.json absent, prod = image du 10/09 ; la v2 n'a pas encore de route HTTP et l'image n'embarque ni base, ni prompts, ni procedures ; front coupe a 60 s en silence. Choix : donnees v2 sur le volume Railway avec empreinte verifiee, bascule par variable, deploiement auto si le code change, reprise de conversation apres redemarrage, moniteur externe gratuit + canary repare, resume en Mistral direct UE, retrait v1 apres identite prouvee + fumee <= 1 USD + 7 jours / 30 conversations. Lot 1 = menage sans toucher la prod."
+  },
+  {
+    "date": "2026-09-28",
     "titre": "Hebergement : on garde Vercel + Railway + Mistral ; mise en prod propre de la v2 en 3 lots",
     "statut": "acte",
     "qui": "Matteo (Telegram 10956-10958)",
