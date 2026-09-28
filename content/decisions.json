@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-09-28",
+    "titre": "Hebergement : on garde Vercel + Railway + Mistral ; mise en prod propre de la v2 en 3 lots",
+    "statut": "acte",
+    "qui": "Matteo (Telegram 10956-10958)",
+    "pourquoi": "Recherche hebergement souverain (09-Recherche/OrientAI-Hebergement-souverain-front-back-2026-09-28) : l'offre SecNumCloud d'OVHcloud (qualifiee 01/09/2026) impose le support Business, minimum 5 000 EUR HT/mois ; les autres qualifies sont sur devis grands comptes ; la loi SREN n'oblige pas les fournisseurs prives. Alternative francaise non qualifiee (OVHcloud standard, 10 000 EUR de credits) jugee pas prioritaire. Mise en prod : un ordre en 3 lots (menage, v2 en prod, retrait v1), contrat d'abord. v1 gardee jusqu'a ce que la v2 fonctionne en prod ; branches mergees supprimees, autres archivees ; surveillance /health + alerte gratuite ; latence v2 (p90 50 s) acceptee, vitesse = chantier a part. Ordre 2026-09-28-1525."
+  },
+  {
     "date": "2026-09-27",
     "titre": "Etape 5 validee et mergee (#201, e592279) ; mise en prod de toute la v2 demain",
     "statut": "acte",
