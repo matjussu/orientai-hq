@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-09-28",
+    "titre": "v2 en prod (bascule 19h52), v1 gardee en secours jusqu'au lot 3",
+    "statut": "acte",
+    "qui": "Matteo (Telegram 10978, 10982, 10986, 10989)",
+    "pourquoi": "Back #206 (1e4e455) : route /v2/answer/stream, donnees v2 sur le volume Railway, build Railway enfin vert, rollback teste en lecture (canRollback). Fumee payante 0,70 USD : 0 erreur, chiffres et citations adosses 100 %, continuite, max 38 s. Front #53 (8085bfa) : v2 derriere un interrupteur, plus de coupure a 60 s, resume en Mistral direct UE ; bascule en prod avec verification (9,9 s, sourcee). Reste : Wait for CI et moniteur externe (Matteo), PR docs, retrait des cles inutiles, puis retrait v1 apres 7 jours et 30 vraies conversations (au plus tot 05/10). Defaut vu : caracteres chinois ponctuels dans une reponse GLM 5.3 (backlog)."
+  },
+  {
+    "date": "2026-09-28",
     "titre": "Contrat de mise en prod v2 valide (reco partout) ; depot backend repasse en prive ; lot 1 menage lance",
     "statut": "acte",
     "qui": "Matteo (Telegram 10964, 10967)",
