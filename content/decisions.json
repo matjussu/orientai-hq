@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-09-29",
+    "titre": "Prod v2 surveillee et deploiements proteges ; lot 2 clos, retrait v1 apres la fenetre R3",
+    "statut": "acte",
+    "qui": "Matteo (Telegram 10996-11009)",
+    "pourquoi": "Railway : Wait for CI actif et 11 chemins surveilles (prouve : le merge de doc #207 n'a declenche aucun deploiement ; le deploiement suivant a attendu la CI). Controle de la cle Mistral actif dans /health (liste des modeles non comptee dans la console, cout au centime a relire le 30/09). 2 moniteurs UptimeRobot (service v1+v2, cle Mistral), alerte testee sur une fausse URL. Canary GitHub vert et etendu a la v2. Cout des appels du chantier : 0,74 USD. Reste : retrait des cles inutiles (apres test de la synchronisation Railway vers Vercel), puis lot 3 retrait v1 apres 7 jours et 30 vraies conversations (au plus tot 05/10 soir)."
+  },
+  {
     "date": "2026-09-28",
     "titre": "v2 en prod (bascule 19h52), v1 gardee en secours jusqu'au lot 3",
     "statut": "acte",
