@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-01",
+    "titre": "Lot B (forme des reponses) en prod",
+    "statut": "acte",
+    "qui": "Matteo (11103, 11107), execution Claudette, verification Jarvis",
+    "pourquoi": "Back v2f (prompt v4, src 54c2ee199c5c) sur Railway 669c5c42, front sur Vercel dpl_AHoj5gd9 (orientai-platform.fr). Incident a la premiere tentative : le prompt v4 n'etait pas copie dans l'image (Dockerfile et .dockerignore), v2 indisponible 9 min 18 s (17:37-17:46Z), 0 requete eleve, rollback 669d3974 ; correctif #216 avec test qui exige la copie de chaque prompt et temoin sur l'image construite (fix ok, ancienne image ko). Verification prod : 2 tours reels (liste, fiche), 0 marqueur, chiffres sources, canary vert. Defauts notes pour plus tard (liste 'Defauts connus')."
+  },
+  {
+    "date": "2026-10-01",
     "titre": "Lot B (forme des reponses) accepte tel quel apres le re-test",
     "statut": "acte",
     "qui": "Matteo (Telegram 11097), re-test Claudette, recompte Jarvis",
