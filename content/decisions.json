@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-01",
+    "titre": "Clarification : on reste a 2 questions au plus",
+    "statut": "acte",
+    "qui": "Matteo (Telegram 11095)",
+    "pourquoi": "Question de Matteo pendant le re-test du lot B (palier 1 : clarification 4/5, un intertitre en gras termine par '?' compte comme une 3e question). Regle du contrat du cerveau (section 5, 24/09) confirmee : repondre d'abord, puis au plus 2 questions, les plus utiles pour chercher ; un lyceen sur telephone decroche devant un questionnaire."
+  },
+  {
+    "date": "2026-10-01",
     "titre": "Contrat du lot B valide (forme des reponses) et lot C demande (panneau de fiche + Mes possibilites)",
     "statut": "acte",
     "qui": "Matteo (Telegram 11080), contrat Claudette (PR #214 v0.2), relu par Jarvis",
