@@ -77,6 +77,12 @@
     "resume": "Planchers du contrat du cerveau non tenus a la cloture (01/10) : latence p90 50 s (plancher 15 s), refus 14 % (plancher 10 %, 8 refus sur 11 = reponses de secours quand l'API Mistral traine), chiffres attendus cites justes 73 % (plancher 85 %). Pistes deja mesurees : un autre hebergeur donnerait x2 au mieux, 15 s exige aussi un modele qui ecrit moins ; juge des etapes 5 (GF1-3) reporte ici. Backlog qualite : caracteres chinois de GLM, filtre G5-07, parent G5-08, listes nationales E11/E20, D636-69 a sectionner."
   },
   {
+    "nom": "Mise en prod propre de la v2 (28/09-01/10)",
+    "statut": "termine",
+    "horizon": "Clos le 01/10/2026 ; reste au 31/10 (sur go) la suppression des fichiers du v1",
+    "resume": "Ordre 2026-09-28-1525 puis G14 et lot 3. Lot 1 menage du depot (#205, front #52). Lot 2 : v2 servie aux eleves le 28/09 a 19h52 (#206, front #53), deploiements proteges (Wait for CI + 11 chemins surveilles, prouve), controle de la cle Mistral, 2 moniteurs UptimeRobot, canary v2. G14 (01/10) : 6 cles inutiles retirees, integration Vercel railway desinstallee, Vercel = 6 variables. Recette de Matteo (23 questions) : 0 erreur, 1 secours. Lot 3 (01/10) : v1 retire (#54, #211, #212), plus d'appel Mistral hors UE, memoire 1,31 -> 0,14 Go. Incident du 30/09 (7 min de 404 sur /health, venu de Railway, pas du code) tranche par Matteo."
+  },
+  {
     "nom": "A evaluer apres D : outils de construction du modele (DSPy, fine-tuning)",
     "statut": "propose",
     "horizon": "Apres l'etape D ; fine-tuning apres la demo (donnees reelles)",
@@ -215,7 +221,7 @@
     "nom": "Fiabiliser ou remplacer l'hébergement backend (Railway)",
     "statut": "attente",
     "horizon": "Backlog, à instruire à froid",
-    "resume": "Agacement fondateur acté le 16/07 : échecs de deploy récurrents, env PR parasites, incidents passés (502, volume). Chantier d'instruction : diagnostiquer les causes, comparer les options (Railway durci, alternative EU type Scaleway/OVH cohérente souveraineté), sans urgence tant que le canary veille."
+    "resume": "Agacement fondateur acté le 16/07 : échecs de deploy récurrents, env PR parasites, incidents passés (502, volume). Chantier d'instruction : diagnostiquer les causes, comparer les options (Railway durci, alternative EU type Scaleway/OVH cohérente souveraineté), sans urgence tant que le canary veille. 28/09 : Matteo garde Railway (10956). Deploiements fiabilises le 29/09 (Wait for CI, chemins surveilles) ; incident d'entree reseau Railway le 30/09 (7 min)."
   },
   {
     "nom": "Dette : mise en ligne automatique de la prod en echec",

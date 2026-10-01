@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-01",
+    "titre": "Chantier mise en prod CLOS : v1 retire, la v2 seule en prod",
+    "statut": "acte",
+    "qui": "Matteo (Telegram 11046-11050), execution Claudette, verification Jarvis",
+    "pourquoi": "Lot 3 fait : front sans v1 (#54, Vercel dpl_F8av), serveur sans v1 (#211, Railway 669d3974), docs de cloture (#212, bbe9dae, aucun deploiement). Verifie par Jarvis : empreintes du cerveau 7/7, anciennes routes en 410, plus aucun appel a Mistral hors UE au demarrage, memoire du serveur 1,31 -> 0,14 Go, 2 tours reels bons (0,07 USD), canary vert, aucune alerte. Restent au 31/10 sur go : fichiers du v1 sur le volume, ses variables Railway et ses COPY du Dockerfile. Explorateur mis a jour (v31) : cerveau et mise en prod marques clos, contrats finaux."
+  },
+  {
+    "date": "2026-10-01",
     "titre": "Retrait du v1 maintenant (lot 3), sans attendre le 05/10",
     "statut": "acte",
     "qui": "Matteo (Telegram 11043)",
