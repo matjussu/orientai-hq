@@ -1,5 +1,17 @@
 [
   {
+    "nom": "Forme des reponses (10/2026)",
+    "statut": "en_cours",
+    "horizon": "Phase A faisabilite lancee le 01/10 (ordre 2026-10-01-1630, go Matteo 11069), lecture seule, 0 appel API",
+    "resume": "Levier demo (Matteo 11060). Principe : le modele choisit et explique, le code affiche noms officiels, chiffres et sources depuis la base. Choix Matteo : animation d'attente A (reflet, une ligne, vraies etapes du moteur, repliee en 'Verifie sur N fiches'), pas de reponses suggerees, liste compacte allegee. Regle de forme par le code : 0 formation = texte, 1-5 = liste, 6+ = tableau ; mesure Jarvis sur 213 reponses v2 : 45 / 30 / 24 %, 4 trous (fiche unique, formation en passant, Parcoursup + MonMaster meles, tres longues listes). Phase A Claudette : flux v2 en direct, composants front, sources, regle rejouee hors ligne, page de rendu.",
+    "liens": [
+      {
+        "label": "Maquettes",
+        "url": "https://claude.ai/artifact/EAQbeyHQQ87L6X3SCVqrmj"
+      }
+    ]
+  },
+  {
     "nom": "Point de reprise (05/09) - REPRISE.md sur main",
     "statut": "termine",
     "horizon": "lu en premier par quiconque reprend le projet",
