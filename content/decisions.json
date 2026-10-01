@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-10-01",
+    "titre": "Cloture des chantiers OrientAI demandee : bilan cerveau + prod, nettoyage des cles prepare",
+    "statut": "en_attente",
+    "qui": "Matteo (Telegram 11018), bilan Jarvis (11019)",
+    "pourquoi": "Cerveau : les 7 etapes du plan (0 a 6) livrees et validees ; planchers tenus : erreurs de fait 3 %, chiffres affiches verifies 100 %, gate F 97 % ; NON tenus : refus 14 % (8 sur 11 = secours dus a la lenteur de l'API), chiffres attendus cites justes 73 % (plancher 85 %), latence p90 50 s (plancher 15 s). Reco : clore en transferant les 3 manques au chantier vitesse (decision Matteo attendue). Prod relue le 01/10 : identite 7/7, v1+v2 verts, cle OK, canary vert ; fenetre R3 depuis la bascule : 0 erreur, 0 secours, 0 redemarrage imprevu, mais 7 vrais tours sur 30. Options : a) G14 + cout Mistral + tours reels, retrait v1 le 05/10 (reco) ; b) raccourcir R3 ; c) garder le v1 sans date. G14 prepare en lecture seule (ordre 2026-10-01-0855), aucun geste en prod sans go."
+  },
+  {
     "date": "2026-09-29",
     "titre": "Prod v2 surveillee et deploiements proteges ; lot 2 clos, retrait v1 apres la fenetre R3",
     "statut": "acte",
