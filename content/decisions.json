@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-01",
+    "titre": "Retrait du v1 maintenant (lot 3), sans attendre le 05/10",
+    "statut": "acte",
+    "qui": "Matteo (Telegram 11043)",
+    "pourquoi": "Fenetre R3 : 30 vrais tours sur 30, 0 erreur, 1 secours (3 %). Une alerte reelle le 30/09 (07h37-07h44 UTC, 404 sur /health) venait de l'entree reseau de Railway, pas de notre serveur (aucune requete recue, aucun redemarrage) : Matteo tranche, retrait maintenant. Ordre 2026-10-01-1412 a Claudette, plan d'abord, merges et gestes sur go. Correctifs front de la recette (double Sources, indicateur residuel, envoi a froid) et nouveaux chantiers : plus tard, analyse a faire (Matteo 11043). Recette de Matteo : 6 criteres tenus, honnetete jugee exemplaire (vault 01-Projets/Actifs/OrientAI-Recette-Matteo-2026-10-01)."
+  },
+  {
+    "date": "2026-10-01",
     "titre": "Cerveau clos (feuille de route livree, 3 planchers transferes au chantier vitesse) ; prod : option a, retrait du v1 le 05/10 apres 30 vrais tours",
     "statut": "acte",
     "qui": "Matteo (Telegram 11018 et 11021), bilan Jarvis (11019)",
