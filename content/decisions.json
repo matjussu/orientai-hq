@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-01",
+    "titre": "Forme des reponses : voie B (le modele designe les formations, le code affiche), merge de la faisabilite, lot B lance",
+    "statut": "acte",
+    "qui": "Matteo (Telegram 11067, 11074), proposition Jarvis, faisabilite Claudette",
+    "pourquoi": "Faisabilite (PR #213, mergee 5b770d8) : sur la version en prod, texte 19 %, liste 45 %, tableau 36 %. Voie A (le code devine) fragile : 52 chiffres ambigus departages sur 403, et sur PASS/LAS a Rennes le tableau n'aurait montre que 10 formations sur 16. Voie B choisie : ~8 jours d'agent + re-test ~5 USD (suppose). Animation d'attente A choisie, pas de reponses suggerees en fin de message. Lot B : contrat d'abord, relu par Jarvis, valide par Matteo, puis code."
+  },
+  {
+    "date": "2026-10-01",
     "titre": "Suite apres la v2 : preuve de concept sur info + sante + maths, priorite a la fiabilite et a la forme des reponses",
     "statut": "acte",
     "qui": "Matteo (Telegram 11060), sur proposition Jarvis (11058-11059)",
