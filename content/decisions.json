@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-01",
+    "titre": "Lot B (forme des reponses) accepte tel quel apres le re-test",
+    "statut": "acte",
+    "qui": "Matteo (Telegram 11097), re-test Claudette, recompte Jarvis",
+    "pourquoi": "Re-test R1 (6,04 USD) : 0 marqueur visible, 0 panne, designation des formations 95 % (seuil 90 %), 0 identifiant invalide sur 469, chiffres tous verifies, profil 45/46, recherches 24/24. Ecarts acceptes : 2 listes chiffrees sans lieu (conversation cybersecurite), +27 a +40 % de jetons de sortie (cout par reponse 0,075 contre 0,057 USD), clarification 4/5 (intertitre compte comme question). Option A (rejouer l'ancienne version, ~2,7 USD) ecartee. Reste : juge eventuel, merges et mise en prod back + front le meme jour sur go."
+  },
+  {
+    "date": "2026-10-01",
     "titre": "Clarification : on reste a 2 questions au plus",
     "statut": "acte",
     "qui": "Matteo (Telegram 11095)",
