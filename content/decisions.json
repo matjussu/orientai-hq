@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-01",
+    "titre": "Suite apres la v2 : preuve de concept sur info + sante + maths, priorite a la fiabilite et a la forme des reponses",
+    "statut": "acte",
+    "qui": "Matteo (Telegram 11060), sur proposition Jarvis (11058-11059)",
+    "pourquoi": "Analyse des 23 reponses de la recette : 5 erreurs non vues par la grille (absence fausse de masters info a Bordeaux, 13 LAS de Poitiers omises, Q3 contredit Q1, bourses IFSI attribuees au CROUS au lieu de la Region, phrase trouee en Q15), modele qui ignore l'annee de candidature, ecoles d'ingenieurs post-bac quasi absentes de la base. Decisions : perimetre garde (info + sante + maths, presente comme preuve de concept), elargir le corpus n'est pas le chantier prioritaire ; corriger par mecanismes et non par micro-correctifs du prompt ; recherche visible pendant l'attente validee ; forme des reponses (sources integrees, liens vers les fiches) = levier demo, maquettes Jarvis proposees ; tests avec de vrais lyceens a voir avec Ella ; pas encore de date de demo. Volet professionnel = objectif garde, chantier a part."
+  },
+  {
+    "date": "2026-10-01",
     "titre": "Chantier mise en prod CLOS : v1 retire, la v2 seule en prod",
     "statut": "acte",
     "qui": "Matteo (Telegram 11046-11050), execution Claudette, verification Jarvis",
