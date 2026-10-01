@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-01",
+    "titre": "Contrat du lot B valide (forme des reponses) et lot C demande (panneau de fiche + Mes possibilites)",
+    "statut": "acte",
+    "qui": "Matteo (Telegram 11080), contrat Claudette (PR #214 v0.2), relu par Jarvis",
+    "pourquoi": "Choix du contrat : re-test R1 (~5,6 USD, plafond 6,30, un go par palier), juge avant/apres sur les 30 questions-tests (quota abonnement, go separe), prompt v4 = la ligne 'intitule, etablissement, ville' remplacee par la consigne du marqueur [[id]], une seule formation = fiche, tableau du modele remplace par le bloc. Back et front deployes le meme jour. Lot C apres le lot B : panneau lateral qui affiche NOTRE fiche (Parcoursup interdit l'affichage de ses pages dans un autre site, frame-ancestors mesure le 01/10) + bouton vers la fiche officielle ; enregistrement de formations et page 'Mes possibilites' en frise horizontale, stockage dans le navigateur (pas de comptes). Maquette Jarvis d'abord."
+  },
+  {
+    "date": "2026-10-01",
     "titre": "Forme des reponses : voie B (le modele designe les formations, le code affiche), merge de la faisabilite, lot B lance",
     "statut": "acte",
     "qui": "Matteo (Telegram 11067, 11074), proposition Jarvis, faisabilite Claudette",
