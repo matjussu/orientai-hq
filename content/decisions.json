@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-02",
+    "titre": "Duree des BUT et de la podologie : 3 ans, deduite des 180 credits",
+    "statut": "acte",
+    "qui": "Matteo (11155), lecture Jarvis",
+    "pourquoi": "La regle K4 exige un texte officiel par duree. L'arrete du 6/12/2019 (art. 17, lu sur Legifrance le 02/10) fixe le BUT a 180 credits europeens et le DUT intermediaire aux 120 premiers, sans ecrire de duree en annees ; meme situation pour la podologie. Matteo choisit d'afficher 3 ans, marques comme deduction des 180 credits, plutot que de laisser 145 formations sans barre. La prepa universitaire (CUPGE, 2 ou 3 ans selon l'etablissement) reste 'duree non precisee'. Palier 1 (route de lecture des fiches, PR #220) livre et verifie ; palier 2 (site) lance."
+  },
+  {
+    "date": "2026-10-02",
     "titre": "Lot du panneau : choix du contrat (K1 a K6)",
     "statut": "acte",
     "qui": "Matteo (11143), contrat Claudette (PR #219), relecture Jarvis",
