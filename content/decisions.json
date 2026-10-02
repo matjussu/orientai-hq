@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-02",
+    "titre": "Finitions de la reponse en prod",
+    "statut": "acte",
+    "qui": "Matteo (11205, 11210, 11221), execution Claudette, verification Jarvis",
+    "pourquoi": "Suite aux tests de Matteo en prod (11203). Front Vercel dpl_EymeJi86mYwXqcEbFchXkzdTwpiu (merge #61 f2e76ba), back inchange (eb65483e). La question remonte en haut a l'envoi, la vue ne saute plus a l'arrivee de la reponse (avant : 1 693 px vers le bas, 3 613 sur telephone), bouton 'Aller a la fin', apparition en fondu en un seul rendu, liste a puces des sources remplacee par une ligne 'Textes officiels' quand la reponse cite des pages de procedure, 'Verifie sur N fiches' garde seulement quand la reponse affirme une absence, reouverture sur la derniere question. Temoins prod 14/14 ordinateur et telephone, 0,10 USD. Retour arriere : front dpl_8BwyMa88 seul."
+  },
+  {
+    "date": "2026-10-02",
     "titre": "Lot du panneau en prod (fiche en panneau + Mes possibilites)",
     "statut": "acte",
     "qui": "Matteo (11191), execution Claudette, verification Jarvis",
