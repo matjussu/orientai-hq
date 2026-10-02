@@ -1,5 +1,11 @@
 [
   {
+    "nom": "Debouches et couverture des formations (10/2026)",
+    "statut": "en_cours",
+    "horizon": "Phase 1 lancee le 02/10 soir : etat de la base (Claudette) + carte des sources externes (agents de recherche) ; puis tableau croise, decision de Matteo, contrat du lot de donnees",
+    "resume": "Lot de fond (Matteo 11234, 11236) : montrer ce qu'ouvre chaque formation, en croisant d'autres donnees que les fiches Parcoursup. Poursuites d'etudes et insertion pro ; chiffre par formation si source, sinon suites par filiere sourcees ; 3 niveaux de source (Etat, organisme reconnu, declare par l'etablissement). Inclut les ecoles d'ingenieurs post-bac et post-prepa (environ 10 fiches dans la base, analyse du 01/10) et les suites des formations de sante. Point de depart : debouches sur 275/3 945 formations ; trous les plus gros (non_disponible) : paramedical 540, apprentissage 526, LAS 513, prepas 485, masters 480, BTS 365 (mesures Jarvis du 02/10, recompte en cours par Claudette)."
+  },
+  {
     "nom": "Defauts connus a reprendre (liste du 01/10)",
     "statut": "a_venir",
     "horizon": "A reprendre plus tard, sur decision de Matteo (11103) ; aucun correctif par micro-regle de prompt",

@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-02",
+    "titre": "Chantier debouches ouvert : lot de fond, 3 niveaux de source",
+    "statut": "acte",
+    "qui": "Matteo (11234, 11236, go 11238), cadrage Jarvis (11235, 11237)",
+    "pourquoi": "Les debouches permettent de juger une formation. Deux familles : poursuites d'etudes (prepa vers ecoles, BTS/BUT vers licence ou ecole, licence vers master, IFSI vers specialisations) et insertion pro (emploi, salaire, contrat). Deux grains : chiffre par formation seulement si une source existe pour cette formation, sinon suites par filiere sourcees sur les textes, presentees comme generiques. Trois niveaux de source, affiches comme tels : Etat (InserSup, InserJeunes, MonMaster), organisme reconnu (CTI, CGE, SCEI), declare par l'etablissement ('selon l'ecole', non comparable). Ecoles d'ingenieurs post-bac et post-prepa rattachees au chantier (couverture du corpus). Point de depart mesure le 02/10 : debouches renseignes sur 275 formations sur 3 945. Organisation : etat de la base par Claudette (ordre 2026-10-02-1745, lecture seule, 0 USD) et carte des sources externes par agents de recherche, en parallele ; puis tableau croise pour decision de Matteo, puis contrat du lot de donnees."
+  },
+  {
+    "date": "2026-10-02",
     "titre": "Finitions de la reponse en prod",
     "statut": "acte",
     "qui": "Matteo (11205, 11210, 11221), execution Claudette, verification Jarvis",
