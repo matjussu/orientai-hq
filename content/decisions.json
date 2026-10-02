@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-10-02",
+    "titre": "Debouches dans la fiche : chantier apres le lot du panneau ; pas de classement presse",
+    "statut": "acte",
+    "qui": "Matteo (11129, 11133), analyse Jarvis",
+    "pourquoi": "Matteo releve que la fiche met en avant la selectivite, alors que classements et debouches jugent aussi une formation. Mesure Jarvis 02/10 sur la base de prod : insertion disponible pour 275 formations sur 3945 (7 %) : BTS 167, BUT 49, licence 40, ecoles d'ingenieurs 19. Rattrapable par sources publiques : masters (InserSup publie le Master LMD, verifie 02/10) et une partie de l'apprentissage (InserJeunes CFA formation fine existe, verifie 02/10). Non rattrapable : paramedical et LAS (aucune source par etablissement), prepas (pas de diplome). Classements : aucun officiel ; ceux de la presse sont prives et couvrent surtout ecoles et prepas, donc ecartes au profit d'indicateurs officiels comparables (a verifier). Decision : chantier debouches apres le lot du panneau, ouvert par une mesure de couverture en lecture seule ; la fiche du lot du panneau porte deja une rubrique Debouches (chiffre ou raison de son absence)."
+  },
+  {
     "date": "2026-10-01",
     "titre": "Lot B (forme des reponses) en prod",
     "statut": "acte",
