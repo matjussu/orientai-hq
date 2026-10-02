@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-02",
+    "titre": "Mes possibilites : la frise par annees est retenue",
+    "statut": "acte",
+    "qui": "Matteo (11137), maquettes Jarvis",
+    "pourquoi": "Compare a 3 autres designs (cartes parcours, plan de metro, comparateur) sur ordinateur et telephone, avec 30 vraies formations. Matteo garde la frise de la premiere maquette et ses etats (en particulier l'etat vide d'origine), retire l'encadre recapitulatif (nombre de formations, plateformes, villes, voeux), et demande une version telephone optimisee : proposee le 02/10 (une formation par ligne, regle d'annees collante, barres alignees, sans defilement lateral), validation attendue."
+  },
+  {
+    "date": "2026-10-02",
     "titre": "Debouches dans la fiche : chantier apres le lot du panneau ; pas de classement presse",
     "statut": "acte",
     "qui": "Matteo (11129, 11133), analyse Jarvis",
