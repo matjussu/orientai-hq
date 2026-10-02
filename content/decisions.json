@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-02",
+    "titre": "Debouches : architecture en graphe et plan en 4 etapes",
+    "statut": "acte",
+    "qui": "Matteo (11242, 11244, go 11246), proposition Jarvis (11243, 11245)",
+    "pourquoi": "La donnee est le coeur du produit : on prend le temps, jusqu'au cas par cas. Architecture : graphe dans la base SQLite actuelle (referentiel maitre = nos fiches ; identifiants croises UAI, Paysage, mention officielle ; faits avec qualificatifs : valeur, horizon, portee, millesime, methode, source, niveau). Ce qui est propre a une formation va sur sa fiche (ex : integrations publiees par une prepa) ; ce qui est general (taux national apres un BTS) est un noeud relie aux formations concernees. Separation stricte par type de formation (tableau de compatibilite, rejet par construction, tests pieges). Rattachement en entonnoir sur les nomenclatures officielles, statut de chaque lien, seuls les liens valides atteignent l'eleve. SQLite garde : 61 Mo pour 3 945 formations aujourd'hui ; les comptes et conversations iront dans une autre base le moment venu. Plan : 0 merge de l'etat de la base (#224, fait) ; 1 contrat de donnees (Claudette + Jarvis, valide par Matteo) ; 2 etudes par echantillon formation par formation (agents) ; 3 socle et migration des 275 a reponses identiques ; 4 lots par type avec go de Matteo."
+  },
+  {
+    "date": "2026-10-02",
     "titre": "Chantier debouches ouvert : lot de fond, 3 niveaux de source",
     "statut": "acte",
     "qui": "Matteo (11234, 11236, go 11238), cadrage Jarvis (11235, 11237)",
