@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-02",
+    "titre": "Correctif en prod : 19 bachelors d'ecoles d'ingenieurs ne portent plus l'insertion du diplome d'ingenieur",
+    "statut": "acte",
+    "qui": "Matteo (11253, go prod 11261), trouve et execute par Claudette, verifie par Jarvis",
+    "pourquoi": "Trouve en ecrivant le contrat debouches : les 19 fiches d'ecoles d'ingenieurs avec une insertion etaient toutes des bachelors (bac+3) portant le taux du diplome d'ingenieur (bac+5) de l'ecole (regle de collecte 'diplome unique' sans controle de niveau). Correctif : controle de niveau, 31 fiches touchees (19 passent en non disponible avec la raison, 12 changent seulement de raison), rien d'autre (diff table par table). Base 338a2e7c6482 (empreinte 6e6200d75985), cerveau inchange (54c2ee199c5c). PR #226 merge 589ff356, deploiement 2a2fe9bb ; canary vert ; tour reel sur le bachelor ESILV : ne cite plus 70,86 %, 0,04 USD. Retour arriere : variable ORIENTIA_BASE_C_PATH vers l'ancienne base (restee sur le volume) puis revert."
+  },
+  {
+    "date": "2026-10-02",
     "titre": "Debouches : architecture en graphe et plan en 4 etapes",
     "statut": "acte",
     "qui": "Matteo (11242, 11244, go 11246), proposition Jarvis (11243, 11245)",
