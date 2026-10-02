@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-02",
+    "titre": "Contrat de donnees debouches v1.0 valide",
+    "statut": "acte",
+    "qui": "Matteo (11263), contrat Claudette (#225), relecture Jarvis",
+    "pourquoi": "Matteo valide les 11 regles et les 12 recommandations, avec 3 retouches : libelles en langage d'eleve (ex : 'Ce chiffre concerne l'ensemble des diplomes du master Informatique de cette universite, toutes specialites confondues'), relus avec lui avant le lot d'affichage ; listes nominatives des prepas reportees et inscrites aux defauts connus avec leur declencheur ; recherche lancee sur les autres organismes du type CTI (France competences, HCERES, CEFDG, Cereq...). Prochaine etape : le socle (etape 3), puis les lots par type."
+  },
+  {
+    "date": "2026-10-02",
     "titre": "Correctif en prod : 19 bachelors d'ecoles d'ingenieurs ne portent plus l'insertion du diplome d'ingenieur",
     "statut": "acte",
     "qui": "Matteo (11253, go prod 11261), trouve et execute par Claudette, verifie par Jarvis",
