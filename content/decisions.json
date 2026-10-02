@@ -4,7 +4,7 @@
     "titre": "Lot du panneau en prod (fiche en panneau + Mes possibilites)",
     "statut": "acte",
     "qui": "Matteo (11191), execution Claudette, verification Jarvis",
-    "pourquoi": "Back Railway eb65483e (merge d983318, #220) : route GET /v2/fiches (lecture de la base, 0 appel modele, 0 donnee d'insertion) et trame formations v1.2 (type, domaine) ; cerveau inchange (v2f, src_v2_sha 54c2ee199c5c). Front Vercel dpl_5L1oQZYCU75Hvt7h7s5Usq1AtaMN (merges #57 ff48933 et #58 2eb7b71) : panneau de fiche, signets, stockage navigateur, page Mes possibilites en frise par annees (ordinateur et telephone), noms lisibles, pnpm 10.28.0. Temoins en prod, ordinateur et telephone, 9/9 ; latence de bout en bout 0,24 a 0,31 s (un appel a 1 s) ; 4 tours reels 0,19 USD. Retour arriere : back 669c5c42 + front dpl_7F7x4S81 ensemble."
+    "pourquoi": "Back Railway eb65483e (merge d983318, #220) : route GET /v2/fiches (lecture de la base, 0 appel modele, 0 donnee d'insertion) et trame formations v1.2 (type, domaine) ; cerveau inchange (v2f, src_v2_sha 54c2ee199c5c). Front Vercel dpl_5L1oQZYCU75Hvt7h7s5Usq1AtaMN (merges #57 ff48933 et #58 2eb7b71) : panneau de fiche, signets, stockage navigateur, page Mes possibilites en frise par annees (ordinateur et telephone), noms lisibles, pnpm 10.28.0. Temoins en prod, ordinateur et telephone, 9/9 ; latence de bout en bout 0,24 a 0,31 s (un appel a 1 s) ; 4 tours reels 0,19 USD. Retour arriere : back 669c5c42 + front dpl_7F7x4S81 ensemble. Le merge du script de verification (#60, verify/ seulement) a redeploye le front a l'identique : prod de reference dpl_8BwyMa88zSAHRieFpP6WZmrrCAJU (meme code que dpl_5L1o)."
   },
   {
     "date": "2026-10-02",
