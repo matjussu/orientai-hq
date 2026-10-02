@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-02",
+    "titre": "Lot du panneau : choix du contrat (K1 a K6)",
+    "statut": "acte",
+    "qui": "Matteo (11143), contrat Claudette (PR #219), relecture Jarvis",
+    "pourquoi": "K1 : la fiche du panneau vient d'une route de lecture de la base (GET /v2/fiches, 0 appel modele), car la reponse du conseiller ne porte la fiche complete que pour 47 formations sur 419 (mesure 02/10). K2 : 3 lignes de domaine (cyber et data/IA dans Informatique). K3 : 197 formations sans duree etablie affichees sans barre, 'duree non precisee'. K4 : table des durees validee (cycles d'ingenieur et orthophonie corriges a 5 ans), chaque ligne relue sur un texte officiel avant livraison. K5 : serveur puis site le meme jour. K6 : allowBuilds a false dans pnpm-workspace.yaml. Estimation 6,5 jours d'agent, 5 paliers sur go, seul le dernier touche la prod."
+  },
+  {
+    "date": "2026-10-02",
     "titre": "Mes possibilites : la frise par annees est retenue",
     "statut": "acte",
     "qui": "Matteo (11137), maquettes Jarvis",
