@@ -1,14 +1,6 @@
 {
- "genere_le": "2026-10-02T17:58:25Z",
+ "genere_le": "2026-10-03T11:01:47Z",
  "prs": [
-  {
-   "mergedAt": null,
-   "number": 225,
-   "state": "OPEN",
-   "title": "docs(debouches): contrat de données débouchés v0.1 (ordre 2026-10-02-1845)",
-   "url": "https://github.com/matjussu/OrientAI/pull/225",
-   "repo": "OrientAI"
-  },
   {
    "mergedAt": null,
    "number": 59,
@@ -16,6 +8,30 @@
    "title": "CI seulement, ne pas merger (lot du panneau, témoin pnpm)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/59",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-03T10:55:53Z",
+   "number": 228,
+   "state": "MERGED",
+   "title": "feat(debouches): socle du graphe dans la base C, migration de l'existant (étape 3) - NE PAS MERGER avant l'envoi de la base",
+   "url": "https://github.com/matjussu/OrientAI/pull/228",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-10-02T18:08:59Z",
+   "number": 227,
+   "state": "MERGED",
+   "title": "docs(correctif): correctif des bachelors en prod, témoins et reprise (ordre 2026-10-02-1910)",
+   "url": "https://github.com/matjussu/OrientAI/pull/227",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-10-02T18:05:00Z",
+   "number": 225,
+   "state": "MERGED",
+   "title": "docs(debouches): contrat de données débouchés v0.1 (ordre 2026-10-02-1845)",
+   "url": "https://github.com/matjussu/OrientAI/pull/225",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-10-02T17:50:58Z",
@@ -271,22 +287,6 @@
    "state": "MERGED",
    "title": "chore: lot 1 du ménage (tests hors ligne, canary /health, docs/archive, CLAUDE.md)",
    "url": "https://github.com/matjussu/OrientAI/pull/205",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-09-28T12:47:22Z",
-   "number": 202,
-   "state": "MERGED",
-   "title": "docs(cerveau): clôture de l'étape 5 dans REPRISE",
-   "url": "https://github.com/matjussu/OrientAI/pull/202",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-09-27T21:53:31Z",
-   "number": 201,
-   "state": "MERGED",
-   "title": "feat(cerveau): étape 5, la conversation (v2e5)",
-   "url": "https://github.com/matjussu/OrientAI/pull/201",
    "repo": "OrientAI"
   },
   {

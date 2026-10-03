@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-10-03",
+    "titre": "Debouches etape 3 en prod : le socle du graphe",
+    "statut": "acte",
+    "qui": "Matteo (11277, 11283, go prod 11285), execution Claudette, verification Jarvis",
+    "pourquoi": "Le graphe des debouches est construit dans la base et sert la prod : noeuds, faits avec qualificatifs, liens a statut, matrice niveau x domaine, 16 garde-fous bloquants testes un par un. L'existant migre : 241 formations avec insertion (1 254 faits), chiffres sante nationaux (9 600 copies devenues 23 faits), places en sante par universite. Decisions de Matteo : 15 doubles diplomes affichent 'pas de chiffre officiel publie pour ce double diplome' ; 5 licences gardent le chiffre de leur mention ; amendement du contrat (v1.2) : pour un chiffre qui decrit une mention, le garde-fou est l'egalite de la mention (meme niveau, meme etablissement), l'intitule de la licence primant sur le parcours. Preuve : 27 711 reponses identiques a l'octet sauf les 15 doubles diplomes. Base c84404ba22aa (empreinte 8d8779ae7e31), PR #228 merge 6af9a47b, deploiement 6c4f5c11 ; canary vert. Retour arriere : variable vers base_c_20261002 puis revert. Suite : rangement des formations par mention (ordre 2026-10-03-1255)."
+  },
+  {
     "date": "2026-10-02",
     "titre": "Contrat de donnees debouches v1.0 valide",
     "statut": "acte",
