@@ -1,70 +1,64 @@
 {
-  "phase": "Objectif demo investisseurs (Info + Sante, maths en porte d'entree). Donnee verticale A, B, C mergees ; D faite le 23/09 et mergee le 24/09; modele et format choisis le 24/09 : GLM 5.3 avec outil (12,7 % d'erreurs de fait contre 75,9 % pour Medium). Ensuite le cerveau (outils sur la base).",
+  "phase": "Preuve de concept Info + Sante + Maths, v2 en prod depuis le 28/09 (cerveau GLM 5.3 avec outils sur la base, via l'API Mistral en Europe). Forme des reponses livree (01-02/10). Chantier en cours : debouches et poursuites d'etudes, fondations posees (graphe, domaines, en prod le 03/10). 03/10 : prise de recul ; la demo se definit par ses questions avant de choisir les prochains lots.",
   "jalon_central": "Produit renommé, refait, de vraie qualité = ticket d'entrée pour la levée. Avant cela : premier client payant visé sous 12 mois (institutions).",
-  "maj": "2026-09-25",
+  "maj": "2026-10-03",
   "metriques": [
     {
-      "label": "v2 minimal (etape 3, 25/09) : erreurs de fait, banc vertical 79 reponses",
-      "valeur": "19 % (prod 32 %)",
-      "note": "echantillon 25 conversations : v2 15 %, prod 29 %, ChatGPT avec recherche 0 % ; note juge 4,27 (prod 2,26, ChatGPT 4,67) ; 2 refus sur 79 (prod 26) ; 100 % des chiffres affiches adosses a la base ; 20 s en mediane, 0,056 USD par reponse. Recompte Jarvis identique."
+      "label": "Cerveau v2 a la cloture (01/10) : erreurs de fait",
+      "valeur": "3,4 % (2 sur 59)",
+      "note": "chiffres adosses a la base 100 % ; gate F 97,1 %. Planchers non tenus, transferes au chantier Vitesse : refus 11 sur 79, chiffres attendus cites justes 73 %, p90 50,4 s."
     },
     {
-      "label": "Base structuree etape C (23/09)",
-      "valeur": "3 945 formations, 172 981 chiffres",
-      "note": "chaque chiffre avec source, millesime et ligne officielle ; gate 20/20 ; verif independante Jarvis 0 ecart sur 136 942 valeurs"
+      "label": "Base de donnees (03/10)",
+      "valeur": "3 945 formations, 199 582 valeurs",
+      "note": "25 sources, 102 champs definis ; graphe : 4 511 noeuds, 7 828 liens, 1 443 faits. Comptes mesures par Jarvis le 03/10 sur la copie de la base de la marche 1 ; la prod sert la base 43bd6039c36d (marche 2), a remesurer."
     },
     {
-      "label": "Etape D (23/09) : chiffres attendus cites justes, bonnes fiches fournies",
-      "valeur": "81 % (prod, Medium)",
-      "note": "GLM 5.2 78 % avec 16 % de reponses a erreur de fait contre 43 % pour Medium (juge a l'aveugle)"
+      "label": "Formations avec un chiffre d'insertion",
+      "valeur": "275 sur 3 945 (02/10)",
+      "note": "le trou que comble le chantier debouches ; 19 bachelors corriges le 02/10 (ils portaient l'insertion du diplome d'ingenieur)"
     },
     {
-      "label": "Banc lot 0 (23/09, juge Opus, 67 tours, moy. 4 criteres /5)",
-      "valeur": "1,99 (prod)",
-      "note": "Mistral Large seul 3,20 mais erreur factuelle sur 94 % des tours et 0 chiffre verifiable ; 05/09 : GPT-5.5 seul 4,28"
-    },
-    {
-      "label": "Chiffres cites retrouves dans une fiche exposee (prod)",
-      "valeur": "58 %",
-      "note": "temoin de hasard 33 % ; Mistral Large seul 0 %"
+      "label": "Vrais eleves ayant utilise le produit",
+      "valeur": "0 (constate le 02/10)",
+      "note": "les tests passes etaient des personas ; a preparer avec Ella"
     },
     {
       "label": "Texte des fiches lu par le modele, 3 domaines",
-      "valeur": "100 % juste (etape A)",
-      "note": "avant : 0,2 % sur la repartition des admis, 19,5 % sur l'origine geographique ; verif Jarvis 180/180 valeurs contre l'API officielle"
+      "valeur": "100 % juste (etape A, 23/09)",
+      "note": "avant : 0,2 % sur la repartition des admis ; verif Jarvis 180/180 valeurs contre l'API officielle"
     },
     {
       "label": "Cout de scolarite renseigne",
       "valeur": "83 % info / 90 % sante / 93 % maths",
-      "note": "0 % avant ; apprentissage gratuit pour l'apprenti (Code du travail L6211-1) ; verif Jarvis 127/127"
+      "note": "0 % avant (23/09) ; verif Jarvis 127/127"
     },
     {
       "label": "Passage PASS/LAS en MMOPK",
       "valeur": "800/800 fiches (national)",
-      "note": "PASS 47,5 %, LAS 25,7 % (SIES nov. 2025) ; places de 9 universites sur 10 ; verif Jarvis 89 valeurs sur documents officiels"
-    },
-    {
-      "label": "Donnee servie en prod",
-      "valeur": "ancienne base (2e4276e6155b)",
-      "note": "les etapes A/B ne sont pas encore en prod ; mise en ligne automatique Railway en echec (dette)"
+      "note": "PASS 47,5 %, LAS 25,7 % (SIES nov. 2025) ; verif Jarvis 89 valeurs sur documents officiels"
     }
   ],
   "attentes": [
     {
-      "qui": "Matteo, puis Claudette",
-      "quoi": "Etape 6 mergee (76ab752). Suite decidee (10905) : 1 vitesse, quand Matteo est devant son PC ; 2 etape 5 (conversation) ; 3 mise en prod de toute la v2. Question en cours : lancer des maintenant le contrat de l'etape 5 (gratuit) ? Dettes : article D636-69 a ajouter au corpus, calendrier Parcoursup 2027 a revoir mi-decembre."
+      "qui": "Matteo + Jarvis",
+      "quoi": "Definir la demo par ses questions : 8 a 10 questions cibles (ex. 'J'aime les maths, quelles etudes ?', 'Prepa MP ou licence ?'), mesurer l'ecart de la prod, en deduire les prochains lots. Pas d'echeance pour l'instant."
     },
     {
-      "qui": "Jarvis + Claudette",
-      "quoi": "Reparer la mise en ligne automatique de la prod avant la demo"
+      "qui": "Matteo + Jarvis",
+      "quoi": "Reecrire la vision (16/07) avec les decisions du 23/09 : demo, perimetre, modele a poids ouverts (GLM 5.3, chinois, heberge en Europe) face a 'souverainete maximale'."
     },
     {
-      "qui": "Matteo",
-      "quoi": "Poser le secret GitHub ORIENTIA_API_KEY (armer le canary prod)"
+      "qui": "Claudette, puis Jarvis",
+      "quoi": "Page 'Visite de la base' pour Ella et l'equipe (ordre 2026-10-03-1928) : plan court, construction, verification, publication."
     },
     {
       "qui": "Matteo + Ella",
-      "quoi": "Presenter la direction demo (Info + Sante) a Ella ; noms (shortlist, INPI) ; gratuit individuel A ou C"
+      "quoi": "Premiers tests avec de vrais lyceens ; presenter la direction a Ella ; noms (shortlist, INPI) ; gratuit individuel A ou C ; accords organismes (CTI, etc.) plus tard."
+    },
+    {
+      "qui": "Matteo",
+      "quoi": "31/10 : go pour retirer les derniers fichiers du v1 (rappel agenda)."
     }
   ]
 }

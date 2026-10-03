@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-03",
+    "titre": "Prise de recul : la demo se definit par ses questions ; visite de la base lancee",
+    "statut": "acte",
+    "qui": "Matteo (11327, 11332), Jarvis",
+    "pourquoi": "Le chantier debouches a pose des fondations (graphe, domaines) voulues : le taux d'acces ne suffit pas pour choisir, il faut savoir ce qui vient apres et quelles portes s'ouvrent. Fondations jugees suffisantes pour la demo ; le risque est de continuer a les polir. Prochains lots deduits de 8 a 10 questions de demo. Page 'Visite de la base' confiee a Claudette pour montrer la base a Ella et a l'equipe. Etapes sautees reconnues : aucun vrai eleve, pas de mesure de qualite d'ensemble depuis le 01/10, vitesse (p90 50 s)."
+  },
+  {
+    "date": "2026-10-03",
     "titre": "Domaines des formations, marche 2 en prod : l'affichage par mention",
     "statut": "acte",
     "qui": "Matteo (11302, 11307, 11313, go prod direct a Claudette), execution Claudette, verification Jarvis",

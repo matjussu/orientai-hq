@@ -1,8 +1,22 @@
 [
   {
+    "nom": "Demo : la definir par ses questions (10/2026)",
+    "statut": "en_cours",
+    "horizon": "Ouvert le 03/10 ; pas d'echeance (Matteo 11332)",
+    "resume": "But (Matteo 11332) : montrer techniquement la meilleure plateforme, des reponses justes et sourcees qui proposent aussi les poursuites d'etudes et permettent de balayer tout un domaine (ex. les maths) avec les liens entre les choix. Methode : 8 a 10 questions cibles, posees a la prod, ecart avec la reponse ideale, puis lots qui en decoulent.",
+    "liens": []
+  },
+  {
+    "nom": "Visite de la base (pour Ella et l'equipe)",
+    "statut": "en_cours",
+    "horizon": "Ordre 2026-10-03-1928 a Claudette, plan court d'abord",
+    "resume": "Page privee pour non-techniciens (option A, Matteo 11332) : carte des formations, plan de la base, sources et licences, traitement (regles, relecture humaine, controles), recherche de fiche avec la source de chaque chiffre, glossaire des 102 champs. Generee depuis la base de prod, diffusion interne (pas de textes longs d'etablissements en clair).",
+    "liens": []
+  },
+  {
     "nom": "Debouches et couverture des formations (10/2026)",
     "statut": "en_cours",
-    "horizon": "Etapes 0 a 3 faites (socle en prod le 03/10). Domaines : marches 1 et 2 en prod le 03/10 (ajout puis affichage par mention) ; marche 3 (recherche du modele avec re-banc) en pause, sur decision de Matteo. Puis lots de donnees par type (masters d'abord). Plus tard : accords organismes, RNCP.",
+    "horizon": "Etapes 0 a 3 faites (socle en prod le 03/10). Domaines : marches 1 et 2 en prod le 03/10 (ajout puis affichage par mention) ; marche 3 (recherche du modele avec re-banc) en pause, sur decision de Matteo. Puis lots de donnees par type (masters d'abord). Plus tard : accords organismes, RNCP. 03/10 soir : prise de recul, fondations jugees suffisantes pour la demo ; prochains lots choisis a partir des questions de la demo.",
     "resume": "Lot de fond (Matteo 11234, 11236) : montrer ce qu'ouvre chaque formation, en croisant d'autres donnees que les fiches Parcoursup. Poursuites d'etudes et insertion pro ; chiffre par formation si source, sinon suites par filiere sourcees ; 3 niveaux de source (Etat, organisme reconnu, declare par l'etablissement). Inclut les ecoles d'ingenieurs post-bac et post-prepa (environ 10 fiches dans la base, analyse du 01/10) et les suites des formations de sante. Point de depart : debouches sur 275/3 945 formations ; trous les plus gros (non_disponible) : paramedical 540, apprentissage 526, LAS 513, prepas 485, masters 480, BTS 365 (mesures Jarvis du 02/10, recompte en cours par Claudette). Resultats phase 1 : masters 0/480 aujourd'hui, environ 421 rattachables par InserSup (exploratoire, a valider) ; ecoles d'ingenieurs 40 dans la base contre 585 Parcoursup 2025, ecart de perimetre (540 classees ingenierie industrielle) ; textes 'Poursuite d'etudes' des etablissements deja en cache sur 3 192 fiches ; 0 salaire Etat au grain formation ; sante et prepas : suites par filiere seulement (textes officiels, note SIES 25.11 par decile).",
     "liens": [
       {
@@ -24,8 +38,8 @@
   },
   {
     "nom": "Forme des reponses (10/2026)",
-    "statut": "en_cours",
-    "horizon": "Lot B en prod le 01/10 ; lot du panneau en prod le 02/10 (back eb65483e) ; finitions de la reponse en prod le 02/10 (front dpl_2cD8RHqL, meme code que dpl_EymeJi86). Aucun ordre actif. Ensuite, sur decision de Matteo : debouches, ou definitions repetees (backlog).",
+    "statut": "termine",
+    "horizon": "Clos le 03/10 (rangement du QG) : tout est en prod, aucun ordre actif ; defauts restants dans 'Defauts connus'. Lot B en prod le 01/10 ; lot du panneau en prod le 02/10 (back eb65483e) ; finitions de la reponse en prod le 02/10 (front dpl_2cD8RHqL, meme code que dpl_EymeJi86). Aucun ordre actif. Ensuite, sur decision de Matteo : debouches, ou definitions repetees (backlog).",
     "resume": "Levier demo (Matteo 11060). Principe : le modele choisit et explique, le code affiche noms officiels, chiffres et sources depuis la base. Choix Matteo : animation d'attente A (reflet, une ligne, vraies etapes du moteur, repliee en 'Verifie sur N fiches'), pas de reponses suggerees, liste compacte allegee. Regle de forme par le code : 0 formation = texte, 1-5 = liste, 6+ = tableau ; mesure Jarvis sur 213 reponses v2 : 45 / 30 / 24 %, 4 trous (fiche unique, formation en passant, Parcoursup + MonMaster meles, tres longues listes). Phase A Claudette : flux v2 en direct, composants front, sources, regle rejouee hors ligne, page de rendu. Resultats phase A (Claudette, verifies par Jarvis) : sur la version en prod, texte 19 %, liste 45 %, tableau 36 % ; l'animation A est un travail de front (etapes deja emises) ; composants liste/tableau/fiche a ecrire ; liens Parcoursup 2937/2939 et MonMaster 480/480 ; voie A ~6,5 j mais fragile (52/403 chiffres ambigus departages par le nom), voie B ~8 j + re-banc ~5 USD. Mise en prod du lot B le 01/10 : #214, #215, #216 (correctif image) et front #55 ; incident de 9 min (prompt v4 absent de l'image, 0 requete eleve, rollback, correctif teste sur image construite) ; verifie par 2 tours reels en prod (0,08 USD).",
     "liens": [
       {
@@ -80,8 +94,8 @@
   },
   {
     "nom": "Donnee verticale Info + Sante + Maths (09/2026)",
-    "statut": "en_cours",
-    "horizon": "Etapes A, B et C terminees et mergees le 23/09 (A 7aeed78 ; B-1 7629780 ; B-2 a0ee8a6 ; C base structuree 98e9b09, PR #182 + #183 ; correctif insertion InserSup 0d55da4, PR #184 : 108 lignes sans taux, trouve par Claudette, verifie par Jarvis contre InserSup officiel 540/540). Base C : 3 945 formations, 172 981 chiffres sources, gate 20/20, audit 18/18, verif independante Jarvis 0 ecart sur 136 942 valeurs. Etape D faite le 23/09, mergee le 24/09 (PR #185, e910aa5 ; cout reel aux prix publies : 23,25 USD, Medium 11,18 / GLM 8,39 / Large 3,69) : selon la regle, on garde texte actuel x Medium 3.5 (81 % de chiffres justes, aucune combinaison significativement meilleure ; recompte independant Jarvis concordant). Constat hors regle, a trancher par Matteo : GLM 5.2 x texte actuel = 78 % (ecart dans le bruit) avec 16 % de reponses a erreur de fait contre 43 % pour Medium (juge Opus effort low, accord 82 %), meilleure note, 2x plus rapide, meilleur usage d'outils ; cout par tour 0,71x Medium (prix publies relus le 24/09 sur docs.mistral.ai : Medium 3.5 1,5 / 7,5, GLM 1,4 / 4,4 USD par million de tokens ; D avait suppose Medium a 0,4 / 2). Reco Jarvis : banc de confirmation Medium vs GLM, juge qui voit les fiches. Banc de confirmation lance le 24/09 (ordre 2026-09-24-1020, demande Matteo 10674) : Medium avec appel d'outil diagnostique et repare, GLM 5.2, GLM 5.3, Mistral Small 4 (temoin souverain, aussi servi en SecNumCloud chez Cloud Temple), via api.eu.mistral.ai, juge qui voit les fiches ; budget estime 10-12 USD. Gate du banc 24/09 : cause du non-appel d'outil de Medium etablie (forcage generique tool_choice any/required inoperant chez Medium, consigne descriptive insuffisante) ; correctif consigne explicite : appels corrects Medium 3/5, Small 3/5, GLM 5.2 4/5, GLM 5.3 5/5 ; protocole v0.3 valide, grille lancee. Banc de confirmation merge le 24/09 (PR #186, 7b6c4f9) : GLM 5.3 + outil retenu (decision Matteo 16h48).",
+    "statut": "termine",
+    "horizon": "Clos le 03/10 (rangement du QG) : etapes A a D livrees et mergees (23-24/09), base C en prod ; la suite vit dans le chantier Debouches.",
     "resume": "Point de depart mesure le 23/09 sur 2 097 formations (chiffres corriges le 23/09 a 10h) : texte lu par le modele faux sur 2 092 (repartition des admis appelee taux d'acces), 1 652 'origine Ile-de-France' hors IDF, 803 mal classees, 0 cout, 0 reussite PASS/LAS. Sources officielles inventoriees (couts ONISEP + Service-Public, capacites MMOPK par universite, taux nationaux SIES ; pas de reussite PASS/LAS par universite). Reforme sante 2027 (voie unique) annoncee le 17/04/2026, texte non publie. Revue Matteo a chaque etape via l'explorateur prive. Etape C : exigence Matteo (23/09) de garder la main sur la base (page 'la base en clair', filtres dans l'explorateur, requetes du gate rejouables cote a cote). Attendus du gate independants de la base : Parcoursup 2023-2025, apprentissage, MonMaster, geo.api.gouv.fr ; coordonnees Parcoursup et Cartographie identiques (0,0 km sur 14 214 fiches).",
     "liens": [
       {
@@ -136,14 +150,14 @@
   {
     "nom": "A evaluer apres D : outils de construction du modele (DSPy, fine-tuning)",
     "statut": "propose",
-    "horizon": "Apres l'etape D ; fine-tuning apres la demo (donnees reelles)",
+    "horizon": "Apres la demo ; fine-tuning seulement avec des donnees reelles.",
     "resume": "Question Matteo 23/09 (Telegram 10640). DSPy : optimisation automatique du prompt contre le critere du banc (chiffres cites justes), banc coupe en deux (optimisation / verification) pour ne pas l'apprendre par coeur. Cerveau : appel d'outils natif de l'API Mistral d'abord, framework d'agents seulement sur probleme mesure. Fine-tuning des open-weights (possible car poids ouverts) une fois des milliers de conversations reelles disponibles. Evaluation : banc + juge a l'aveugle + Langfuse suffisent. Etat des outils a reverifier au moment d'y aller.",
     "liens": []
   },
   {
     "nom": "Lot 1 (09/2026) - Dire vrai et dire tout dans les fiches",
-    "statut": "propose",
-    "horizon": "3 a 5 j Claudette, ~10 USD de re-embedding",
+    "statut": "termine",
+    "horizon": "Remplace (rangement du 03/10) : fait par les etapes A et B de la donnee verticale (23/09).",
     "resume": "Textualisation complete (fili_code, LAS, taux, places, cout, ville), re-embedding, V4_MAX_SOURCES, standalone rewrite de la requete, fix RRF _orig_index, tokenisation Lyon1.",
     "liens": [
       {
@@ -158,8 +172,8 @@
   },
   {
     "nom": "Lot 2 (09/2026) - La generation arrete de detruire",
-    "statut": "propose",
-    "horizon": "5 a 8 j Claudette, ~5 USD",
+    "statut": "termine",
+    "horizon": "Remplace (rangement du 03/10) : fait par le cerveau v2 (clos le 01/10).",
     "resume": "Retrait du strict v4, prompt conseiller, corpus_check et policy corriges, streaming = chemin complet, clarification. Gate : >= 3,3, refus < 10 %, erreurs factuelles <= 16 %. Depend de la decision 1 (modele).",
     "liens": [
       {
@@ -170,8 +184,8 @@
   },
   {
     "nom": "Lot 3 (09-10/2026) - Lookup structure a la place du RAG plat",
-    "statut": "propose",
-    "horizon": "10 a 15 j Claudette",
+    "statut": "termine",
+    "horizon": "Remplace (rangement du 03/10) : fait par l'etape C (base structuree) et le cerveau v2 a outils.",
     "resume": "Agent a outils (search_formations, get_fiche, compare) sur le corpus structure, comme le spike. Depend des decisions 1 et 2.",
     "liens": [
       {
@@ -182,15 +196,15 @@
   },
   {
     "nom": "Lot 4 (parallele) - Data manquante",
-    "statut": "propose",
-    "horizon": "5 j, Claudette + Matteo",
+    "statut": "termine",
+    "horizon": "Remplace (rangement du 03/10) : cout, LAS et ville faits a l'etape B ; Parcoursup complet = elargissement, hors perimetre de la demo (decision du 01/10).",
     "resume": "Parcoursup complet, LAS (286 fiches contre plusieurs centaines reelles), cout et ville (12 831 fiches sans ville).",
     "liens": []
   },
   {
     "nom": "Lot 5 - Evaluation humaine et memoire profil",
-    "statut": "propose",
-    "horizon": "Apres lot 3",
+    "statut": "a_venir",
+    "horizon": "Toujours a faire : aucun vrai eleve n'a encore utilise le produit (constate le 02/10). A preparer avec Ella.",
     "resume": "Tests avec de vrais lyceens/etudiants (les 'tests utilisateurs' passes etaient des personas LLM), memoire de profil.",
     "liens": []
   },
@@ -235,7 +249,7 @@
   {
     "nom": "H1 lot 3 - Socle mémoire de trajectoire",
     "statut": "a_venir",
-    "horizon": "Après lot 2",
+    "horizon": "Apres la demo ; a reprendre avec la memoire profil du Lot 5. Choix du 02/10 : pas de comptes, stockage navigateur.",
     "resume": "Conception d'abord : contrat d'API profil/trajectoire (RGPD mineurs by design), note de faisabilité EduConnect/GAR, puis implémentation du socle backend seulement. L'UX attendra le replatform pour ne rien construire de jetable."
   },
   {
