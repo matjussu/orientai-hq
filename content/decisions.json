@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-03",
+    "titre": "Domaines des formations, marche 2 en prod : l'affichage par mention",
+    "statut": "acte",
+    "qui": "Matteo (11302, 11307, 11313, go prod direct a Claudette), execution Claudette, verification Jarvis",
+    "pourquoi": "La fiche, la frise 'Mes possibilites' et les filtres affichent le domaine principal de chaque formation (sa mention ou specialite officielle), avec 'Avec aussi :' pour le secondaire et 'Double licence : A et B' dans l'ordre de l'intitule. 12 domaines en langage d'eleve (dont 'Arts, design et image'). Rangements valides regle par regle par Matteo (0 lien en attente). Poursuites limitees aux formations qui partagent un domaine principal. Le modele ne change pas (27 711 reponses identiques). Prod : back base 43bd6039c36d (merge #230 1dee6b0a, deploiement 2993f704), front merge #63 fb1ca08 (Vercel dpl_CdhQc9Xz). Verifie en prod dans le navigateur de Matteo (licence de maths et MPSI en Maths). Marche 3 (recherche du modele, re-banc) mise en pause par Matteo."
+  },
+  {
+    "date": "2026-10-03",
     "titre": "Domaines des formations, marche 1 en prod : les domaines entrent dans le graphe",
     "statut": "acte",
     "qui": "Matteo (11290, 11292, ok recos 11295, go prod 11298), execution Claudette, verification Jarvis",

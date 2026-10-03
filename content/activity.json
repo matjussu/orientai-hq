@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-10-03T13:05:22Z",
+ "genere_le": "2026-10-03T16:11:14Z",
  "prs": [
   {
    "mergedAt": null,
@@ -8,6 +8,22 @@
    "title": "CI seulement, ne pas merger (lot du panneau, témoin pnpm)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/59",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-03T16:08:30Z",
+   "number": 63,
+   "state": "MERGED",
+   "title": "feat(domaines): M2 front, frise et panneau par domaines principaux",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/63",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-03T16:05:21Z",
+   "number": 230,
+   "state": "MERGED",
+   "title": "feat(domaines): M2 back, validation par règle et bloc domaines (vue rangement_lu, trame v1.3)",
+   "url": "https://github.com/matjussu/OrientAI/pull/230",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-10-03T13:00:42Z",
@@ -282,14 +298,6 @@
    "repo": "OrientAI_Platform"
   },
   {
-   "mergedAt": "2026-09-28T14:56:12Z",
-   "number": 205,
-   "state": "MERGED",
-   "title": "chore: lot 1 du ménage (tests hors ligne, canary /health, docs/archive, CLAUDE.md)",
-   "url": "https://github.com/matjussu/OrientAI/pull/205",
-   "repo": "OrientAI"
-  },
-  {
    "mergedAt": "2026-07-15T13:35:39Z",
    "number": 51,
    "state": "MERGED",
@@ -391,14 +399,6 @@
    "state": "MERGED",
    "title": "fix(page-dossier): V2 corrections post-merge (modifs #1+#2+#3)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/39",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-05-14T15:52:24Z",
-   "number": 38,
-   "state": "MERGED",
-   "title": "feat(dossier): page /ai-grand-challenge-2026 + sidebar Concours item [for Matteo review]",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/38",
    "repo": "OrientAI_Platform"
   }
  ]
