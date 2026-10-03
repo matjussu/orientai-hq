@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-10-03T11:01:47Z",
+ "genere_le": "2026-10-03T13:05:22Z",
  "prs": [
   {
    "mergedAt": null,
@@ -8,6 +8,14 @@
    "title": "CI seulement, ne pas merger (lot du panneau, témoin pnpm)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/59",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-03T13:00:42Z",
+   "number": 229,
+   "state": "MERGED",
+   "title": "feat(domaines): M1, domaines dans le graphe, ajout que rien ne lit (ordre 2026-10-03-1255)",
+   "url": "https://github.com/matjussu/OrientAI/pull/229",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-10-03T10:55:53Z",
@@ -272,14 +280,6 @@
    "title": "chore(scripts): versionne 3 scripts de vérification Playwright",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/52",
    "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-09-28T14:56:14Z",
-   "number": 203,
-   "state": "MERGED",
-   "title": "docs(prod): contrat de la mise en prod propre de la v2 (phase A)",
-   "url": "https://github.com/matjussu/OrientAI/pull/203",
-   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-09-28T14:56:12Z",

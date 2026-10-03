@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-03",
+    "titre": "Domaines des formations, marche 1 en prod : les domaines entrent dans le graphe",
+    "statut": "acte",
+    "qui": "Matteo (11290, 11292, ok recos 11295, go prod 11298), execution Claudette, verification Jarvis",
+    "pourquoi": "Matteo : une licence se definit par son intitule, le parcours est une option ; une double licence a deux majeures au meme niveau ; le schema doit tenir quand on elargira. Choix : le domaine devient un noeud du graphe, ancre sur des classifications officielles chargees en entier (SISE du ministere pour les diplomes universitaires, NSF pour le reste), 11 libelles d'eleve par-dessus ; chaque formation s'y relie avec un role principal (sa mention ; deux pour une double licence) ou secondaire (parcours, option, majeure). Trois marches reversibles : M1 ajout que rien ne lit (en prod le 03/10, 27 711 reponses identiques, base 76d1a9dd51df, merge #229 b51087c6, deploiement e66ef565, canary vert), M2 affichage (fiche, frise, validation des rangements par regle), M3 recherche du modele (re-banc avant prod). Rangements valides par Matteo (11298) : BTS CIEL en Sciences de l'ingenieur avec Informatique en secondaire, prepas par voie, MIASHS en Maths, Sciences biomedicales et ecoles veterinaires en Sciences de la vie."
+  },
+  {
+    "date": "2026-10-03",
     "titre": "Debouches etape 3 en prod : le socle du graphe",
     "statut": "acte",
     "qui": "Matteo (11277, 11283, go prod 11285), execution Claudette, verification Jarvis",
