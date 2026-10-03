@@ -9,9 +9,14 @@
   {
     "nom": "Visite de la base (pour Ella et l'equipe)",
     "statut": "en_cours",
-    "horizon": "Ordre 2026-10-03-1928 a Claudette, plan court d'abord",
+    "horizon": "Livree le 03/10 au soir (Claudette, verifiee par Jarvis), artifact prive a partager par Matteo ; script dans la PR #231 (docs, merge sur go)",
     "resume": "Page privee pour non-techniciens (option A, Matteo 11332) : carte des formations, plan de la base, sources et licences, traitement (regles, relecture humaine, controles), recherche de fiche avec la source de chaque chiffre, glossaire des 102 champs. Generee depuis la base de prod, diffusion interne (pas de textes longs d'etablissements en clair).",
-    "liens": []
+    "liens": [
+      {
+        "label": "Visite de la base",
+        "url": "https://claude.ai/artifact/1JkPR4rm9PcB59pJPGQju1"
+      }
+    ]
   },
   {
     "nom": "Debouches et couverture des formations (10/2026)",
