@@ -9,9 +9,9 @@
       "note": "chiffres adosses a la base 100 % ; gate F 97,1 %. Planchers non tenus, transferes au chantier Vitesse : refus 11 sur 79, chiffres attendus cites justes 73 %, p90 50,4 s."
     },
     {
-      "label": "Base de donnees (03/10)",
+      "label": "Base servie en prod (03/10)",
       "valeur": "3 945 formations, 199 582 valeurs",
-      "note": "25 sources, 102 champs definis ; graphe : 4 511 noeuds, 7 828 liens, 1 443 faits. Comptes mesures par Jarvis le 03/10 sur la copie de la base de la marche 1 ; la prod sert la base 43bd6039c36d (marche 2), a remesurer."
+      "note": "base 43bd6039c36d (domaines marche 2) ; 25 sources, 102 champs definis ; graphe : 4 512 noeuds, 7 868 liens, 1 443 faits ; 4 075 liens portent un relecteur. Comptes mesures par Claudette le 03/10 a 19h35 sur cette base."
     },
     {
       "label": "Formations avec un chiffre d'insertion",
