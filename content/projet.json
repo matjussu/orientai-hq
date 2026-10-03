@@ -4,6 +4,11 @@
   "maj": "2026-10-03",
   "metriques": [
     {
+      "label": "Banc de demo, 10 questions posees a la prod (03/10)",
+      "valeur": "9 reponses sur 12 sans lecture de la base",
+      "note": "0 lien 'mene a' dans la base (formation vers suite ou metier) ; chiffres d'apres rares : BTS info 140/416, BUT info 19/50, licence maths 2/116, masters maths 0/180, IFSI 0/344. Mesure Claudette, recomptee par Jarvis."
+    },
+    {
       "label": "Cerveau v2 a la cloture (01/10) : erreurs de fait",
       "valeur": "3,4 % (2 sur 59)",
       "note": "chiffres adosses a la base 100 % ; gate F 97,1 %. Planchers non tenus, transferes au chantier Vitesse : refus 11 sur 79, chiffres attendus cites justes 73 %, p90 50,4 s."
@@ -42,7 +47,7 @@
   "attentes": [
     {
       "qui": "Matteo + Jarvis",
-      "quoi": "Definir la demo par ses questions : 8 a 10 questions cibles (ex. 'J'aime les maths, quelles etudes ?', 'Prepa MP ou licence ?'), mesurer l'ecart de la prod, en deduire les prochains lots. Pas d'echeance pour l'instant."
+      "quoi": "Valider la reco issue du banc de demo : fil des maths de bout en bout (liens licence vers masters et prepa vers ecoles, insertion des masters, cerveau qui balaie un domaine), puis re-banc des 10 questions."
     },
     {
       "qui": "Matteo + Jarvis",

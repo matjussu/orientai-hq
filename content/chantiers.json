@@ -2,9 +2,14 @@
   {
     "nom": "Demo : la definir par ses questions (10/2026)",
     "statut": "en_cours",
-    "horizon": "Ouvert le 03/10 ; pas d'echeance (Matteo 11332)",
+    "horizon": "Banc des 10 questions passe le 03/10 au soir (0,59 USD) : 2 reponses proches de l'ideal, 7 partielles, 3 loin. Reco Jarvis en attente de Matteo : fil des maths de bout en bout.",
     "resume": "But (Matteo 11332) : montrer techniquement la meilleure plateforme, des reponses justes et sourcees qui proposent aussi les poursuites d'etudes et permettent de balayer tout un domaine (ex. les maths) avec les liens entre les choix. Methode : 8 a 10 questions cibles, posees a la prod, ecart avec la reponse ideale, puis lots qui en decoulent.",
-    "liens": []
+    "liens": [
+      {
+        "label": "Page cote a cote",
+        "url": "https://claude.ai/artifact/BadzeTm8ABii5innWP2d3x"
+      }
+    ]
   },
   {
     "nom": "Visite de la base (pour Ella et l'equipe)",
