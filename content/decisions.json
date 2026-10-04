@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-04",
+    "titre": "Fil des maths : decisions F1 validees et outil 'suites' choisi pour le cerveau",
+    "statut": "acte",
+    "qui": "Matteo (11360, puis terminal 04/10 vers 16h15), Claudette, verification Jarvis",
+    "pourquoi": "F1 : liens licence vers master recopies de l'annexe 2026, doubles licences, insertion de 172 masters de maths et alias MIASHS valides ; 6 liens de doubles diplomes Paris-Saclay retires ; 2 lignes de rangement par domaine ajoutees (le garde-fou reste entier). F2 : un outil 'suites' plutot qu'une rubrique dans la fiche, parce que les questions de demo ('Apres une licence de maths ?') ne nomment aucune fiche ; controle C4 du verificateur (toute suite citee sort d'un outil). Tout sur la branche, version v2g, prod inchangee jusqu'a F4."
+  },
+  {
+    "date": "2026-10-04",
     "titre": "Fil des maths : source des liens licence vers master = annexe de l'arrete du 29/06/2026",
     "statut": "acte",
     "qui": "Matteo (11352, 11355), mesure Claudette, verification Jarvis",
