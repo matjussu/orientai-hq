@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-04",
+    "titre": "Nom du produit : Clairiere ; nom de l'IA : Claire",
+    "statut": "acte",
+    "qui": "Matteo (terminal, 04/10)",
+    "pourquoi": "Nouveau nom et nouvelle identite visuelle (logos Clairiere, vert foret, sauge, soleil ocre). L'IA qui repond aux eleves s'appelle Claire, pour distinguer clairement l'IA (Claire) des conseillers d'orientation humains. Applique dans le deck de candidature a l'incubateur Paris Dauphine-PSL (V3 du 04/10)."
+  },
+  {
+    "date": "2026-10-04",
     "titre": "Fil des maths : decisions F1 validees et outil 'suites' choisi pour le cerveau",
     "statut": "acte",
     "qui": "Matteo (11360, puis terminal 04/10 vers 16h15), Claudette, verification Jarvis",
