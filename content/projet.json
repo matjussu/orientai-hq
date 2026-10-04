@@ -1,8 +1,13 @@
 {
-  "phase": "Preuve de concept Info + Sante + Maths, v2 en prod depuis le 28/09 (cerveau GLM 5.3 avec outils sur la base, via l'API Mistral en Europe). Forme des reponses livree (01-02/10). Chantier en cours : debouches et poursuites d'etudes, fondations posees (graphe, domaines, en prod le 03/10). 03/10 : prise de recul ; la demo se definit par ses questions avant de choisir les prochains lots.",
+  "phase": "Preuve de concept Info + Sante + Maths en prod. Depuis le 04/10 a 20h34, cerveau v2g : il balaie un domaine, suit les liens officiels licence vers master et lit l'insertion de 172 masters de maths. Prochaine etape : tests avec de vrais lyceens (Ella), avant de construire davantage.",
   "jalon_central": "Produit renommé, refait, de vraie qualité = ticket d'entrée pour la levée. Avant cela : premier client payant visé sous 12 mois (institutions).",
-  "maj": "2026-10-03",
+  "maj": "2026-10-04",
   "metriques": [
+    {
+      "label": "Parcours vitrine (04/10) : 'J'aime les maths' puis 'Je suis a Lyon'",
+      "valeur": "14, 16, 12 formations (v2g) contre 10, 8, 11 (v2f)",
+      "note": "formations du Rhone rangees en maths, designees au message 2, 3 passes ; v2g verte 3/3, v2f 2/3 ; latence ~40 s contre ~52 s ; cout par tour +11 %. Mesure Claudette, recomptee par Jarvis."
+    },
     {
       "label": "Banc de demo, 10 questions posees a la prod (03/10)",
       "valeur": "9 reponses sur 12 sans lecture de la base",
@@ -46,8 +51,8 @@
   ],
   "attentes": [
     {
-      "qui": "Matteo + Jarvis",
-      "quoi": "Valider la reco issue du banc de demo : fil des maths de bout en bout (liens licence vers masters et prepa vers ecoles, insertion des masters, cerveau qui balaie un domaine), puis re-banc des 10 questions."
+      "qui": "Matteo + Ella",
+      "quoi": "Premiers tests avec de vrais lyceens sur la prod (fil des maths en prod depuis le 04/10)."
     },
     {
       "qui": "Matteo + Jarvis",

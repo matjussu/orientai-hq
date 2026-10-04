@@ -2,7 +2,7 @@
   {
     "nom": "Demo : la definir par ses questions (10/2026)",
     "statut": "en_cours",
-    "horizon": "Banc des 10 questions passe le 03/10 au soir (0,59 USD) : 2 reponses proches de l'ideal, 7 partielles, 3 loin. Reco Jarvis en attente de Matteo : fil des maths de bout en bout.",
+    "horizon": "Banc des 10 questions (03/10) puis fil des maths mis en prod le 04/10. Prochaine etape : vrais lyceens.",
     "resume": "But (Matteo 11332) : montrer techniquement la meilleure plateforme, des reponses justes et sourcees qui proposent aussi les poursuites d'etudes et permettent de balayer tout un domaine (ex. les maths) avec les liens entre les choix. Methode : 8 a 10 questions cibles, posees a la prod, ecart avec la reponse ideale, puis lots qui en decoulent.",
     "liens": [
       {
@@ -26,7 +26,7 @@
   {
     "nom": "Debouches et couverture des formations (10/2026)",
     "statut": "en_cours",
-    "horizon": "04/10 : fil des maths. F0 fait (source = arrete du 29/06/2026), F1 fait et valide (liens et insertion des masters dans la base, hors prod), F2 fait (cerveau v2g : filtre par domaine, outil 'suites', controle C4), PR #233 non mergee. Prochaine etape F3 : re-test des 10 questions (payant, ~2,4 USD, go de Matteo), puis F4 prod.",
+    "horizon": "04/10 a 20h34 : fil des maths EN PROD (v2g : filtre par domaine, outil 'suites', controle C4, insertion de 172 masters de maths, liens licence vers master de l'arrete du 29/06/2026). Suite : arreter de construire, tester avec de vrais lyceens (Ella) ; extension aux autres domaines plus tard.",
     "resume": "Lot de fond (Matteo 11234, 11236) : montrer ce qu'ouvre chaque formation, en croisant d'autres donnees que les fiches Parcoursup. Poursuites d'etudes et insertion pro ; chiffre par formation si source, sinon suites par filiere sourcees ; 3 niveaux de source (Etat, organisme reconnu, declare par l'etablissement). Inclut les ecoles d'ingenieurs post-bac et post-prepa (environ 10 fiches dans la base, analyse du 01/10) et les suites des formations de sante. Point de depart : debouches sur 275/3 945 formations ; trous les plus gros (non_disponible) : paramedical 540, apprentissage 526, LAS 513, prepas 485, masters 480, BTS 365 (mesures Jarvis du 02/10, recompte en cours par Claudette). Resultats phase 1 : masters 0/480 aujourd'hui, environ 421 rattachables par InserSup (exploratoire, a valider) ; ecoles d'ingenieurs 40 dans la base contre 585 Parcoursup 2025, ecart de perimetre (540 classees ingenierie industrielle) ; textes 'Poursuite d'etudes' des etablissements deja en cache sur 3 192 fiches ; 0 salaire Etat au grain formation ; sante et prepas : suites par filiere seulement (textes officiels, note SIES 25.11 par decile).",
     "liens": [
       {

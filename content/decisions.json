@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-04",
+    "titre": "Fil des maths en prod : le cerveau v2g est servi depuis le 04/10 a 20h34",
+    "statut": "acte",
+    "qui": "Matteo (11375), execution Claudette sur delegation, verification Jarvis",
+    "pourquoi": "La reference mesuree sur la prod v2f montre que le parcours vitrine ('J'aime les maths' puis 'Je suis a Lyon') marchait deja (10, 8, 11 formations) ; selon la regle, pas de gain net. Matteo met quand meme la v2g en prod, parce qu'elle fait aussi bien ou mieux (14, 16, 12 formations, plus rapide) et apporte les suites officielles licence vers master et l'insertion des masters de maths. Correctifs embarques : portee de l'insertion des masters (libelle du 02/10) et effectifs 'sortis / poursuivent' distingues (bug deja present en prod sur 74 fiches BUT et licences). Merge d84550f8, Railway 53636b42, base a49826ee3c9f. Retour arriere : variable vers base_c_20261003_m2 puis revert du merge."
+  },
+  {
+    "date": "2026-10-04",
     "titre": "Nom du produit : Clairiere ; nom de l'IA : Claire",
     "statut": "acte",
     "qui": "Matteo (terminal, 04/10)",
