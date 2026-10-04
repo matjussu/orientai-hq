@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-10-04",
+    "titre": "Fil des maths : source des liens licence vers master = annexe de l'arrete du 29/06/2026",
+    "statut": "acte",
+    "qui": "Matteo (11352, 11355), mesure Claudette, verification Jarvis",
+    "pourquoi": "Le banc de demo du 03/10 montre 0 lien 'mene a' dans la base. On fait couler l'eau sur un premier fil complet (les maths) avant d'etendre. Source : annexe de l'arrete du 29/06/2026 (BO n. 29, 4 541 paires, Licence Ouverte), l'open data 2017 est abandonne. 168 des 180 masters de maths relies a la licence de maths. Libelle eleve : 'fait partie des licences que le ministere juge compatibles avec le master X (liste officielle 2026). Ce n'est pas un releve de ce que font les diplomes.' Table d'alias relue par Matteo ; 165 licences de maths ; renouvellement annuel = futur chantier."
+  },
+  {
     "date": "2026-10-03",
     "titre": "Prise de recul : la demo se definit par ses questions ; visite de la base lancee",
     "statut": "acte",
