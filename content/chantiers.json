@@ -12,6 +12,13 @@
     ]
   },
   {
+    "nom": "Clairiere : refonte du design autour de la nouvelle DA et renommage complet",
+    "statut": "a_venir",
+    "horizon": "Pas maintenant (Matteo 11389, 05/10) : chantier a part, date non fixee.",
+    "resume": "Refaire tout le design de l'app autour de la direction artistique Clairiere (logos, vert foret, sauge, ocre, creme) et faire tout le renommage OrientAI vers Clairiere a ce moment-la, pas avant. Claire parle a la premiere personne (Matteo 11389 : la personnalite autour du modele, c'est ce qui marche). A prevoir : favicon simplifie (le logo est illisible a 32 px). Pas de depot INPI prevu pour l'instant.",
+    "liens": []
+  },
+  {
     "nom": "Visite de la base (pour Ella et l'equipe)",
     "statut": "en_cours",
     "horizon": "Livree le 03/10 au soir (Claudette, verifiee par Jarvis), artifact prive a partager par Matteo ; script dans la PR #231 (docs, merge sur go)",
