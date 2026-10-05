@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-10-05",
+    "titre": "On reprend la construction : les metiers d'abord sur le fil des maths, puis info et sante au meme format",
+    "statut": "acte",
+    "qui": "Matteo (11529, 11531), plan propose par Jarvis (11530)",
+    "pourquoi": "But rappele : le meilleur modele d'orientation, et des testeurs de l'incubateur a court terme (pas de date). Il faut des parties completes a vraie valeur ajoutee, pas une couverture large et faible. Le stop construction du 04/10 est leve. Ordre retenu par Matteo : 1) les metiers pour les maths seulement, puis un test de A a Z (de la L1 maths jusqu'au metier) ; 2) etendre a l'info et a la sante avec le format des maths une fois eprouve ; ensuite vitesse et fiabilite, retours des testeurs, profil, puis l'eco-gestion comme 4e domaine. Le perimetre reste info, sante, maths : mieux vaut montrer une partie qui marche vraiment bien que pretendre tout couvrir. Mesure du 05/10 sur la base de prod a49826ee3c9f : sante 1 440 formations, informatique environ 1 060 (plus 463 en informatique industrielle), maths environ 540, eco/droit/commerce/lettres/psycho moins de 50 ; aucun lien ni identifiant metier (ni RNCP ni ROME). Les metiers sont un chantier de conception a part entiere : analyse des sources et mesure sur le fil des maths avant toute construction, structure pensee pour tous les domaines des le depart."
+  },
+  {
     "date": "2026-10-04",
     "titre": "Fil des maths en prod : le cerveau v2g est servi depuis le 04/10 a 20h34",
     "statut": "acte",
