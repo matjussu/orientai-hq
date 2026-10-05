@@ -15,7 +15,14 @@ export default function NomsPage() {
         avant tout dépôt.
       </p>
 
-      <h2>Top 5 proposé</h2>
+      <h2>Nom retenu</h2>
+      <p className="why">
+        <strong>Clairière</strong> pour la marque, <strong>Claire</strong> pour le modèle qui répond.
+        Choisi par Matteo et Ella le 04/10/2026 (voir le journal des décisions). Les candidats
+        ci-dessous restent comme trace du travail de recherche.
+      </p>
+
+      <h2>Top 5 proposé (juillet)</h2>
       <ul className="plain">
         {top.map((n) => (
           <li key={n.nom}>

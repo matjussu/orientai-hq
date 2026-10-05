@@ -10,8 +10,8 @@
     "date": "2026-10-04",
     "titre": "Nom du produit : Clairiere ; nom de l'IA : Claire",
     "statut": "acte",
-    "qui": "Matteo (terminal, 04/10)",
-    "pourquoi": "Nouveau nom et nouvelle identite visuelle (logos Clairiere, vert foret, sauge, soleil ocre). L'IA qui repond aux eleves s'appelle Claire, pour distinguer clairement l'IA (Claire) des conseillers d'orientation humains. Applique dans le deck de candidature a l'incubateur Paris Dauphine-PSL (V3 du 04/10)."
+    "qui": "Matteo et Ella (terminal 04/10 ; confirmé à Jarvis le 05/10, Telegram 11386)",
+    "pourquoi": "Nouveau nom et nouvelle identite visuelle (logos Clairiere, vert foret, sauge, soleil ocre). L'IA qui repond aux eleves s'appelle Claire, pour distinguer clairement l'IA (Claire) des conseillers d'orientation humains. Applique dans le deck de candidature a l'incubateur Paris Dauphine-PSL (V3 du 04/10). Vérifié par Jarvis le 05/10 : clairiere.fr et clairiere.com pris, clairiere.app et clairiere.ai libres (RDAP, témoin positif google.app / google.ai) ; 'Claire' est déjà le nom d'une famille de modèles de langue français open source (Linagora / OpenLLM-France, 2023), à regarder avant dépôt ; le logo devient illisible à 32 px, variante simplifiée à prévoir pour le favicon. Ouvert : date du renommage du produit (reco Jarvis : avant les tests lycéens), dépôt INPI, domaine visé."
   },
   {
     "date": "2026-10-04",
