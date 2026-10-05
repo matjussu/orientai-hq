@@ -1,5 +1,25 @@
 [
   {
+    "nom": "Dossier incubateur Paris Dauphine-PSL : pitch deck, business plan, analyse concurrentielle",
+    "statut": "en_cours",
+    "horizon": "Livrés le 05/10/2026, en relecture par Matteo et Ella. À compléter : slide équipe, contacts, partage des liens.",
+    "resume": "Trois decks aux couleurs de Clairière, chiffres vérifiés en source primaire et cliquables vers leur source. Deux offres : Clairière Lycée (académie déploie, région finance) et Clairière Sup (établissement). Prix de travail : pilote sous 60 000 EUR HT, licence 1,5 à 2 EUR par lycéen, 1,50 EUR par étudiant. Prévisionnel central : 55 k / 207,5 k / 662,5 k EUR de 2027 à 2029, besoin d'environ 80 000 EUR. Note de reprise : vault 01-Projets/Actifs/Clairiere-Dossier-Incubateur-2026-10/README.md.",
+    "liens": [
+      {
+        "label": "Pitch deck",
+        "url": "https://claude.ai/artifact/EJvZni6mQMkfePKd31SDzw"
+      },
+      {
+        "label": "Business plan",
+        "url": "https://claude.ai/artifact/VJo57Av37evR9RnFf5FHVo"
+      },
+      {
+        "label": "Analyse concurrentielle",
+        "url": "https://claude.ai/artifact/BgvAQLYEa8AWpV9L5nGd9t"
+      }
+    ]
+  },
+  {
     "nom": "Demo : la definir par ses questions (10/2026)",
     "statut": "en_cours",
     "horizon": "Banc des 10 questions (03/10) puis fil des maths mis en prod le 04/10. Prochaine etape : vrais lyceens.",
