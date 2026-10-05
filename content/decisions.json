@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-05",
+    "titre": "Metiers en prod : le cerveau v2h est servi depuis le 05/10 a 20h52 (fil des maths, de la L1 au metier)",
+    "statut": "acte",
+    "qui": "Matteo (11567, delegation : 'on corrige, on lance la requete, si valide on met en prod'), execution Claudette, verification Jarvis",
+    "pourquoi": "Couche metiers du fil des maths : 23 mentions relues par Matteo, metiers de l'Onisep (formation minimale, jamais 'debouche observe'), voie prof de maths actuelle (licence, CAPES des bac+3, master M2E, sources ministere), doctorat vers enseignant-chercheur (fiche Onisep, qualification CNU), aucun salaire sans source d'Etat. Outil 'metiers' dans les deux sens, recherche tolerante sur les noms de l'Onisep, attribution selon la source reelle du lien, controle C5. Bancs du jour : A a Z rouge (fausse absence 'data scientist'), cible rouge (phrase de sens), rejeu vert 3/3, requete prof validee par Jarvis. Prod : merge #235 a1c7e944 et #236 97413b24, Railway 8e7d565c SUCCESS, base c44cb994d85e dans base_c_20261005_metiers, src_v2 1bcaad534375, canary vert, 3 temoins reels. Defaut connu garde en prod (decision Jarvis, Matteo prevenu 11570) : un temoin attribue a l'Onisep le master Informatique pour data scientist (vient des compatibilites MIASHS) ; correctif au prochain lot. Retour arriere : variable vers base_c_20261004_fil puis revert de 97413b24. Cout payant du jour environ 5,70 USD."
+  },
+  {
+    "date": "2026-10-05",
     "titre": "Prof de maths : la voie actuelle (CAPES en fin de L3 puis master M2E) remplace les masters MEEF ; doctorat en etape generique",
     "statut": "acte",
     "qui": "Matteo (11541), verification Jarvis a la source (11540)",
