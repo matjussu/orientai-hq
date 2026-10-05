@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-05",
+    "titre": "Prof de maths : la voie actuelle (CAPES en fin de L3 puis master M2E) remplace les masters MEEF ; doctorat en etape generique",
+    "statut": "acte",
+    "qui": "Matteo (11541), verification Jarvis a la source (11540)",
+    "pourquoi": "La reforme du recrutement des enseignants est en vigueur (devenirenseignant.gouv.fr, page mise a jour en octobre 2026) : depuis la session 2026, le CAPES externe se passe a bac+3 ; depuis septembre 2026, les laureats suivent le master M2E (2 ans, remunere environ 1 400 puis 1 800 euros nets par mois, affectation selon le rang, pas de candidature MonMaster) ; le concours a bac+5 ne reste ouvert que pour les sessions 2026 et 2027. Les 71 masters MEEF de MonMaster 2025 decrivent donc une voie qui s'eteint : ils ne sont pas ajoutes. Clairiere decrit la voie actuelle (licence, CAPES de maths, M2E, professeur) avec le concours et le M2E en etapes generiques sourcees, comme le doctorat. Aussi valides : libelles des metiers repris tels quels de l'Onisep ; les licences sans metier direct passent par les masters accessibles. Construction hors prod lancee (contrat v0.2)."
+  },
+  {
+    "date": "2026-10-05",
     "titre": "Metiers : conception validee (Onisep par mention, metier dans le graphe, pas de salaire sans source d'Etat) et ajout des masters MEEF maths",
     "statut": "acte",
     "qui": "Matteo (11538), note de conception Jarvis (11536, 11537), mesure Claudette (PR #235)",
