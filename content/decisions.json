@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-05",
+    "titre": "Metiers : conception validee (Onisep par mention, metier dans le graphe, pas de salaire sans source d'Etat) et ajout des masters MEEF maths",
+    "statut": "acte",
+    "qui": "Matteo (11538), note de conception Jarvis (11536, 11537), mesure Claudette (PR #235)",
+    "pourquoi": "Analyse du 05/10 : l'Onisep est la seule source publique qui relie formation et metiers, mention par mention, avec des metiers pertinents (ex. master Actuariat : actuaire, gestionnaire actif/passif, souscripteur) ; licence ODbL deja acceptee dans la base. Le RNCP (Etat) est trop grossier (licence de maths vers assistanat technique et enseignement des ecoles) : garde comme identifiant, pas montre. La mention nationale relie deja 157 masters sur 180 et 159 licences sur 165 aux fiches Onisep. Decisions : metier = noeud du graphe ; identite = fiche Onisep avec code ROME a cote ; aucun salaire sans source d'Etat ; liens rendus comme 'metiers accessibles avec ce diplome, selon l'Onisep' (diplome minimum, pas debouche observe), relus par Matteo pour les 21 mentions du fil ; outil 'metiers' dans les deux sens (formation vers metiers, metier vers parcours) ; la licence passe par les suites vers les masters. Masters MEEF maths ajoutes : absents parce que la selection des masters filtre par secteur disciplinaire et que MonMaster classe les 1 121 MEEF en Sciences de l'education (71 parcours maths, 41 etablissements, MonMaster 2025). Doctorat : etape generique proposee, accord en attente."
+  },
+  {
+    "date": "2026-10-05",
     "titre": "On reprend la construction : les metiers d'abord sur le fil des maths, puis info et sante au meme format",
     "statut": "acte",
     "qui": "Matteo (11529, 11531), plan propose par Jarvis (11530)",
