@@ -2,9 +2,13 @@
   {
     "nom": "Metiers : de la formation a l'emploi, fil des maths d'abord (10/2026)",
     "statut": "en_cours",
-    "horizon": "05/10 a 20h52 : EN PROD (v2h, base c44cb994d85e). Prochain lot : attribution des masters rattaches a un metier (temoin data scientist), annee de l'eleve (transition bac+5), C4 v2g coupe apres 'parcours'. Puis info et sante au format des maths ; devenir reel des diplomes (enquetes universites) a mesurer.",
+    "horizon": "06/10 : AUDIT a froid rendu (donnee saine ; outil et verificateur a corriger, G1-G4). Lot correctif lance (ordre 2026-10-06-0841) : contrat v0.5 avec couverture cible du chemin licence -> master -> metier, puis code, puis banc complet Q1-Q10 sur le code final. Ensuite : brancher les masters ouverts manquants (19 sur 25 pour la licence de maths, decision Matteo attendue), BUT, CPGE et CUPGE (209 formations sans metier), puis info et sante.",
     "resume": "Decision Matteo 11531 : relier les formations aux metiers, d'abord pour les maths seulement, puis tester toute la chaine de la L1 maths jusqu'au metier avant d'etendre a l'info et a la sante. Point de depart mesure le 05/10 : aucun identifiant metier dans la base (ni RNCP ni ROME), aucun lien 'mene a'. Questions de conception : fiche metier comme element du graphe ou fiche a part, contenu (missions, salaire, acces, debouches reels), etablissement et validation des liens formation vers metier (niveaux de source Etat / organisme reconnu / etablissement), acces du modele (outil dedie). Sources candidates, a verifier : ROME de France Travail, fiches metiers Onisep, fiches RNCP de France competences. Structure pensee pour tous les domaines des le depart.",
     "liens": [
+      {
+        "label": "Audit du 06/10 (Matteo)",
+        "url": "https://claude.ai/artifact/ERLmvv2zrAhw3AdrJJy8Tt"
+      },
       {
         "label": "Revue des metiers (Matteo)",
         "url": "https://claude.ai/artifact/HFgjXdYT3t8qbrsEyKyLFE"

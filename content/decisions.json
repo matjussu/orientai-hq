@@ -537,5 +537,12 @@
     "statut": "acte",
     "qui": "Équipe (époque concours)",
     "pourquoi": "Sur le factuel pur contre les frontier models + RAG sur les mêmes bases publiques, on ne gagne jamais. La différenciation passe par la posture conseiller et l'architecture. Ce constat de 2026 reste le socle de toute la stratégie modèle."
+  },
+  {
+    "date": "2026-10-06",
+    "titre": "Audit a froid du chantier metiers : donnee saine, outil et verificateur a corriger ; lot correctif lance avant toute extension",
+    "statut": "acte",
+    "qui": "Matteo (11575 demande d'audit, 11579 but rappele, 11582 go correctif), audit Jarvis, execution Claudette",
+    "pourquoi": "Audit independant en lecture seule de la prod v2h (base c44cb994d85e, code 1bcaad534375), sans requete payante. Donnee : 49/49 metiers et 84/84 liens conformes au brut Onisep, les 6 decisions de Matteo appliquees en base, couts du 05/10 exacts. Defauts graves : G1 l'outil met sur la meme ligne le master Onisep et les licences compatibles du ministere (cause du temoin data scientist, 27 metiers exposes) ; G2 le controle C4 ignore les masters rendus par l'outil metiers et peut vider une reponse juste (rejoue par Jarvis) ; G3 C5 ne controle pas le couple diplome-metier ; G4 une source compte comme citee des que son mot apparait. Bancs du 05/10 : rejeu vert avec 5 reponses fausses sur 6, decideur aux memes angles morts que C5. Couverture : les decisions de Matteo n'ont pas retreci le fil (licences via masters : 403 a 4 319 couples) ; trous mesures : 209 formations maths sur 554 sans metier (CPGE 165, BUT 15, CUPGE 11), 6 des 25 masters ouverts a la licence de maths branches jusqu'au metier, 18 metiers maths absents. Decisions : prod gardee (pas de testeurs) ; lot correctif par mecanismes avec couverture cible ecrite au contrat ; prof de physique-chimie = sa propre voie au chantier sciences (11579) ; masters supplementaires a brancher : decision Matteo attendue. Page de revue : https://claude.ai/artifact/ERLmvv2zrAhw3AdrJJy8Tt"
   }
 ]
