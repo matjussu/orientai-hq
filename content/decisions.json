@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-07",
+    "titre": "Informatique et sante reliees aux metiers, en prod le 07/10 a 20h03 (lots 1 et 2 de la couverture)",
+    "statut": "acte",
+    "qui": "Matteo (go 11758, relecture 11782-11784, option B 11791, go prod 11795, commandes tapees dans le terminal de Claudette) ; construction Claudette ; etat des lieux, sources et relectures Jarvis",
+    "pourquoi": "Etat des lieux du 07/10 : formations menant a au moins un metier = maths 62 %, info 3 %, sante 0 %. Lots 1 et 2 : licences et masters info relies a leur mention nationale et aux metiers Onisep ; 640 formations de sante (IFSI, diplomes d'Etat paramedicaux, BTS sante) reliees a leur fiche Onisep, 23 metiers relus par Matteo (retires : assistant medical, responsable de bibliotheque). Apres relecture : sante 44 % des formations avec un metier, info 36 %. Sources : Onisep Ideo (licence ODbL), RNCP, arrete infirmier du 20/02/2026 ; pas de donnee publique d'insertion pour les diplomes de sante. Rebanc de non-regression : plus rapide (9,2 s) et moins cher (0,021 USD par reponse) mais 14 a 18 fautes sur 36 contre 11 ; option B choisie par Matteo : 5 corrections mecaniques hors ligne (dont une regression de l'affichage des fiches trouvee a la reverification), puis prod sans nouveau banc, 4 temoins reels verts. Prod : merge #240 30c681f4, Railway 0198c832 SUCCESS, base fd46fb1a0ff4. Retour arriere : revert du merge + variable remise sur base_c_20261005_metiers, d'un bloc."
+  },
+  {
+    "date": "2026-10-07",
     "titre": "Metiers v0.6 en prod : le cerveau v2i est servi depuis le 07/10 a 15h55 (sources citees par lien, prompt v6)",
     "statut": "acte",
     "qui": "Matteo (go rebanc 11750, go prod 11753) ; correctif et mise en prod Claudette ; contre-verification et relecture Jarvis",
