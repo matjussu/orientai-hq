@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-07",
+    "titre": "Metiers v0.6 en prod : le cerveau v2i est servi depuis le 07/10 a 15h55 (sources citees par lien, prompt v6)",
+    "statut": "acte",
+    "qui": "Matteo (go rebanc 11750, go prod 11753) ; correctif et mise en prod Claudette ; contre-verification et relecture Jarvis",
+    "pourquoi": "Rebanc du 07/10 (36 tours, 0,95 USD) NON PRET au sens strict de notre regle (2 listes actuaire presentees comme completes, critere infirmier rouge), mais nettement meilleur que la prod v2h sur les memes questions : reponses avec au moins une erreur 2 a 5 sur 12 selon la passe contre 6 sur 12, criteres propres 8 a 9 sur 10 contre 6, latence mediane 12,3 s contre 22,5 s (p90 28,9 contre 108,2 s), 0,026 contre 0,044 USD par reponse, aucune phrase retiree. Matteo (11753) : ce sont des erreurs trop precises pour retarder, elles vont au backlog et on avance sur le plan. Prod : merge #238 e22929fc, Railway f5a6a405 SUCCESS, /health v2i (prompt v6 733f41e451a5, src_v2 7f241fce98a1, base c44cb994d85e inchangee), canary vert, 3 tours reels verts. Retour arriere : revert du merge e22929fc (plus de repli par variable)."
+  },
+  {
+    "date": "2026-10-07",
     "titre": "Prise de recul : finir la v0.6, arreter de polir le verificateur, viser 100 % maths info sante, et tester avec de vrais lyceens",
     "statut": "acte",
     "qui": "Matteo (11726, 11731, 11733) ; analyse et reco Jarvis (11728, 11732)",
