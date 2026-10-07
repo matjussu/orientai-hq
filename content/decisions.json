@@ -558,5 +558,12 @@
     "statut": "acte",
     "qui": "Matteo (11638 refus du bloc fixe ecrit par le code, 11641 go), analyse Jarvis (inventaire et recherche), execution Claudette",
     "pourquoi": "Le lot v0.5 (regles de mots sur la prose du modele) a echoue au banc final. Mesures : le prompt ne contenait pas une seule fois le mot metier, le modele n'apprenait les regles que par reecriture ; 0 reecriture sur 14 declenchee par une vraie erreur de fait, 14 phrases retirees sur 16 justes, environ 35 % du cout en reecritures, 18 erreurs de fait vues par aucun controle dont 5 creees par les regles. L'Onisep emploie elle-meme 'debouche' 264 fois. Patron retenu, celui des grands fournisseurs et deja en place pour les procedures : citation par identifiant [[id]], le code rend la source et le lien, la verification porte sur l'identifiant et la donnee. v0.6 : section metiers dans le prompt, sortie d'outil par enregistrement source, verificateur reduit aux faits, regles de mots reduites a 3 formes qui changent le sens, lacunes reelles corrigees (physique-chimie, MEEF, listes partielles), notation par affirmations. Ordre 2026-10-06-2027, contrat d'abord, exemple montre a Matteo avant construction."
+  },
+  {
+    "date": "2026-10-07",
+    "titre": "Metiers v0.6 prete hors prod : banc nettement meilleur que la prod, mise en prod reportee par Matteo",
+    "statut": "acte",
+    "qui": "Matteo (11669 rendu leger valide ; 11681 prod puis 11684/11687 annule : on cloture, prod plus tard), banc Claudette, relecture Jarvis",
+    "pourquoi": "Banc v0.6 (36 tours) contre prod v2h (12 tours, export du code servi) : reecritures 22 % contre 67 %, phrases justes retirees 0 contre 5, latence mediane 9,3 s contre 22,5 s, cout par tour 0,025 contre 0,044 USD ; affirmations fausses des familles du lot dans 2 tours sur 36 (22 sur 36 avec la v0.5). NON PRET au sens strict pour 3 points a reprendre : controle des masters qui ne compte pas ceux cites par l'outil (reecritures a tort), controle de couple (b) a passer en trace, liste limitee a porter dans l'enregistrement (4 totalisations 'actuaire'), plus 2 fautes isolees. PR #238 en brouillon. Reprise : correctif hors ligne, rebanc environ 0,9 USD, mise en prod sur go (procedure F4, base inchangee). Cout payant total du chantier les 06-07/10 : environ 4,9 USD factures."
   }
 ]
