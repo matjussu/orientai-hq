@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-07",
+    "titre": "Prise de recul : finir la v0.6, arreter de polir le verificateur, viser 100 % maths info sante, et tester avec de vrais lyceens",
+    "statut": "acte",
+    "qui": "Matteo (11726, 11731, 11733) ; analyse et reco Jarvis (11728, 11732)",
+    "pourquoi": "Contre-verification du 07/10 (3 passes independantes, lecture seule) : la v0.6 est plus rapide (mediane 9,3 s contre 22,5 s) et moins chere (0,025 contre 0,044 USD par tour), mais a jeu egal avec la prod sur les faits (1,72 contre 1,75 affirmation fausse par tour, la moitie des reponses avec au moins une erreur des deux cotes). Le correctif prevu etait trop court et la branche aurait mis la v0.5 en prod sous le nom v2h : corrige dans l'ordre 2026-10-07-1423. Lecon partagee par Matteo : on travaille trop sur le verificateur en attendant que chaque detail soit parfait. Suite : finir la v0.6 et la mettre en prod ; viser 100 % maths, info et sante sans polir chaque detail par le verificateur ; Matteo organise une session avec de vrais lyceens ; ensuite plateforme Clairiere avec comptes (base de la memoire de trajectoire et du rendez-vous conseiller)."
+  },
+  {
+    "date": "2026-10-07",
     "titre": "Dossier incubateur v2 : le conseiller au centre, prix unique de 1,75 EUR, usage prudent gardé",
     "statut": "acte",
     "qui": "Matteo (11692 vocal, 11696, 11698, 11700), avec Ella pour la relecture du 05/10 ; production Jarvis",
