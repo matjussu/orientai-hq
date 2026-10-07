@@ -26,8 +26,8 @@
   {
     "nom": "Dossier incubateur Paris Dauphine-PSL : pitch deck, business plan, analyse concurrentielle",
     "statut": "en_cours",
-    "horizon": "Livrés le 05/10/2026, en relecture par Matteo et Ella. À compléter : slide équipe, contacts, partage des liens.",
-    "resume": "Trois decks aux couleurs de Clairière, chiffres vérifiés en source primaire et cliquables vers leur source. Deux offres : Clairière Lycée (académie déploie, région finance) et Clairière Sup (établissement). Prix de travail : pilote sous 60 000 EUR HT, licence 1,5 à 2 EUR par lycéen, 1,50 EUR par étudiant. Prévisionnel central : 55 k / 207,5 k / 662,5 k EUR de 2027 à 2029, besoin d'environ 80 000 EUR. Note de reprise : vault 01-Projets/Actifs/Clairiere-Dossier-Incubateur-2026-10/README.md.",
+    "horizon": "Version 2 livrée le 07/10/2026 après relecture de Matteo et Ella (commentaires du 05/10 traités, leurs retouches gardées), envoyée en PowerPoint. Reste à compléter : descriptions de l'équipe, contacts.",
+    "resume": "Trois decks aux couleurs de Clairière, chiffres vérifiés en source primaire et cliquables vers leur source. Ajout du 07/10 : le conseiller au centre (le jeune réserve un rendez-vous depuis Clairière et joint le résumé d'une conversation, le conseiller arrive préparé, espace conseiller complet, inclus dans la licence ; jusqu'à 15 min gagnées présentées comme indicateur du pilote). Calendrier : nouvelle plateforme fin 2026, comptes + rendez-vous + espace conseiller en 2027. Prix unique de licence 1,75 EUR HT par jeune et par an (lycée et sup), pilote sous 60 000 EUR HT. Prévisionnel : 60 k / 220 k / 700 k EUR de 2027 à 2029, résultat +179 100 EUR en 2029, besoin d'environ 80 000 EUR ; coût IA gardé à 0,042 EUR mesuré en prod, baisse de 43 % du banc v0.6 citée comme économie non comptée. Catch'Up présenté comme acteur historique, assistant non documenté. Logo vectoriel sur couvertures. Note de reprise : vault 01-Projets/Actifs/Clairiere-Dossier-Incubateur-2026-10/README.md.",
     "liens": [
       {
         "label": "Pitch deck",

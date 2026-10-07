@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-10-07",
+    "titre": "Dossier incubateur v2 : le conseiller au centre, prix unique de 1,75 EUR, usage prudent gardé",
+    "statut": "acte",
+    "qui": "Matteo (11692 vocal, 11696, 11698, 11700), avec Ella pour la relecture du 05/10 ; production Jarvis",
+    "pourquoi": "La plateforme doit remettre le conseiller d'orientation au centre : prise de rendez-vous (présentiel ou visio) depuis Clairière avec le résumé d'une conversation joint, le conseiller arrive préparé, et à terme Clairière devient l'outil de travail des conseillers (espace complet), inclus dans la licence. Rendez-vous et espace conseiller en 2027, nouvelle plateforme fin 2026. Prix : la fourchette haute d'usage (20 échanges par inscrit) rendait le BP perdant en 2028-2029 avec les prix d'alors (mesure prev4.py du 07/10 : -32 k et -45 k EUR), donc Matteo garde 9 échanges par inscrit ; prix unique de 1,75 EUR HT pour régler l'écart 1,50/1,75. Coût IA : Matteo proposait -33 % ; gardé à 0,042 EUR mesuré en prod, la baisse de 43 % mesurée au banc v0.6 du 07/10 (0,025 contre 0,044 USD par tour, version hors prod) est citée comme économie non comptée. Catch'Up : testé par Matteo et Ella le 05/10, pas de réponse exploitable ni corpus documenté, donc plus présenté comme le concurrent le plus proche."
+  },
+  {
     "date": "2026-10-05",
     "titre": "Metiers en prod : le cerveau v2h est servi depuis le 05/10 a 20h52 (fil des maths, de la L1 au metier)",
     "statut": "acte",
