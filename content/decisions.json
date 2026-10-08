@@ -1,6 +1,27 @@
 [
   {
     "date": "2026-10-08",
+    "titre": "Methode couverture : test d'acces par nouveau type avant code, et banc eclaireur avant le grand banc",
+    "statut": "acte",
+    "qui": "Matteo 11897, sur preco Jarvis 11895 ; regles ecrites dans la methode de Claudette",
+    "pourquoi": "Le rebanc du lot certificats + CIEL a echoue sur une faute (un certificat de specialisation dit BTS SIO) et la relecture a trouve 4 defauts du meme genre : du code ecrit pour les types de formation d'avant (texte fige des formations reliees, perime depuis le lot 4 et passe en prod ; outil metiers limite a licence/master/BTS/sante ; recherche par intitule preselectionnee a 50 fiches ; controle teste sur nos exemples). Chaque lot verifiait les donnees ajoutees, pas les chemins d'acces du modele. Desormais : chaque outil doit trouver chaque nouveau type avec les mots d'un eleve avant tout code, et les questions neuves sont jouees une fois (~0,15 USD) avant le grand banc. Inventaire des listes figees au backlog, sur go."
+  },
+  {
+    "date": "2026-10-08",
+    "titre": "Certificats de specialisation info relies aux metiers, insertion du BTS CIEL par le BTS SN, et l'outil ne donne plus de faux comptes (B23)",
+    "statut": "en_cours",
+    "qui": "Matteo (option A 11854, go B23 11860, liens 11869, lignes C1/C2 11874, go rebanc 11878, correctifs 11887 et 11894) ; construction Claudette ; verifications et relecture independante Jarvis",
+    "pourquoi": "82 certificats (cybersecurite, services numeriques) sans metier : relies par les 3 seuls liens Onisep, cites des deux cotes, avec leur vrai niveau (bac + 1, 1 an) pour qu'on ne les prenne pas pour un BTS. 175 BTS CIEL en voie scolaire recoivent le taux du BTS SN de leur lycee et de leur option, toujours nomme comme predecesseur. B23 : le nombre de candidats d'une recherche n'est plus rendu (il etait lu comme un compte, '985 BTS SIO'). Rebanc 78 tours 1,86 USD non tenu sur une faute ; correctifs de mecanisme en cours (certificat reconnu par son nom, texte des formations reliees tire de la base, controle CIEL), puis mini rebanc, prod sur go."
+  },
+  {
+    "date": "2026-10-08",
+    "titre": "Prepas : chantier a part, apres le lot certificats, et jamais de debouche generalise",
+    "statut": "propose",
+    "qui": "Matteo 11852-11860 ; recherche de sources Jarvis (sources-lot7-prepas-2026-10-08)",
+    "pourquoi": "Les debouches d'une prepa dependent des concours passes : 4 735 integres MP en 2025 repartis dans 326 ecoles, les 5 premieres n'en prennent que 14 % (SCEI). 176 fiches dans le perimetre (124 MPSI, 41 MP2I, 11 CUPGE). Reco Jarvis : representer la structure (2e annee puis banques de concours) plus la repartition nationale de l'an passe dite comme telle, jamais un chiffre par lycee, une probabilite ou un metier ; et ne pas exiger de metier pour qu'une fiche prepa soit complete. A trancher apres le lot en cours."
+  },
+  {
+    "date": "2026-10-08",
     "titre": "BUT et BTS d'informatique relies aux metiers, en prod le 08/10 a 11h59 (avec le CAPES NSI)",
     "statut": "acte",
     "qui": "Matteo (conception 11815, CIEL 11817, 80 liens metier 11821, table des parcours 11824, go rebanc 11827, go prod 11836 puis go direct dans la session de Claudette) ; construction Claudette ; sources, verifications et relectures Jarvis",
