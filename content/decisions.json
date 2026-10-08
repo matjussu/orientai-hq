@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-08",
+    "titre": "BUT et BTS d'informatique relies aux metiers, en prod le 08/10 a 11h59 (avec le CAPES NSI)",
+    "statut": "acte",
+    "qui": "Matteo (conception 11815, CIEL 11817, 80 liens metier 11821, table des parcours 11824, go rebanc 11827, go prod 11836 puis go direct dans la session de Claudette) ; construction Claudette ; sources, verifications et relectures Jarvis",
+    "pourquoi": "Aucun BUT ni BTS d'informatique ne menait a un metier. Chaque option de BTS et chaque parcours de BUT porte ses metiers (Onisep, appuyes par le programme national et le RNCP) ; une formation ne montre que les parcours qu'elle ouvre (cartographie Parcoursup), le SIO montre ses deux options car Parcoursup ne dit pas laquelle. 34 liens Onisep sur 80 retires (sans rapport, autre parcours, niveau trop bas pour un BUT). BTS CIEL option A classe aussi en informatique. Rebanc : pas de regression ; seule la limite de voie du CAPES NSI est omise par le modele, laissee au backlog plutot que forcee par le code (Matteo 11831-11833). 4 temoins reels verts."
+  },
+  {
+    "date": "2026-10-08",
     "titre": "Licence info : on ajoute l'etape CAPES NSI, puis on attaque les BUT et BTS info",
     "statut": "acte",
     "qui": "Matteo (11807) ; reco Jarvis ; construction Claudette",
