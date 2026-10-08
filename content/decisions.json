@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-10-08",
+    "titre": "Licence info : on ajoute l'etape CAPES NSI, puis on attaque les BUT et BTS info",
+    "statut": "acte",
+    "qui": "Matteo (11807) ; reco Jarvis ; construction Claudette",
+    "pourquoi": "La licence Informatique montrait le CAPES de mathematiques (voie des maths seulement) et pas le CAPES numerique et sciences informatiques, alors que c'est la suite naturelle d'un etudiant en info. La source deja validee le 05/10 (devenirenseignant, concours a bac+3 depuis 2026) liste la section NSI. Les lignes neuves passent en relecture Matteo, sa validation du 05/10 portant sur les maths. Suite : lot BUT et BTS info avec conception validee avant code, un seul rebanc pour les deux, prod sur go."
+  },
+  {
     "date": "2026-10-07",
     "titre": "Informatique et sante reliees aux metiers, en prod le 07/10 a 20h03 (lots 1 et 2 de la couverture)",
     "statut": "acte",
