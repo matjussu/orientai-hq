@@ -8,10 +8,10 @@
   },
   {
     "date": "2026-10-08",
-    "titre": "Certificats de specialisation info relies aux metiers, insertion du BTS CIEL par le BTS SN, et l'outil ne donne plus de faux comptes (B23)",
-    "statut": "en_cours",
+    "titre": "Certificats de specialisation info relies aux metiers, insertion du BTS CIEL par le BTS SN, et plus de faux comptes de formations : en prod le 08/10 a 17h40",
+    "statut": "acte",
     "qui": "Matteo (option A 11854, go B23 11860, liens 11869, lignes C1/C2 11874, go rebanc 11878, correctifs 11887 et 11894) ; construction Claudette ; verifications et relecture independante Jarvis",
-    "pourquoi": "82 certificats (cybersecurite, services numeriques) sans metier : relies par les 3 seuls liens Onisep, cites des deux cotes, avec leur vrai niveau (bac + 1, 1 an) pour qu'on ne les prenne pas pour un BTS. 175 BTS CIEL en voie scolaire recoivent le taux du BTS SN de leur lycee et de leur option, toujours nomme comme predecesseur. B23 : le nombre de candidats d'une recherche n'est plus rendu (il etait lu comme un compte, '985 BTS SIO'). Rebanc 78 tours 1,86 USD non tenu sur une faute ; correctifs de mecanisme en cours (certificat reconnu par son nom, texte des formations reliees tire de la base, controle CIEL), puis mini rebanc, prod sur go."
+    "pourquoi": "82 certificats (cybersecurite, services numeriques) sans metier : relies par les 3 seuls liens Onisep, cites des deux cotes, avec leur vrai niveau (bac + 1, 1 an) pour qu'on ne les prenne pas pour un BTS, et reconnus par leur nom ('CS cybersecurite'). 175 BTS CIEL en voie scolaire recoivent le taux du BTS SN de leur lycee et de leur option, toujours nomme comme predecesseur. L'outil ne rend plus le nombre de candidats d'une recherche, lu comme un compte ('985 BTS SIO'). Le texte des formations reliees est tire de la base (il etait perime en prod depuis le matin). Rebanc 78 tours puis deux mini rebancs (2,57 USD au total) ; reste connu : 1 passe sur 3 ne trouve pas le CS services numeriques quand il est cherche comme un BTS (backlog B26). PR #245 (21105ab4), Railway 5dca2f03, /health et canary verifies, 4 temoins reels verts."
   },
   {
     "date": "2026-10-08",

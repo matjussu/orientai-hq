@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-10-03T17:26:35Z",
+ "genere_le": "2026-10-08T15:45:53Z",
  "prs": [
   {
    "mergedAt": null,
@@ -8,6 +8,134 @@
    "title": "CI seulement, ne pas merger (lot du panneau, témoin pnpm)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/59",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-08T15:45:38Z",
+   "number": 246,
+   "state": "MERGED",
+   "title": "docs(b16-b17): mise en prod faite, témoins verts",
+   "url": "https://github.com/matjussu/OrientAI/pull/246",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-10-08T15:36:50Z",
+   "number": 245,
+   "state": "MERGED",
+   "title": "feat(couverture): B16 certificats de spécialisation, B17 CIEL par le BTS SN, B23 correctif 1, suite du rebanc",
+   "url": "https://github.com/matjussu/OrientAI/pull/245",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-10-08T10:09:16Z",
+   "number": 242,
+   "state": "MERGED",
+   "title": "docs(couverture): REPRISE de l'état des lots 1-2 après la prod",
+   "url": "https://github.com/matjussu/OrientAI/pull/242",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-10-08T10:05:37Z",
+   "number": 244,
+   "state": "MERGED",
+   "title": "docs(couverture): lot 4 en prod, témoins réels, B23",
+   "url": "https://github.com/matjussu/OrientAI/pull/244",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-10-08T09:56:31Z",
+   "number": 243,
+   "state": "MERGED",
+   "title": "feat(couverture): B15 CAPES NSI, lot 4 BTS et BUT d'informatique, correctif 2 (brouillon, prod = merge)",
+   "url": "https://github.com/matjussu/OrientAI/pull/243",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-10-07T18:10:09Z",
+   "number": 241,
+   "state": "MERGED",
+   "title": "docs(couverture): lots 1-2 en prod (07/10 20h03), témoins réels, REPRISE et statut",
+   "url": "https://github.com/matjussu/OrientAI/pull/241",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-10-07T17:58:59Z",
+   "number": 240,
+   "state": "MERGED",
+   "title": "feat(couverture): lots 1 et 2, informatique et santé reliées aux métiers (ordre 2026-10-07-1611)",
+   "url": "https://github.com/matjussu/OrientAI/pull/240",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-10-07T14:06:06Z",
+   "number": 239,
+   "state": "MERGED",
+   "title": "docs(metiers): v0.6 en prod, témoins, retour arrière, backlog",
+   "url": "https://github.com/matjussu/OrientAI/pull/239",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-10-07T13:55:31Z",
+   "number": 238,
+   "state": "MERGED",
+   "title": "Métiers v0.6 (v2i) : sources citées par lien, correctif hors ligne ; merger = mise en prod",
+   "url": "https://github.com/matjussu/OrientAI/pull/238",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-10-07T13:51:52Z",
+   "number": 237,
+   "state": "MERGED",
+   "title": "docs(metiers): v2h en prod, témoins, retour arrière (ordre 2026-10-05-1805)",
+   "url": "https://github.com/matjussu/OrientAI/pull/237",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-10-05T18:52:23Z",
+   "number": 236,
+   "state": "MERGED",
+   "title": "feat(metiers): contrat v0.2 et couche métiers du fil des maths hors prod, outil metiers en v2h (ordre 2026-10-05-1505)",
+   "url": "https://github.com/matjussu/OrientAI/pull/236",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-10-05T18:48:05Z",
+   "number": 235,
+   "state": "MERGED",
+   "title": "docs(metiers): mesure du fil des maths, base prod et caches (ordre 2026-10-05-1230)",
+   "url": "https://github.com/matjussu/OrientAI/pull/235",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-10-05T06:20:41Z",
+   "number": 234,
+   "state": "MERGED",
+   "title": "docs(fil-maths): F4 en prod, témoins, retour arrière, REPRISE",
+   "url": "https://github.com/matjussu/OrientAI/pull/234",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-10-04T18:33:56Z",
+   "number": 233,
+   "state": "MERGED",
+   "title": "feat(fil-maths): F1 (liens, insertion, décisions 11360) et F2 (cerveau v2g : domaines, suites, C4), hors prod",
+   "url": "https://github.com/matjussu/OrientAI/pull/233",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-10-03T19:57:45Z",
+   "number": 232,
+   "state": "MERGED",
+   "title": "docs(demo): banc démo, 10 questions posées à la prod (ordre 2026-10-03-2132)",
+   "url": "https://github.com/matjussu/OrientAI/pull/232",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-10-03T19:37:54Z",
+   "number": 231,
+   "state": "MERGED",
+   "title": "docs(visite): page « Visite de la base » (ordre 2026-10-03-1928)",
+   "url": "https://github.com/matjussu/OrientAI/pull/231",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-10-03T16:08:30Z",
@@ -114,14 +242,6 @@
    "repo": "OrientAI_Platform"
   },
   {
-   "mergedAt": "2026-10-02T11:25:21Z",
-   "number": 221,
-   "state": "MERGED",
-   "title": "docs(panneau): lot du panneau en prod, reprise et statut",
-   "url": "https://github.com/matjussu/OrientAI/pull/221",
-   "repo": "OrientAI"
-  },
-  {
    "mergedAt": "2026-10-02T10:41:08Z",
    "number": 58,
    "state": "MERGED",
@@ -138,44 +258,12 @@
    "repo": "OrientAI_Platform"
   },
   {
-   "mergedAt": "2026-10-02T10:34:41Z",
-   "number": 220,
-   "state": "MERGED",
-   "title": "feat(api): lot du panneau P1, route GET /v2/fiches et trame formations v1.2",
-   "url": "https://github.com/matjussu/OrientAI/pull/220",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-02T07:40:32Z",
-   "number": 219,
-   "state": "MERGED",
-   "title": "docs(panneau): contrat du lot du panneau, phase A",
-   "url": "https://github.com/matjussu/OrientAI/pull/219",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-01T19:17:03Z",
-   "number": 218,
-   "state": "MERGED",
-   "title": "docs(reprise): état exact après le lot B (ordre 2026-10-01-2050)",
-   "url": "https://github.com/matjussu/OrientAI/pull/218",
-   "repo": "OrientAI"
-  },
-  {
    "mergedAt": "2026-10-01T18:23:08Z",
    "number": 56,
    "state": "MERGED",
    "title": "chore(verif): vérif de prod du lot B (FORME=1) et captures des tours réels",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/56",
    "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-10-01T18:21:08Z",
-   "number": 217,
-   "state": "MERGED",
-   "title": "docs(reprise): lot B en prod et incident du 01/10",
-   "url": "https://github.com/matjussu/OrientAI/pull/217",
-   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-10-01T17:57:15Z",
@@ -186,54 +274,6 @@
    "repo": "OrientAI_Platform"
   },
   {
-   "mergedAt": "2026-10-01T17:52:25Z",
-   "number": 216,
-   "state": "MERGED",
-   "title": "fix(prod): l'image embarque le prompt v4 (incident du 01/10, lot B)",
-   "url": "https://github.com/matjussu/OrientAI/pull/216",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-01T17:34:17Z",
-   "number": 215,
-   "state": "MERGED",
-   "title": "feat(forme): lot B back, désignation par marqueur et trames formations (ordre 2026-10-01-1750)",
-   "url": "https://github.com/matjussu/OrientAI/pull/215",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-01T17:34:00Z",
-   "number": 214,
-   "state": "MERGED",
-   "title": "docs(forme): contrat du lot B, marqueur de désignation et re-banc (ordre 2026-10-01-1750)",
-   "url": "https://github.com/matjussu/OrientAI/pull/214",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-01T15:41:09Z",
-   "number": 213,
-   "state": "MERGED",
-   "title": "docs(forme): faisabilité du lot 1 « forme des réponses » (ordre 2026-10-01-1630)",
-   "url": "https://github.com/matjussu/OrientAI/pull/213",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-01T13:04:50Z",
-   "number": 212,
-   "state": "MERGED",
-   "title": "docs(prod): lot 3 fait, v1 retiré, chantier mise en prod clos",
-   "url": "https://github.com/matjussu/OrientAI/pull/212",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-01T12:53:51Z",
-   "number": 211,
-   "state": "MERGED",
-   "title": "feat(prod): lot 3, retrait du v1 du serveur (décision 11043)",
-   "url": "https://github.com/matjussu/OrientAI/pull/211",
-   "repo": "OrientAI"
-  },
-  {
    "mergedAt": "2026-10-01T12:51:31Z",
    "number": 54,
    "state": "MERGED",
@@ -242,52 +282,12 @@
    "repo": "OrientAI_Platform"
   },
   {
-   "mergedAt": "2026-10-01T12:17:59Z",
-   "number": 210,
-   "state": "MERGED",
-   "title": "docs(prod): G14 préparé et mesuré, clôture du chantier cerveau, G8 clos, relevé R3",
-   "url": "https://github.com/matjussu/OrientAI/pull/210",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-09-29T07:18:39Z",
-   "number": 209,
-   "state": "MERGED",
-   "title": "docs(prod): clôture de l'ordre de mise en prod (état réel, carry-over)",
-   "url": "https://github.com/matjussu/OrientAI/pull/209",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-09-29T07:13:19Z",
-   "number": 208,
-   "state": "MERGED",
-   "title": "docs(prod): ouverture de la fenêtre R3 (critère de retrait du v1)",
-   "url": "https://github.com/matjussu/OrientAI/pull/208",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-09-29T07:04:27Z",
-   "number": 207,
-   "state": "MERGED",
-   "title": "docs(prod): clôture du lot 2 (traces G7, gestes C, empreintes v2 du canary)",
-   "url": "https://github.com/matjussu/OrientAI/pull/207",
-   "repo": "OrientAI"
-  },
-  {
    "mergedAt": "2026-09-28T17:39:37Z",
    "number": 53,
    "state": "MERGED",
    "title": "feat(v2): branchement du cerveau v2 (lot 2, ne pas merger avant le go)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/53",
    "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-09-28T16:46:24Z",
-   "number": 206,
-   "state": "MERGED",
-   "title": "feat(prod): route /v2/answer/stream, /health v2, image réparée (lot 2, NE PAS MERGER avant le volume)",
-   "url": "https://github.com/matjussu/OrientAI/pull/206",
-   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-09-28T14:56:35Z",
