@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-09",
+    "titre": "Les prepas expliquees de la 1re annee aux concours et aux ecoles, sources citees : en prod le 09/10 a 19h40",
+    "statut": "acte",
+    "qui": "Matteo (recul 11980-11986, conception 11993 et 11998, SCEI 12001, budget 12003, eclaireur 12006, forme 'le metier apres l'ecole' 12012, prod 12016) ; construction Claudette ; relecture independante Jarvis",
+    "pourquoi": "Avant : Claire refusait 'MPSI' et citait des metiers pour une prepa dans 18 reponses sur 18, dont 'veterinaire' pour une MPSI dans 9 sur 18. Maintenant : une prepa conduit en 2e annee (MP, MP*, PSI, MPI, cite depuis l'arrete), puis aux concours (banques SCEI) et aux ecoles qui y recrutent, avec le lien officiel de chaque concours ; les classes de 2e annee de chaque lycee (MESR) ; 3 ans possibles en cas de redoublement ; jamais de metier attache directement a la prepa (garanti par l'outil, le verificateur ne reecrit rien, decision 11998). SCEI cite comme source, donnees isolees retirables d'un geste, demande d'autorisation envoyee par Matteo. Aussi : certificat cyber dit accessible apres le bac (arrete de creation), 23 prepas universitaires trouvables. Rebanc unique 120 tours 2,39 USD, relecture independante : 0 regression (334 appels rejoues). Restent au backlog : classes d'un lycee precis 1 sur 3 quand Claire ne lit pas la fiche, certificat cyber apres un BTS 2 sur 9 (3 sur 9 avant), phrases non sourcees du modele. PR #251 (5d5b92da), Railway b26c87ad, /health et canary verifies, 4 temoins reels verts. Cout total du lot 3,04 USD."
+  },
+  {
+    "date": "2026-10-09",
     "titre": "Socle de la nouvelle plateforme : app web installable fin 2026, base technique actuelle, sans compte pour l'instant",
     "statut": "acte",
     "qui": "Matteo (11989) sur propositions Jarvis (11988)",
