@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-09",
+    "titre": "Socle de la nouvelle plateforme : app web installable fin 2026, base technique actuelle, sans compte pour l'instant",
+    "statut": "acte",
+    "qui": "Matteo (11989) sur propositions Jarvis (11988)",
+    "pourquoi": "Decisions independantes des maquettes, pour que la plateforme se monte vite a leur arrivee. 1) App web optimale navigateur et telephone (installable) pour fin 2026, vraie app native en 2027. 2) On garde la plateforme actuelle (Next.js, Hono, tests) et on refait les ecrans d'apres les maquettes de Matteo. 3) Clairiere sans aucun compte pour l'instant ; comptes plus tard. 4) Memoire de parcours, quand elle viendra : l'eleve voit, corrige et efface tout, rien de visible pour l'etablissement. 5) Vercel et Railway pour construire et tester, bascule vers un hebergeur francais (Scaleway ou OVH) avant le premier client institutionnel."
+  },
+  {
+    "date": "2026-10-09",
     "titre": "Recul au niveau du projet : les prepas attendent, priorite aux vrais lyceens et a la nouvelle plateforme",
     "statut": "acte",
     "qui": "Matteo (11980 demande de recul, 11982 accord) ; analyse Jarvis (11981)",

@@ -4,6 +4,11 @@
   "maj": "2026-10-04",
   "metriques": [
     {
+      "label": "Couverture des 3 domaines (09/10, base de prod 943d7a1d9d2d)",
+      "valeur": "fiches completes : maths 25 %, info 47 %, sante 39 % (07/10 : 25 / 0,8 / 0)",
+      "note": "definition du 07/10 (suite, metier, insertion), code de prod b967f807, temoin : chiffres du 07/10 retrouves a l'identique. Restent : prepas 176, PASS/LAS 800, insertion (163 licences maths, 453 BTS info, 84 BTS sante). Plafond si les 3 lots sont faits : ~90 / 91 / 100 %. Mesure sous-agent Jarvis, _orientai-ref/couverture-2026-10-09/."
+    },
+    {
       "label": "Parcours vitrine (04/10) : 'J'aime les maths' puis 'Je suis a Lyon'",
       "valeur": "14, 16, 12 formations (v2g) contre 10, 8, 11 (v2f)",
       "note": "formations du Rhone rangees en maths, designees au message 2, 3 passes ; v2g verte 3/3, v2f 2/3 ; latence ~40 s contre ~52 s ; cout par tour +11 %. Mesure Claudette, recomptee par Jarvis."
