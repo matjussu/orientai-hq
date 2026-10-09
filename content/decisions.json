@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-09",
+    "titre": "Recul au niveau du projet : les prepas attendent, priorite aux vrais lyceens et a la nouvelle plateforme",
+    "statut": "acte",
+    "qui": "Matteo (11980 demande de recul, 11982 accord) ; analyse Jarvis (11981)",
+    "pourquoi": "Depuis le 04/10, les lots de donnees sont mesures sur nos seules questions, avec 0 vrai lyceen ; les defauts trouves deviennent rares (21 nouveaux points au backlog en deux jours, les derniers a 1 tour sur 90). Le dossier incubateur annonce une nouvelle plateforme fin 2026 (12 semaines) et la refonte n'avait pas commence. Decide : le lot prepas (et PASS/LAS, ecoles) attend les retours des lyceens ; session lyceens organisee par Matteo, date non fixee ; refonte : Matteo a commence les maquettes, la plateforme se monte ensemble a leur arrivee. En attendant : chantier a choisir parmi le socle de la plateforme sans ecran, la vitesse et les refus, les financements (Telegram 11983)."
+  },
+  {
+    "date": "2026-10-09",
     "titre": "Menage des outils : les recherches comptent juste et les listes de types suivent la base, en prod le 09/10 a 11h39",
     "statut": "acte",
     "qui": "Matteo (lancement 11920-11950, recos 11956, rebanc 11961, prod 11968) ; construction Claudette ; relecture independante Jarvis",
