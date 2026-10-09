@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-09",
+    "titre": "Menage des outils : les recherches comptent juste et les listes de types suivent la base, en prod le 09/10 a 11h39",
+    "statut": "acte",
+    "qui": "Matteo (lancement 11920-11950, recos 11956, rebanc 11961, prod 11968) ; construction Claudette ; relecture independante Jarvis",
+    "pourquoi": "Cause racine des erreurs recurrentes (decision 11897). La preselection a 50 faussait 22 recherches archivees sur 277 sans dire 'au moins' (MPSI 50 pour 124, CIEL 50 pour 458, certificats a 0) : levee, comptes justes, autres sorties identiques. Les listes de types sont construites depuis la base et l'outil refuse de demarrer si un type relie n'est pas pris en compte. L'outil metiers propose les diplomes proches avec leur niveau au lieu d'un refus sec. Le verificateur arrete les comptes approximatifs absents des donnees. Grand rebanc 90 tours 1,87 USD, relecture independante : 0 regression. Restent, hors lot : le modele croit 'BTS services numeriques = BTS SIO' (a corriger par une source officielle dans sa base de connaissances), et deux fautes anciennes au backlog. PR #249 (36814989), Railway 128ad861, /health et canary verifies, 4 temoins reels verts."
+  },
+  {
+    "date": "2026-10-09",
     "titre": "Les certificats de specialisation se trouvent comme un eleve les cherche (type 'certificat', duree sur la fiche) : en prod le 09/10 a 8h00",
     "statut": "acte",
     "qui": "Matteo (go B26 11916, menage des outils 11920-11925, code 11929, mini rebanc 11934, prod 11939) ; construction Claudette ; verifications Jarvis",

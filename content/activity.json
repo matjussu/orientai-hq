@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-10-09T06:02:30Z",
+ "genere_le": "2026-10-09T09:57:43Z",
  "prs": [
   {
    "mergedAt": null,
@@ -8,6 +8,30 @@
    "title": "CI seulement, ne pas merger (lot du panneau, témoin pnpm)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/59",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-09T09:44:37Z",
+   "number": 250,
+   "state": "MERGED",
+   "title": "docs(menage): lot ménage en prod, témoins, écart du témoin négatif",
+   "url": "https://github.com/matjussu/OrientAI/pull/250",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-10-09T09:36:15Z",
+   "number": 249,
+   "state": "MERGED",
+   "title": "feat(outils): lot ménage des outils (B24, B29, B34, M3), code seul",
+   "url": "https://github.com/matjussu/OrientAI/pull/249",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-10-09T06:04:40Z",
+   "number": 248,
+   "state": "MERGED",
+   "title": "docs(b26-b30): mise en prod faite, témoins sans rouge",
+   "url": "https://github.com/matjussu/OrientAI/pull/248",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-10-09T05:57:38Z",
@@ -186,35 +210,11 @@
    "repo": "OrientAI"
   },
   {
-   "mergedAt": "2026-10-02T18:05:00Z",
-   "number": 225,
-   "state": "MERGED",
-   "title": "docs(debouches): contrat de données débouchés v0.1 (ordre 2026-10-02-1845)",
-   "url": "https://github.com/matjussu/OrientAI/pull/225",
-   "repo": "OrientAI"
-  },
-  {
    "mergedAt": "2026-10-02T17:50:58Z",
    "number": 226,
    "state": "MERGED",
    "title": "fix(donnee): un bachelor d'école d'ingénieurs ne reçoit plus le taux du diplôme d'ingénieur (ordre 2026-10-02-1910)",
    "url": "https://github.com/matjussu/OrientAI/pull/226",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-02T16:40:59Z",
-   "number": 224,
-   "state": "MERGED",
-   "title": "docs(debouches): état de la base et du dépôt sur les débouchés (ordre 2026-10-02-1745)",
-   "url": "https://github.com/matjussu/OrientAI/pull/224",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-02T14:48:26Z",
-   "number": 223,
-   "state": "MERGED",
-   "title": "docs(reprise): dette du tableau à 2 colonnes sur téléphone",
-   "url": "https://github.com/matjussu/OrientAI/pull/223",
    "repo": "OrientAI"
   },
   {
