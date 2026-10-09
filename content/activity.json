@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-10-08T15:45:53Z",
+ "genere_le": "2026-10-09T06:02:30Z",
  "prs": [
   {
    "mergedAt": null,
@@ -8,6 +8,14 @@
    "title": "CI seulement, ne pas merger (lot du panneau, témoin pnpm)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/59",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-09T05:57:38Z",
+   "number": 247,
+   "state": "MERGED",
+   "title": "feat(b26-b30): accès aux certificats de spécialisation (type cs, durée dans lire_fiche)",
+   "url": "https://github.com/matjussu/OrientAI/pull/247",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-10-08T15:45:38Z",
@@ -216,14 +224,6 @@
    "title": "test(verify): vérif de la prod des finitions de la réponse",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/62",
    "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-10-02T14:34:35Z",
-   "number": 222,
-   "state": "MERGED",
-   "title": "docs(reprise): finitions de la réponse, backlog",
-   "url": "https://github.com/matjussu/OrientAI/pull/222",
-   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-10-02T14:27:50Z",

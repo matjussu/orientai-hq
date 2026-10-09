@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-10-09",
+    "titre": "Les certificats de specialisation se trouvent comme un eleve les cherche (type 'certificat', duree sur la fiche) : en prod le 09/10 a 8h00",
+    "statut": "acte",
+    "qui": "Matteo (go B26 11916, menage des outils 11920-11925, code 11929, mini rebanc 11934, prod 11939) ; construction Claudette ; verifications Jarvis",
+    "pourquoi": "Premier lot sous la nouvelle methode (test d'acces avant code, banc eclaireur) : 14 cases rouges au test d'acces, 9 corrigees. Un type 'cs' filtrable (pas 'autre', qui melangerait 58 fiches heterogenes), la fiche dit nature, niveau et duree (bac + 1, 1 an), 'CS X' reconnu par la recherche rapide, et une recherche limitee aux BTS signale les certificats de la meme filiere. Mini rebanc : plus aucune fausse absence (6/6), duree juste 5/6 (0/3 avant), 'pas un BTS' 3/3 ; reste 1 passe sur 3 qui gonfle un compte ('plus de 50 lycees' pour 43 fiches), au lot menage. 1 697 appels archives rejoues : seuls les 6 attendus changent. PR #247 (d9742b76), Railway 6e58755e, /health et canary verifies, 4 temoins reels verts."
+  },
+  {
     "date": "2026-10-08",
     "titre": "Methode couverture : test d'acces par nouveau type avant code, et banc eclaireur avant le grand banc",
     "statut": "acte",
