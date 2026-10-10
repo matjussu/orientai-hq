@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-10",
+    "titre": "PASS/LAS : eclaireur joue (13 tours, 0,91 USD sur 1,20), 3 defauts a corriger a la source avant le rebanc",
+    "statut": "acte",
+    "qui": "Matteo (go B, plafond 1,20, 12050) ; eclaireur et rapport Claudette ; verification et arbitrage des correctifs Jarvis",
+    "pourquoi": "Eclaireur verifie dans les JSON (0,907 USD factures, 0 erreur, empreintes identiques). Tenus : reforme 2027 au conditionnel, 'aucun metier direct' suivi des diplomes d'Etat, aucun taux presente comme une chance. Defauts : D-1 l'outil affiche des chiffres justes sans les declarer, le verificateur les retire (7 phrases, dont '276 places en medecine PASS a Lille') ; D-2 kine : l'arrete du 17/01/2020 art. 1 dispense STAPS et domaine STS des 10 credits sante si l'universite liste le parcours ; D-3 la question 'combien de tentatives' ne passe pas par l'outil qui porte la regle des deux candidatures. Correctifs hors ligne a la source (donnee ou outil, jamais le prompt), garde de budget relevee au tour le plus cher mesure (0,1645). Rebanc sur go separe, avec un budget calcule sur les tours mesures."
+  },
+  {
+    "date": "2026-10-10",
     "titre": "PASS/LAS : chaque reponse dit d'abord pour qui (reforme annoncee pour la rentree 2027), puis explique le systeme actuel ; code lance",
     "statut": "acte",
     "qui": "Matteo (go 12035, go sur tout 12041) ; conception et sources Claudette ; verification Jarvis",
