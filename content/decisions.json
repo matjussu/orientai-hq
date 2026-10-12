@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-12",
+    "titre": "Validation du modele/data avant gel : A couverture remesuree, B banc de recette global, C gel v1",
+    "statut": "acte",
+    "qui": "Matteo (go 12169) ; proposition et verification Jarvis ; execution Claudette",
+    "pourquoi": "Le plan modele/data est fini (prepas, PASS/LAS, insertion reduite, rendu propre en prod) mais rien n'est valide d'ensemble : couverture non remesuree depuis le 09/10 (completes maths 25 %, info 47 %, sante 39 %, estimation d'arrivee calculee sur une insertion complete, reduite depuis), dernier banc juge global le 26/09 (5 erreurs de fait sur 59, note 3,93 contre 4,67 pour ChatGPT), au moins 10 mises en prod depuis verifiees lot par lot seulement. A : mesure gratuite en lecture seule, insertion presentee de deux facons (taux propre / avec national), Matteo choisit. B : chiffrage seulement, budget et regle de decision ecrits avant le run, go separe. C : gel sur ces deux chiffres. Hors plan signale : reforme sante 2027 sans texte au JO pour des bacheliers 2027, generalisations sans source recurrentes, RGPD des mineurs et hebergeur avant les vrais lyceens, robustesse (panne de stockage du 10/10, quotas par IP), reconstruction de la base avant Parcoursup 2027."
+  },
+  {
+    "date": "2026-10-12",
     "titre": "LOT RENDU PROPRE EN PROD (12/10 16h43) : noms de formation remis a la place des codes effaces, virgules orphelines et Sources doublees corrigees, etiquette metiers juste",
     "statut": "acte",
     "qui": "Matteo (go 12151, go code 12154, go prod 12157) ; execution Claudette ; verification Jarvis",
