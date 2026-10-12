@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-10-12T13:15:40Z",
+ "genere_le": "2026-10-12T14:46:55Z",
  "prs": [
   {
    "mergedAt": null,
@@ -8,6 +8,22 @@
    "title": "CI seulement, ne pas merger (lot du panneau, témoin pnpm)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/59",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-12T14:40:36Z",
+   "number": 258,
+   "state": "MERGED",
+   "title": "feat(rendu): lot rendu propre R1 à R4 (B28, B40, B51, B52, B20, B57) - NE PAS MERGER SEUL",
+   "url": "https://github.com/matjussu/OrientAI/pull/258",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-10-12T13:19:18Z",
+   "number": 257,
+   "state": "MERGED",
+   "title": "docs(insertion): lot insertion en prod, relevés et témoins réels",
+   "url": "https://github.com/matjussu/OrientAI/pull/257",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-10-12T13:08:56Z",
@@ -191,22 +207,6 @@
    "state": "MERGED",
    "title": "feat(fil-maths): F1 (liens, insertion, décisions 11360) et F2 (cerveau v2g : domaines, suites, C4), hors prod",
    "url": "https://github.com/matjussu/OrientAI/pull/233",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-03T19:57:45Z",
-   "number": 232,
-   "state": "MERGED",
-   "title": "docs(demo): banc démo, 10 questions posées à la prod (ordre 2026-10-03-2132)",
-   "url": "https://github.com/matjussu/OrientAI/pull/232",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-03T19:37:54Z",
-   "number": 231,
-   "state": "MERGED",
-   "title": "docs(visite): page « Visite de la base » (ordre 2026-10-03-1928)",
-   "url": "https://github.com/matjussu/OrientAI/pull/231",
    "repo": "OrientAI"
   },
   {

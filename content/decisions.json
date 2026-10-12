@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-12",
+    "titre": "LOT RENDU PROPRE EN PROD (12/10 16h43) : noms de formation remis a la place des codes effaces, virgules orphelines et Sources doublees corrigees, etiquette metiers juste",
+    "statut": "acte",
+    "qui": "Matteo (go 12151, go code 12154, go prod 12157) ; execution Claudette ; verification Jarvis",
+    "pourquoi": "Defauts de forme mesures sur 2 130 tours archives : rares (trous de designation 13 sur 684 de la v2i, environ 2 %), tous causes par l'affichage (le modele designe bien la fiche, le rendu effacait le code sans mettre le nom). 4 correctifs d'affichage (nom de la carte a la place du code, groupes de citations avec virgules, fusion des blocs Sources sans perte, etiquette 'voie d'acces au metier trouvee'), sans retouche du prompt. Preuve par rejeu a l'octet des archives : 40 tours changent, exactement les attendus, 0 autre ; temoin d'image vert. Aucun banc payant ; temoins reels 0,19 USD (non discriminants, le defaut ne se provoque pas a coup sur). Prod : merge #258 c37a315c, deploiement 721aed21, src_v2_sha 3a3fc50237e5, base inchangee 9b47dad5f5e5, /health 0 ecart verifie par Jarvis, canary vert. Residuel connu : ponctuation doublee apres 'etc.' (4 sur 1 925, preexistant, B70)."
+  },
+  {
+    "date": "2026-10-12",
     "titre": "LOT INSERTION EN PROD (12/10 15h12) : 104 formations gagnent leur taux, 300 le chiffre national, 4 temoins reels verts",
     "statut": "acte",
     "qui": "Matteo (go A 12097, elargissement 12103, go code 12106, go correctifs + rebanc 12124, go prod 12129, validations depuis son telephone 12139-12141) ; execution Claudette ; verification Jarvis",
