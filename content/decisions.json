@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-12",
+    "titre": "LOT INSERTION EN PROD (12/10 15h12) : 104 formations gagnent leur taux, 300 le chiffre national, 4 temoins reels verts",
+    "statut": "acte",
+    "qui": "Matteo (go A 12097, elargissement 12103, go code 12106, go correctifs + rebanc 12124, go prod 12129, validations depuis son telephone 12139-12141) ; execution Claudette ; verification Jarvis",
+    "pourquoi": "Dernier lot du recadrage du 09/10. 104 formations recoivent un taux d'insertion source (62 BTS sante par l'ancien BTS, nomme comme predecesseur ; 42 BTS en apprentissage par InserJeunes CFA, jamais le taux de la voie scolaire), 300 recoivent le chiffre national InserSup dit national (163 licences, 82 BUT dont Genie biologique, 55 masters ; ligne nationale servie seulement si au moins 5 etablissements), 475 qui avaient un taux ont aussi le national. Aucun chiffre national publie par specialite de BTS (donnees ouvertes et notes DEPP 26.26 / 26.27) : ces BTS restent sans taux, la reponse le dit. Eclaireur 0,47 USD, correctifs a la source (raison mesuree pour 27 masters, libelles nationaux lisibles), rebanc 51 tours 1,66 USD criteres tenus, temoins reels 0,23 USD ; lot complet 2,36 USD sur 3,90 prevus. Prod : merge #256 43ed85d0, deploiement 6eafe1fe, src_v2_sha 395490e8e6d1, base neuve 9b47dad5f5e5 dans un dossier neuf (passlas intact pour le retour arriere), /health 0 ecart verifie par Jarvis, canary vert. Deux crashs WSL dans la journee (perte d'acces au disque, cause non etablie), aucun travail perdu."
+  },
+  {
+    "date": "2026-10-12",
     "titre": "PASS/LAS EN PROD (12/10 10h08) : rebanc tenu, 3 correctifs a la source, 4 temoins reels verts",
     "statut": "acte",
     "qui": "Matteo (go rebanc A 12065, go correctifs 12069, go prod 12076) ; execution Claudette ; verification Jarvis",
