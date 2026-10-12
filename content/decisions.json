@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-12",
+    "titre": "PASS/LAS EN PROD (12/10 10h08) : rebanc tenu, 3 correctifs a la source, 4 temoins reels verts",
+    "statut": "acte",
+    "qui": "Matteo (go rebanc A 12065, go correctifs 12069, go prod 12076) ; execution Claudette ; verification Jarvis",
+    "pourquoi": "Rebanc 3 passes, 75 tours, 2,64 USD sur 4,20 : criteres tenus, 0 regression prepas. Correctifs hors ligne avant prod : verificateur ne lit plus 'bacheliers 2022' comme un effectif (3 phrases justes gardees), places de Lille avec la part des LAS et des passerelles, definition L612-3 IV citee pour les formations non selectives en tension (863 fiches). Prod : merge #254 9b375eea, deploiement 6c5787eb, src_v2_sha 1f5a81990e68, base neuve 3b0cd297de49 dans un dossier neuf (ancienne intacte), /health 0 ecart verifie par Jarvis, canary vert. Temoins reels 0,24 USD : deux candidatures, licence Paris 8 en tension, kine, places Lille, tous verts. Lot complet environ 3,78 USD. PR Environments Railway desactives par Matteo (cle Mistral copiee sur une URL publique). Restent au backlog : B49-B55 et deux nuances de forme."
+  },
+  {
+    "date": "2026-10-12",
     "titre": "PASS/LAS : 3 correctifs de l'eclaireur faits a la source apres le crash du 10/10, budget du rebanc soumis a Matteo",
     "statut": "acte",
     "qui": "Correctifs Claudette ; arbitrages et verification Jarvis ; budget rebanc a decider par Matteo (12064)",
