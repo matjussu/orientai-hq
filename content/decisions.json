@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-10-12",
+    "titre": "PASS/LAS : 3 correctifs de l'eclaireur faits a la source apres le crash du 10/10, budget du rebanc soumis a Matteo",
+    "statut": "acte",
+    "qui": "Correctifs Claudette ; arbitrages et verification Jarvis ; budget rebanc a decider par Matteo (12064)",
+    "pourquoi": "Reprise apres crash WSL (sam 10/10 11h42) : travail non commite sauvegarde hors depot puis recommite un correctif par commit, pousse (feat/lot-pass-las 8f2b3dd8). D-1 chaque nombre affiche par la chaine est declare ; D-2 kine : dispense des 10 credits sante en 1re annee STAPS/STS ET parcours liste par l'universite ; D-3 les regles d'acces sont servies par l'outil (pas le prompt). Verifie : src_v2_sha d3d02d57d1fa, tests cibles 121 verts reseau coupe, rejeu : les 7 phrases justes retirees passent. B47 au backlog : le verificateur lit 'bacheliers 2022' comme un effectif, correctif en petit lot separe (0 cas sur 3698 reponses archivees hors lot). Couts sante mesures 2,3x la conception : rebanc A 4,20 / B 3,55 / C 2,80, reco A."
+  },
+  {
     "date": "2026-10-10",
     "titre": "PASS/LAS : eclaireur joue (13 tours, 0,91 USD sur 1,20), 3 defauts a corriger a la source avant le rebanc",
     "statut": "acte",
