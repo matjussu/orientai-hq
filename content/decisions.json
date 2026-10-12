@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-12",
+    "titre": "Couverture remesuree (12/10) : lecture officielle 'lots, national' = maths 87,5 %, info 60,3 %, sante 92,9 % ; banc de recette lance (plafond 6 USD, juge Opus 5.5 effort low)",
+    "statut": "acte",
+    "qui": "Matteo (12174) ; mesure Claudette ; verification Jarvis (rejeu identique, recompte independant)",
+    "pourquoi": "E4 : le chiffre national InserSup, dit national, compte comme insertion couverte. E2 : aucun metier exige au bout d'une prepa (la prepa mene aux ecoles, decision du 09/10). Lecture la plus stricte : 24,9 / 50,0 / 92,9 %. Manques : 415 BTS info sans aucune donnee publique d'insertion, 80 PASS/LAS sans bloc acces sante sur Parcoursup, 44 doubles licences sans national ; trous de donnees publiques, pas de nouveau lot data, ils iront dans la page de limites. Banc : 79 tours du banc vertical du 26/09, gel si erreurs de fait <= 5/59 et note >= 3,93, score aussi publie sans les 9 conversations hors base. Trou signale par Matteo : ecoles d'ingenieurs -> metiers absent (le modele cite des metiers sans source 18/18 au 09/10), candidat n1 apres le gel."
+  },
+  {
+    "date": "2026-10-12",
     "titre": "Validation du modele/data avant gel : A couverture remesuree, B banc de recette global, C gel v1",
     "statut": "acte",
     "qui": "Matteo (go 12169) ; proposition et verification Jarvis ; execution Claudette",
