@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-13",
+    "titre": "Noms : Clairiere est la plateforme, Claire est l'IA qui repond aux questions",
+    "statut": "acte",
+    "qui": "Matteo (12236)",
+    "pourquoi": "Distinguer le lieu (la plateforme) de l'interlocutrice (l'IA). Applique a la page de limites v1 ; le nom que l'IA se donne dans ses reponses changera avec le prompt de la v2 (regle de gel) ; deck incubateur et maquettes a aligner."
+  },
+  {
+    "date": "2026-10-13",
     "titre": "GEL V1 'corpus restreint' (maths, info, sante) : version etiquetee, base sauvegardee, page de limites et regle de gel",
     "statut": "acte",
     "qui": "Matteo (go 12169, 12233) ; execution Claudette ; verification Jarvis",
