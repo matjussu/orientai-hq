@@ -1,6 +1,20 @@
 [
   {
     "date": "2026-10-13",
+    "titre": "Fond de la v2 de Claire : voix directe, routeur a deux niveaux, reperes officiels",
+    "statut": "acte",
+    "qui": "Matteo (12275)",
+    "pourquoi": "Decide sur pieces apres les audits du 13/10 : voix A directe (l'essentiel d'abord), tu ou vous selon la personne ; routeur : mal-etre = reponse d'orientation + encart d'aide (crise seule pour les signaux vitaux), presentations acceptees, questions sur les donnees et le fonctionnement repondues depuis une fiche relue, Claire connait son nom ; reperes : droits d'inscription officiels, salaires la ou ils existent, renvois officiels sinon ; reussite en licence par bac ecartee (cohorte Covid). Un seul lot v2 avec banc."
+  },
+  {
+    "date": "2026-10-13",
+    "titre": "Correctif v1 de la recherche : compteur, sigles, villes, cout dans les comparaisons",
+    "statut": "acte",
+    "qui": "Matteo (12275)",
+    "pourquoi": "Diagnostic gratuit des fiches non trouvees : le compteur de 6 recherches comptait aussi le profil et les erreurs (11 reponses sur 79 bridees), 49 sigles absents (MIASHS, STAPS...), villes a ecrire exactement, comparaison sans le cout. Code seul, meme procedure que B72."
+  },
+  {
+    "date": "2026-10-13",
     "titre": "Claire repond la meme chose a tout le monde, pas de profil separe",
     "statut": "acte",
     "qui": "Matteo (12262)",
