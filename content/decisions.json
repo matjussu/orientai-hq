@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-13",
+    "titre": "Claire repond la meme chose a tout le monde, pas de profil separe",
+    "statut": "acte",
+    "qui": "Matteo (12262)",
+    "pourquoi": "Une seule voix et une seule chose a tester. Les audits du 13/10 (PR #267) mesuraient la lisibilite par profil et un profil d'accueil non branche au serveur : la forme se regle une fois pour tous les lecteurs (lyceen et parent). Ouvert pour la seance du 14/10 : tu ou vous, et l'avenir du profil a l'accueil."
+  },
+  {
+    "date": "2026-10-13",
     "titre": "Noms : Clairiere est la plateforme, Claire est l'IA qui repond aux questions",
     "statut": "acte",
     "qui": "Matteo (12236)",
