@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-13",
+    "titre": "Gel v1, etape 1 : PR #260, #261 et #262 mergees ; B72 (orthophonie a Montpellier) explique",
+    "statut": "acte",
+    "qui": "Matteo (go 12218) ; execution Claudette ; verification Jarvis",
+    "pourquoi": "Merges verifies : docs #260 (e4e46bc5) et #262 (5709dc26) sans redeploiement ; outillage #261 (8341aa4e) apres correction d'un test qui lisait un fichier absent du serveur de CI, redeploiement edfb35c2 du meme cerveau (src_v2 3a3fc50237e5 inchange, canary vert). B72 : la recherche par debut de mot ne relie pas la discipline au metier (orthophonie / orthophoniste) ; par la discipline, 8 diplomes de sante sur 9 renvoient 0 fiche (orthophonie, ergotherapie, psychomotricite, orthoptie, podologie, audioprothese, radiologie, soins infirmiers). Correctif propose (table fermee discipline vers metier), non code, go demande."
+  },
+  {
+    "date": "2026-10-13",
     "titre": "Banc de recette v2i : verdict GELABLE (1 erreur de fait sur 59 contre 5 le 26/09, note 4,21 contre 3,93)",
     "statut": "acte",
     "qui": "Matteo (go 12174, 12212, 12214) ; execution Claudette ; recompte independant Jarvis",
