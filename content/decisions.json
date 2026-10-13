@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-13",
+    "titre": "V2l de Claire en prod (voix directe, routeur deux encarts, reperes)",
+    "statut": "acte",
+    "qui": "Matteo (12398, 12404)",
+    "pourquoi": "Banc v2l reussi selon la regle ecrite avant le run (juge Sonnet 5.5) : erreurs de fait 1 contre 2, references 4,11 contre 3,90, note 4,23 contre 3,99 (ChatGPT 4,11), securite tenue. Reserves acceptees : latence mediane 34 s contre 28, cout +22 %, une fraction fausse (Beaune). Merge #271 4f632b4f, deploiement verifie en ligne (9 empreintes, canary, 3 tours reels). Phrase Mistral toujours hors prod."
+  },
+  {
+    "date": "2026-10-13",
     "titre": "Deux encarts d'aide : complet (3114) si le mal-etre est clair, doux sinon",
     "statut": "acte",
     "qui": "Matteo (12358)",
