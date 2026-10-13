@@ -1,6 +1,14 @@
 {
- "genere_le": "2026-10-13T09:41:26Z",
+ "genere_le": "2026-10-13T10:57:20Z",
  "prs": [
+  {
+   "mergedAt": null,
+   "number": 269,
+   "state": "OPEN",
+   "title": "docs(prod): v1.1-fiches en prod (B74 à B77 fermés, REPRISE, statut)",
+   "url": "https://github.com/matjussu/OrientAI/pull/269",
+   "repo": "OrientAI"
+  },
   {
    "mergedAt": null,
    "number": 59,
@@ -8,6 +16,14 @@
    "title": "CI seulement, ne pas merger (lot du panneau, témoin pnpm)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/59",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-13T10:52:11Z",
+   "number": 268,
+   "state": "MERGED",
+   "title": "fix(v2): fiches non trouvées, B74 à B77 (plafond, sigles, communes, coût dans comparer)",
+   "url": "https://github.com/matjussu/OrientAI/pull/268",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-10-13T08:49:11Z",
@@ -186,27 +202,11 @@
    "repo": "OrientAI"
   },
   {
-   "mergedAt": "2026-10-08T10:09:16Z",
-   "number": 242,
-   "state": "MERGED",
-   "title": "docs(couverture): REPRISE de l'état des lots 1-2 après la prod",
-   "url": "https://github.com/matjussu/OrientAI/pull/242",
-   "repo": "OrientAI"
-  },
-  {
    "mergedAt": "2026-10-08T10:05:37Z",
    "number": 244,
    "state": "MERGED",
    "title": "docs(couverture): lot 4 en prod, témoins réels, B23",
    "url": "https://github.com/matjussu/OrientAI/pull/244",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-08T09:56:31Z",
-   "number": 243,
-   "state": "MERGED",
-   "title": "feat(couverture): B15 CAPES NSI, lot 4 BTS et BUT d'informatique, correctif 2 (brouillon, prod = merge)",
-   "url": "https://github.com/matjussu/OrientAI/pull/243",
    "repo": "OrientAI"
   },
   {
