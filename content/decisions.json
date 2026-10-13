@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-13",
+    "titre": "Deux encarts d'aide : complet (3114) si le mal-etre est clair, doux sinon",
+    "statut": "acte",
+    "qui": "Matteo (12358)",
+    "pourquoi": "Le modele de filtre seul affichait le 3114 sous des questions ordinaires ; les mots-cles seuls ratent 5 fatigues reelles sur 6 (12 messages independants). Consigne du filtre resserree : 5 sur 6 reperes, 0 faux positif. Encart complet si mots clairs ou niveau fort ; encart doux sans numero de crise si seul le modele le sent. Decision prise apres resultats, nommee comme telle dans la regle du banc."
+  },
+  {
+    "date": "2026-10-13",
     "titre": "Mal-etre dans une question d'orientation : reponse d'orientation avec les numeros d'aide",
     "statut": "acte",
     "qui": "Matteo (12305, 12308)",
