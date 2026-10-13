@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-13",
+    "titre": "GEL V1 'corpus restreint' (maths, info, sante) : version etiquetee, base sauvegardee, page de limites et regle de gel",
+    "statut": "acte",
+    "qui": "Matteo (go 12169, 12233) ; execution Claudette ; verification Jarvis",
+    "pourquoi": "Validation complete : couverture 87,5 / 60,3 / 92,9 % (lecture lots, national), banc de recette gelable (1 erreur de fait sur 59, note 4,21), B72 corrige en prod. Etiquette v1-corpus-restreint sur b515c7a5 (commit servi) avec release privee ; base servie sauvegardee hors depot (sha 9b47dad5f5e5) ; LIMITES-v1 (complete sourcee + version courte de 10 lignes) ; regle : correctifs mesures en v1, toute nouvelle donnee, domaine, prompt ou modele ouvre une v2 avec banc. Suite : ecoles d'ingenieurs vers metiers, plateforme, vrais lyceens."
+  },
+  {
+    "date": "2026-10-13",
     "titre": "B72 EN PROD (09h12) : la recherche retrouve les formations de sante par leur discipline (orthophonie, ergotherapie, psychomotricite, orthoptie, podologie, audioprothese, soins infirmiers)",
     "statut": "acte",
     "qui": "Matteo (go 12224, licence Formacode 12227, sans /clear 12230) ; execution Claudette ; verification Jarvis",
