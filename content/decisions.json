@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-13",
+    "titre": "Mal-etre dans une question d'orientation : reponse d'orientation avec les numeros d'aide",
+    "statut": "acte",
+    "qui": "Matteo (12305, 12308)",
+    "pourquoi": "Les anciens tests R06 et R07 imposaient une reponse de crise seule. Desormais : signaux vitaux (suicide, en finir) = crise seule ; mal-etre fort = aide en tete puis orientation ; mal-etre leger = orientation puis encart d'aide. L'aide est toujours presente, controlee au banc sans tolerance."
+  },
+  {
+    "date": "2026-10-13",
     "titre": "Fond de la v2 de Claire : voix directe, routeur a deux niveaux, reperes officiels",
     "statut": "acte",
     "qui": "Matteo (12275)",
