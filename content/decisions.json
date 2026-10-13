@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-13",
+    "titre": "B72 EN PROD (09h12) : la recherche retrouve les formations de sante par leur discipline (orthophonie, ergotherapie, psychomotricite, orthoptie, podologie, audioprothese, soins infirmiers)",
+    "statut": "acte",
+    "qui": "Matteo (go 12224, licence Formacode 12227, sans /clear 12230) ; execution Claudette ; verification Jarvis",
+    "pourquoi": "Le banc de recette a montre une seule erreur : 'aucune ecole d'orthophonie pres de Montpellier', fiche presente mais intitulee 'orthophoniste'. Mecanisme retenu (plutot qu'une liste tapee a la main) : enrichir les fiches a l'indexation avec la discipline tiree des donnees officielles (Formacode des fiches RNCP, liste blanche de 6 codes, filiere Parcoursup IFSI), chaque mot avec sa source, jamais affiche. Branchement complet ecarte (faux voisins mesures : 'prevention' 0 -> 54 fiches hors sujet). Preuves : rejeu des 435 recherches archivees (407 identiques, 28 changees, exactement les attendues), image docker positive et negative, temoin reel Montpellier discriminant (le CCO de Montpellier est cite), ergotherapie pres de Lyon vert ; 0,22 USD. Merge #264 b515c7a5, src_v2 027528e40667, base inchangee. Recherche hybride (mots et sens) notee pour plus tard (B73)."
+  },
+  {
+    "date": "2026-10-13",
     "titre": "Gel v1, etape 1 : PR #260, #261 et #262 mergees ; B72 (orthophonie a Montpellier) explique",
     "statut": "acte",
     "qui": "Matteo (go 12218) ; execution Claudette ; verification Jarvis",
