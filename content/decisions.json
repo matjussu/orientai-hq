@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-10-14",
+    "titre": "Le banc mesure la clarte, puis lot v2m clarte de Claire",
+    "statut": "acte",
+    "qui": "Matteo (12417, 12419, 12421, 12423)",
+    "pourquoi": "Revue de clarte des 79 reponses v2l : 7 chiffres cles par reponse contre 3 chez ChatGPT, 0 tableau, jargon 42/79, 'mes sources' 35/79, sources dans le texte 57/79 ; la longueur suit la quantite lue (correlation 0,6) plus que la question (0,4). Plusieurs defauts sont prescrits par la consigne v7.1 ('tous les chiffres et tous les montants', 'mes sources'), ecrite ainsi parce que le juge recompense la quantite (echec v2k). Nouvelle regle de banc : justesse dure inchangee, juge 'repond a la question posee', controles de clarte par le code, lecture de paires par Matteo. Regles de forme validees : tableaux integres, totaux calcules par le code, pas de jargon ni de mecanique interne, sources affichees par le front, situations decrites sans choisir a la place du lecteur, plus de tirets longs. Etude de faisabilite confiee a Claudette avant 13h."
+  },
+  {
     "date": "2026-10-13",
     "titre": "V2l de Claire en prod (voix directe, routeur deux encarts, reperes)",
     "statut": "acte",
