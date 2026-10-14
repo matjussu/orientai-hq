@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-14",
+    "titre": "Verificateur : chiffres stricts pour la v2m, puis chantier des chiffres designes",
+    "statut": "acte",
+    "qui": "Matteo (12434, 12437, 12440)",
+    "pourquoi": "Mesure sur les 40 chiffres refuses par le verificateur dans les 1ers brouillons v2l : 0 invente, 34 justes mal reconnus (annee lue comme effectif, arrondi, total juste, texte de fiche), 6 approximations au-dela de la regle ; l'erreur de fait de Beaune n'a pas ete attrapee. Corriger au cas par cas est exclu. V2m : arrondis stricts (option A) + correction des 2 faux releves. Chantier suivant : le modele designe, le code ecrit le chiffre (principe etabli en generation de texte a partir de donnees et calcul delegue au code ; forme exacte emergente). Regles d'arrondi : places et frais exacts, % a l'unite ou fraction si ecart <= 2,5 points, candidats exacts sous 1 000, salaires medians 'environ' a la centaine, totaux calcules 'environ' avec hypothese, tableaux et cartes exacts. Etape 1 : mesure gratuite du verificateur sur les archives."
+  },
+  {
+    "date": "2026-10-14",
     "titre": "Le banc mesure la clarte, puis lot v2m clarte de Claire",
     "statut": "acte",
     "qui": "Matteo (12417, 12419, 12421, 12423)",
