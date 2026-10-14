@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-14",
+    "titre": "Maquettes : ecran de conversation et charte du mouvement",
+    "statut": "acte",
+    "qui": "Matteo (seance maquettes du 14/10 au soir, avec Jarvis)",
+    "pourquoi": "Atelier https://claude.ai/artifact/5Wv9AXDJzdF7KF2hmF7bN3 (page 2. Conversation) et prototype https://claude.ai/artifact/YUyfVrcTsh1pB2DgufXKV6. Valide : grande surface de lecture claire, champ flottant en bas sans socle vert (fondu + lueur verte et ocre, version C retenue contre le socle actuel et le socle fin) ; pendant l'attente, le symbole officiel remplace le point de l'etape en cours et s'anime (eclosion : la lumiere part du soleil et gagne les anneaux, la forme reste intacte), il descend d'etape en etape puis se pose sur 'Verifie sur N fiches' et signe la reponse ; pas de phrase sur la duree d'attente ; pas d'icone nouvelle question dans la conversation sur telephone (passer par le menu) ; reponse : l'essentiel en gras d'abord, sources en exposants et pastilles, actions copier/ecouter/signaler, pas de relances suggerees. Charte du mouvement v1 (5 durees, 4 courbes, dosages, table des moments) a reprendre telle quelle a l'implementation ; l'atelier fait foi pour les pixels, le prototype pour le mouvement."
+  },
+  {
+    "date": "2026-10-14",
     "titre": "Maquettes de la plateforme : direction visuelle et home validees",
     "statut": "acte",
     "qui": "Matteo (seance maquettes du 14/10 au soir, avec Jarvis)",
