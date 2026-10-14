@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-10-15",
+    "titre": "Maquettes : plus de tableau dans la conversation, fiche formation visuelle",
+    "statut": "acte",
+    "qui": "Matteo (fin de seance maquettes, nuit du 14 au 15/10)",
+    "pourquoi": "Le tableau n'apportait rien face aux cartes (3 chiffres alignes) et passait mal sur telephone : cartes partout dans la conversation (la regle du lot B '6 formations et plus = tableau' devient 'toujours des cartes'), les 3 chiffres d'une carte choisis par le code selon la question ; comparaison cote a cote plus tard dans Mes possibilites. Fiche formation refaite en reperes visuels (demande de Matteo : moins de paragraphes) : carte de France cliquable avec zoom sur les lieux de la reponse (fond de carte reel a brancher), anneau du taux de proposition + tendance 3 ans, barre des mentions des admis, chiffres de promo, cout en une ligne, insertion ou une ligne si absente ; 'non selective' en etiquette avec definition au toucher ; barre laterale repliee tant que la fiche est ouverte sur ordinateur, feuille du bas sur telephone. Prototype cliquable de la conversation (transition home vers conversation, reflexion animee, reponse, fiche, carte), donnees reelles de la base de prod 9b47dad5f5e5. Sauvegarde des sources : _orientai-ref/maquettes-plateforme-2026-10-14 (README = recapitulatif pour l'implementation)."
+  },
+  {
     "date": "2026-10-14",
     "titre": "Maquettes : ecran de conversation et charte du mouvement",
     "statut": "acte",
