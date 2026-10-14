@@ -1,6 +1,14 @@
 {
- "genere_le": "2026-10-14T09:12:07Z",
+ "genere_le": "2026-10-14T14:48:20Z",
  "prs": [
+  {
+   "mergedAt": null,
+   "number": 274,
+   "state": "OPEN",
+   "title": "feat(v2m): mécanismes back (calculer, Clairière, faux relevés, RUBRIC_V2M, contrôles de clarté)",
+   "url": "https://github.com/matjussu/OrientAI/pull/274",
+   "repo": "OrientAI"
+  },
   {
    "mergedAt": null,
    "number": 59,
@@ -199,14 +207,6 @@
    "state": "MERGED",
    "title": "feat(outils): lot ménage des outils (B24, B29, B34, M3), code seul",
    "url": "https://github.com/matjussu/OrientAI/pull/249",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-09T06:04:40Z",
-   "number": 248,
-   "state": "MERGED",
-   "title": "docs(b26-b30): mise en prod faite, témoins sans rouge",
-   "url": "https://github.com/matjussu/OrientAI/pull/248",
    "repo": "OrientAI"
   },
   {
