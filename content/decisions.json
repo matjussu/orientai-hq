@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-14",
+    "titre": "Maquettes de la plateforme : direction visuelle et home validees",
+    "statut": "acte",
+    "qui": "Matteo (seance maquettes du 14/10 au soir, avec Jarvis)",
+    "pourquoi": "Atelier : https://claude.ai/artifact/5Wv9AXDJzdF7KF2hmF7bN3 (page 1. Home, ordinateur et telephone). Valide : direction 1 'matiere profonde' (fond creme, barre laterale et carte principale en degrade vert foret avec grain, lueur ocre sous le champ) ; typo Atkinson Hyperlegible Next partout (le mot du logo est dessine en Atkinson Hyperlegible) ; logo officiel intact (symbole et mot des SVG, sans recoloration) ; palette du logo ; vous sur l'accueil et pas de choix de profil a la premiere visite ; prenom optionnel garde sur l'appareil, carte de compte en bas a gauche avec reglages ; aucune humaine prenommee Claire dans l'interface ; frise 'Vos dates' en 4 jalons (dates de POC, non officielles) ; calendrier vide sur ordinateur = 3 cartes vers Mes possibilites, Echeances, Rendez-vous ; pages a venir gardees dans la maquette pour montrer la vision ; menu telephone en feuille du bas verte, historique en cartes glissantes. Methode : ordinateur et telephone ensemble, etat par etat, Matteo retouche directement l'atelier."
+  },
+  {
+    "date": "2026-10-14",
     "titre": "Verificateur : chiffres stricts pour la v2m, puis chantier des chiffres designes",
     "statut": "acte",
     "qui": "Matteo (12434, 12437, 12440)",
