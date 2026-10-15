@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-15",
+    "titre": "Maquettes : signalement par le drapeau sous chaque reponse (feuille Signaler, confirmation)",
+    "statut": "acte",
+    "qui": "Matteo (12527 regle et feuille, 12537 validation, confirmation en bas)",
+    "pourquoi": "Une seule regle : la rangee copier / ecouter / drapeau sous chaque reponse de Claire, ordinateur et telephone, crise et hors sujet compris ; aucun lien 'Signaler' dans les lignes de panne. Le drapeau ouvre une feuille du bas (telephone) ou une petite fenetre (ordinateur) : 3 motifs, detail facultatif, seules la question et la reponse concernees partent (confidentialite), identifiant technique joint sans etre affiche. Apres envoi : drapeau plein et 'Merci, c'est transmis.' en bas, pres du champ. Le site actuel (fb1ca08) n'a aucun signalement : enregistrement a creer cote moteur a l'implementation. Atelier, ecrans 4.5 et 4.6."
+  },
+  {
+    "date": "2026-10-15",
     "titre": "Maquettes : pannes validees (reponse incomplete, connexion perdue, Claire indisponible, reponse arretee)",
     "statut": "acte",
     "qui": "Matteo (12510 go principes, 12522 validation des ecrans)",
