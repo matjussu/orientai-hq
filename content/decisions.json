@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-15",
+    "titre": "Maquettes : le detail 'Verifie sur N fiches' s'ouvre sur ce qui a ete verifie, et tout seul sur une absence",
+    "statut": "acte",
+    "qui": "Matteo (12564 go principes et retrait du lien 'Comment Claire verifie', 12571 validation)",
+    "pourquoi": "Toucher 'Verifie sur N fiches' ouvre un panneau sous le badge : en tete 'N chiffres de cette reponse retrouves dans les donnees officielles' (N = chiffres_verifies du moteur, c'est-a-dire les chiffres adosses aux donnees, pas tous les chiffres de la reponse), puis les fiches lues (une ligne cliquable qui ouvre la fiche : etablissement, diplome, ville, Parcoursup 2025), puis les pages officielles consultees avec lien externe. Quand Claire affirme une absence, le panneau s'ouvre tout seul et 'Cherche sans resultat' passe en tete, en pointilles, en nommant la recherche. Pas de lien 'Comment Claire verifie' en bas pour l'instant (a revoir avec la page 'Comment Claire repond ?'). A prevoir a l'implementation : verification() n'envoie pas au site les filtres des recherches ratees, necessaires pour libeller 'en apprentissage, a moins de 30 km de Roubaix'. Donnees reelles du banc v2l (V-SAN-04, V-INF-09). Atelier, page '6. Verifie'."
+  },
+  {
+    "date": "2026-10-15",
     "titre": "Maquettes : Mes possibilites en frise seule, sans comparaison, vocabulaire 'sauvegarder'",
     "statut": "acte",
     "qui": "Matteo (12542 pas de comparaison, 12553 retouches et animation, 12562 validation et retrait des mentions appareil)",
