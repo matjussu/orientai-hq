@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-15",
+    "titre": "Refonte Clairiere : Reglages valide ; Google Agenda pour les visios de l'equipe ; titres generes ; cartes completees au lot 2",
+    "statut": "acte",
+    "qui": "Matteo (12739, 12752)",
+    "pourquoi": "Reglages (prenom, taille du texte, police dyslexie, vos donnees, tout effacer) valide, avec 'Historique efface' + Annuler 8 s apres l'effacement de l'historique. Outil d'agenda des visios avec l'equipe : Google Agenda en direct (0 euro, API freeBusy et evenements, lien Meet), avec un compte Google dedie a Clairiere plutot que les Gmail personnels ; ecartes : Cal.com (24 dollars par mois, donnees aux Etats-Unis, mention moins de 18 ans) et Calendly (pas de deplacement par API). A verifier avant la bascule : lien Meet depuis un compte gratuit, avis d'un juriste sur les rendez-vous avec des mineurs. Titres des conversations : generes par le site (petit modele europeen, moins de 0,0002 dollar par conversation, mesure sur 5 appels), titre neutre 'Conversation' jusqu'a la reponse et pour toujours en cas de crise. Cartes de formation : cout, 'Non selective' et 'Prepa integree' ajoutes au lot 2 avec la fiche (le moteur ne les envoie pas aujourd'hui). Sources numerotees : en attente (reco Jarvis : backlog, pastilles en bas de reponse sans numeros dans le texte)."
+  },
+  {
+    "date": "2026-10-15",
     "titre": "Refonte Clairiere : accueil et Echeances valides ; contraste de tout l'atelier ; filtre Master retire",
     "statut": "acte",
     "qui": "Matteo (12731), audit et propositions Claudette 2 et Jarvis (12711, 12719, 12730)",
