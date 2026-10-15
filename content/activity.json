@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-10-15T18:43:39Z",
+ "genere_le": "2026-10-15T19:29:42Z",
  "prs": [
   {
    "mergedAt": null,
@@ -31,6 +31,30 @@
    "state": "CLOSED",
    "title": "CI seulement, ne pas merger (lot du panneau, témoin pnpm)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/59",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-15T19:29:26Z",
+   "number": 72,
+   "state": "MERGED",
+   "title": "feat(clairiere): Réglages à l'identique de l'atelier, effacement des données (sous-lot 3b)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/72",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-15T19:17:51Z",
+   "number": 73,
+   "state": "MERGED",
+   "title": "fix(clairiere): contraste du texte discret et des placeholders (Matteo 12731)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/73",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-15T19:00:54Z",
+   "number": 71,
+   "state": "MERGED",
+   "title": "test(clairiere): éléments sans paire déclarés nommément dans la garde du décalage",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/71",
    "repo": "OrientAI_Platform"
   },
   {
@@ -375,30 +399,6 @@
    "state": "MERGED",
    "title": "fix(dossier-agc-2026): bloc contacts + fact-check + footnotes 5->7 (QR VivaTech)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/49",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-06-16T16:25:26Z",
-   "number": 48,
-   "state": "MERGED",
-   "title": "feat(recit): câble l'event structured live (rendu riche chat = preview /recit)",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/48",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-06-15T08:58:46Z",
-   "number": 47,
-   "state": "MERGED",
-   "title": "feat(recit): rendu visuel mode récit + itération 1 (formats, liens réels, trajectoire parcours)",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/47",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-05-25T12:47:14Z",
-   "number": 46,
-   "state": "MERGED",
-   "title": "feat(onboarding-gate): exempt /ai-grand-challenge-2026 (public deep link)",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/46",
    "repo": "OrientAI_Platform"
   }
  ]
