@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-10-15T16:06:53Z",
+ "genere_le": "2026-10-15T16:37:40Z",
  "prs": [
   {
    "mergedAt": null,
@@ -11,18 +11,18 @@
   },
   {
    "mergedAt": null,
-   "number": 64,
-   "state": "OPEN",
-   "title": "Refonte Clairière, lot 0 : fondations (coquille et accueil à l'identique de l'atelier)",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/64",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": null,
    "number": 59,
    "state": "CLOSED",
    "title": "CI seulement, ne pas merger (lot du panneau, témoin pnpm)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/59",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-15T16:31:11Z",
+   "number": 64,
+   "state": "MERGED",
+   "title": "Refonte Clairière, lot 0 : fondations (coquille et accueil à l'identique de l'atelier)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/64",
    "repo": "OrientAI_Platform"
   },
   {
