@@ -65,7 +65,7 @@
   {
     "nom": "Clairiere : refonte du design autour de la nouvelle DA et renommage complet",
     "statut": "en_cours",
-    "horizon": "15/10 17h10 : carte de la refonte livree par Claudette et relue par Jarvis (80 ecrans : lot 0 fondations 5, lot 1 coeur 40, lot 2 Mes possibilites et fiche 8, lot 3 Echeances, Rendez-vous version equipe, Reglages ; version CIO hors refonte), comparaison maquette / site au seuil 0 avec temoin qui sait echouer ; lot 0 en cours, PR vers la branche d'integration refonte/clairiere, une seule bascule prod a la fin. (15/10 : maquettes finies ; reportes : Comment Claire repond, Confidentialite)",
+    "horizon": "15/10 18h : lot 0 livre (PR #64 vers refonte/clairiere) et verifie : les 5 ecrans de la coquille identiques a l'atelier au pixel pres (seule exception declaree : la page qui recule derriere le menu telephone), tests verts ; en attente de la validation de Matteo. Ensuite : lot 1 le coeur (avec les contrats moteur) et lot 3 Echeances, Rendez-vous version equipe, Reglages en parallele, puis lot 2 ; une seule bascule prod a la fin. (15/10 : maquettes finies, carte de la refonte faite ; reportes : Comment Claire repond, Confidentialite)",
     "resume": "Refaire tout le design de l'app autour de la direction artistique Clairiere (logos, vert foret, sauge, ocre, creme) et faire tout le renommage OrientAI vers Clairiere a ce moment-la, pas avant. Claire parle a la premiere personne (Matteo 11389 : la personnalite autour du modele, c'est ce qui marche). A prevoir : favicon simplifie (le logo est illisible a 32 px). Pas de depot INPI prevu pour l'instant.",
     "liens": []
   },
