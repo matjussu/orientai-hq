@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-15",
+    "titre": "Maquettes : plus aucun decompte (J-x) nulle part",
+    "statut": "acte",
+    "qui": "Matteo (12612, vocal)",
+    "pourquoi": "'J'aime pas ce rapport de decompte' : un decompte dit la pression, et il n'apporte pas d'information necessaire puisque le calendrier rappelle deja les dates. Retires partout dans l'atelier (version 110) : badges J-x du menu sur toutes les pages, J-x de la tete d'Echeances (corrige la decision Echeances du matin : la date en grand reste, le J-x en petit disparait) et de la confirmation de rendez-vous ; sur la tuile Echeances du menu telephone, 'J-98' devient 'Vos dates', comme ses voisines. Les pages d'exploration archivees restent telles quelles. A l'implementation : aucun compte a rebours dans l'interface. Piste proposee a Matteo, pas encore tranchee : un rappel calme dans l'agenda de l'eleve ('Ajouter a mon agenda' sur les etapes d'Echeances)."
+  },
+  {
+    "date": "2026-10-15",
     "titre": "Maquettes : page Echeances, la prochaine etape en tete puis toute l'annee mois par mois",
     "statut": "acte",
     "qui": "Matteo (12577 go principes et filtres par demarche, 12587 retouches, 12597 validation)",

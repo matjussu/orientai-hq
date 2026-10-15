@@ -65,7 +65,7 @@
   {
     "nom": "Clairiere : refonte du design autour de la nouvelle DA et renommage complet",
     "statut": "en_cours",
-    "horizon": "15/10 midi : Echeances validee dans l'atelier (prochaine etape en tete, frise de l'annee sur ordi, etapes rangees sous le mois de leur date, sans encadre, 'C'est fait' avec Annuler, filtres par demarche) ; prochain : Rendez-vous, Reglages, Comment Claire repond, confidentialite. (15/10 matin : cas sensibles, pannes, signalement par le drapeau, Mes possibilites et detail 'Verifie sur N fiches' valides ; part de femmes retiree de la fiche)",
+    "horizon": "15/10 apres-midi : Rendez-vous en relecture dans l'atelier (CIO choisi depuis une ville, ecran 'en revenant', version avec l'equipe Clairiere en visio avant les conseillers) ; plus aucun decompte nulle part ; prochain : Reglages, Comment Claire repond, confidentialite, puis remise a jour du prototype cliquable. (15/10 : Echeances, cas sensibles, pannes, signalement, Mes possibilites et detail 'Verifie' valides)",
     "resume": "Refaire tout le design de l'app autour de la direction artistique Clairiere (logos, vert foret, sauge, ocre, creme) et faire tout le renommage OrientAI vers Clairiere a ce moment-la, pas avant. Claire parle a la premiere personne (Matteo 11389 : la personnalite autour du modele, c'est ce qui marche). A prevoir : favicon simplifie (le logo est illisible a 32 px). Pas de depot INPI prevu pour l'instant.",
     "liens": []
   },
