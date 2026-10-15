@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-15",
+    "titre": "Maquettes : l'accueil avec un rendez-vous pris montre la visio avec l'equipe",
+    "statut": "acte",
+    "qui": "Matteo (12677, 12678)",
+    "pourquoi": "En prod, Rendez-vous n'existe qu'en version equipe : l'ecran 1.6 garde sa mise en page et reprend le texte de la confirmation 8.5 (ordi, Vos dates : 18 fevr., Visio avec Ella, 18 h 00 ; telephone : 18 fevrier, 18 h 00 : visio avec Ella). Releve par Claudette en faisant la carte. Version CIO de 1.6 gardee pour plus tard. Pose dans la sauvegarde des maquettes, qui fait foi pour ces deux ecrans (la publication dans l'atelier en ligne a ete refusee par les permissions de la session)."
+  },
+  {
+    "date": "2026-10-15",
     "titre": "Refonte Clairiere : branche d'integration et une seule bascule en prod ; Rendez-vous en prod = version avec l'equipe",
     "statut": "acte",
     "qui": "Matteo (12672, 12674)",
