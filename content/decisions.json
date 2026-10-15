@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-15",
+    "titre": "Refonte Clairiere : accueil et Echeances valides ; contraste de tout l'atelier ; filtre Master retire",
+    "statut": "acte",
+    "qui": "Matteo (12731), audit et propositions Claudette 2 et Jarvis (12711, 12719, 12730)",
+    "pourquoi": "Accueil (lot 1a : sans dates, retour, rendez-vous avec Ella, recherche dans vos questions, page Vos questions, mouvement du menu, page du jury supprimee) valide et entre dans la branche d'integration (58e863b). Echeances (lot 3a) valide, entree apres verification d'un defaut de date (page calculee au moment du build). Decisions Echeances : bouton 'Ouvrir etudiant.gouv.fr' pour la rentree et 'Ouvrir MonMaster' pour le master, filtre Master retire (public 16-18 ans), etape passee non cochee qui disparait, message d'annulation 8 s. Accessibilite : tout texte, textes d'exemple des champs compris, atteint au moins 4,5:1 (norme RGAA), fonce au plus proche de la couleur actuelle (audit des 80 ecrans de l'atelier : #6B776E vers #67736A, #7B857D vers #6B756D, #8A948C vers #6F7971 ; le texte d'exemple sur le recapitulatif vert sera mesure sur le fond reel ; carrousel decoratif mais cartes conformes)."
+  },
+  {
+    "date": "2026-10-15",
     "titre": "Lot 1 : budget des tests reels, stockage des signalements, trois textes sans maquette",
     "statut": "acte",
     "qui": "Matteo (12697), propositions Claudette et Jarvis (12695, 12696)",

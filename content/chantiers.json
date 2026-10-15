@@ -65,7 +65,7 @@
   {
     "nom": "Clairiere : refonte du design autour de la nouvelle DA et renommage complet",
     "statut": "en_cours",
-    "horizon": "15/10 18h40 : lot 0 valide par Matteo et entre dans la branche d'integration refonte/clairiere (b63b4af, prod inchangee). Lot 1 le coeur lance chez Claudette (accueil d'abord, puis conversation et Verifie, puis cas sensibles, pannes et Signaler ; ajouts moteur pour crise, signalements, Verifie) et lot 3 chez une seconde Claudette (Echeances, Reglages, Rendez-vous avec l'equipe) en parallele ; lot 2 ensuite. Decisions a venir pour Matteo : nombre de tests reels contre le moteur, stockage des signalements, outil d'agenda. Page du dossier du jury supprimee (12687). Une seule bascule prod a la fin.",
+    "horizon": "15/10 20h10 : accueil (lot 1a) valide et dans la branche d'integration ; Echeances (3a) valide, entree apres une verification de date ; regle de contraste appliquee a l'atelier ; outillage de comparaison durci (comptage strict de tous les pixels, trois angles morts corriges). En cours : ajouts moteur (crise, aide, Verifie) et conversation (lot 1b) chez Claudette, Reglages (3b) chez la seconde Claudette. Une seule bascule prod a la fin.",
     "resume": "Refaire tout le design de l'app autour de la direction artistique Clairiere (logos, vert foret, sauge, ocre, creme) et faire tout le renommage OrientAI vers Clairiere a ce moment-la, pas avant. Claire parle a la premiere personne (Matteo 11389 : la personnalite autour du modele, c'est ce qui marche). A prevoir : favicon simplifie (le logo est illisible a 32 px). Pas de depot INPI prevu pour l'instant.",
     "liens": []
   },
