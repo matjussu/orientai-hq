@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-15",
+    "titre": "Maquettes : page Rendez-vous, un lieu et un creneau, et avant les conseillers un echange avec l'equipe",
+    "statut": "acte",
+    "qui": "Matteo (12600 go principes, 12612 et 12627 retouches, 12614 go equipe, 12635 validation)",
+    "pourquoi": "On choisit un lieu et un creneau, pas une personne : l'eleve tape sa ville ou son code postal (rien n'est tire de la conversation), on montre les 3 CIO les plus proches au nom complet avec distance et premier creneau, plus la visio, et 'Voir les autres CIO' ouvre la liste triee par distance (cas de Paris). Dates a la semaine, 'Voir le mois' deplie le mois entier. Pas d'etoiles ni de nombre de seances (service public), aucun conseiller nomme Claire. Le resume de la conversation prepare pour le conseiller est affiche en entier, modifiable, avec 'Ne rien transmettre' ; rien d'autre des conversations n'est envoye. Une seule page en trois blocs et un recapitulatif avec l'e-mail et Reserver. Confirmation dans le langage d'Echeances (date en grand, Ajouter a mon agenda, Deplacer ou annuler, Retirer le resume). En revenant : le prochain rendez-vous en tete, un seul rendez-vous a venir a la fois. Avant l'arrivee des conseillers (2027), la meme page sert a reserver 20 minutes en visio avec l'equipe (Ella ou Matteo) : on montre tout le parcours pour de vrai et on ouvre un canal direct avec les premiers lyceens, public 16-18 ans (12614). Retires a la demande : 'confidentiel', les phrases d'aide jugees inutiles, la ligne sous les horaires, la mention 'nous ne sommes pas conseillers'. A l'implementation : un vrai outil d'agenda pour les creneaux de l'equipe, la page de confidentialite avant d'ouvrir (e-mail et resume envoyes a l'equipe), le resume vient de la route /api/v1/summarize existante. Ouvert : l'eleve fictif de la demo s'appelle aussi Matteo. Atelier, page '8. Rendez-vous'."
+  },
+  {
+    "date": "2026-10-15",
     "titre": "Maquettes : plus aucun decompte (J-x) nulle part",
     "statut": "acte",
     "qui": "Matteo (12612, vocal)",
