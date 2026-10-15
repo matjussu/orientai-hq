@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-15",
+    "titre": "Lot 1 : budget des tests reels, stockage des signalements, trois textes sans maquette",
+    "statut": "acte",
+    "qui": "Matteo (12697), propositions Claudette et Jarvis (12695, 12696)",
+    "pourquoi": "Tests reels contre le moteur : plafond de 3,50 USD pour tout le lot 1 (mesure sur le banc v2l du 13/10 : 0,0417 USD par tour en moyenne sur 143 tours, 0,15 au maximum ; environ 20 tours prevus, estimation 1,29 USD). Signalements : fichier en ajout seul sur le volume Railway existant du moteur (cout quasi nul), motif, detail, question, reponse, version et heure, sans adresse IP ; conservation 12 mois (questions parfois liees a la sante ou au mal-etre), a ecrire dans la page Confidentialite avant la bascule. Textes : echec d'envoi d'un signalement = 'Le signalement n'est pas parti. Reessayez dans un instant.' ; recherche vide sans filtre dans Verifie = 'Aucune formation dans nos donnees.' ; raccourci Rendez-vous de l'accueil sans dates = 'Echangez 20 minutes en visio avec l'equipe de Clairiere.' (la prod n'a que la version equipe). Deploiement des ajouts moteur sur Railway : toujours sur go de Matteo."
+  },
+  {
+    "date": "2026-10-15",
     "titre": "Refonte Clairiere : les PR d'outillage sans effet visible entrent apres la seule verification de Jarvis",
     "statut": "acte",
     "qui": "Matteo (12693)",
