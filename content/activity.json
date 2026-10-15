@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-10-15T17:16:31Z",
+ "genere_le": "2026-10-15T17:37:35Z",
  "prs": [
   {
    "mergedAt": null,
@@ -23,6 +23,14 @@
    "state": "CLOSED",
    "title": "CI seulement, ne pas merger (lot du panneau, témoin pnpm)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/59",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-15T17:37:04Z",
+   "number": 67,
+   "state": "MERGED",
+   "title": "test(clairiere): compte strict des pixels, décalage sous-pixel déclaré, capture stable",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/67",
    "repo": "OrientAI_Platform"
   },
   {
@@ -391,14 +399,6 @@
    "state": "MERGED",
    "title": "feat(dossier): refonte texte Section 2 Proposition + footer + §psy/conseillers",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/43",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-05-14T19:07:06Z",
-   "number": 42,
-   "state": "MERGED",
-   "title": "feat(favicon): replace Vercel default with OrientAI logo",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/42",
    "repo": "OrientAI_Platform"
   }
  ]
