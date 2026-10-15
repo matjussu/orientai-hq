@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-15",
+    "titre": "Maquettes : page Echeances, la prochaine etape en tete puis toute l'annee mois par mois",
+    "statut": "acte",
+    "qui": "Matteo (12577 go principes et filtres par demarche, 12587 retouches, 12597 validation)",
+    "pourquoi": "Un espace clair pour s'y retrouver (Matteo 12577). En tete, la prochaine etape seule : date en grand, J-x en petit, ton calme en vous, pas de rouge, un bouton vers le site officiel et 'C'est fait'. Sur ordi, une frise de l'annee dessous, une piste par demarche (Parcoursup, Bourse et logement, Rentree), trait ocre pour aujourd'hui. Puis toutes les etapes mois par mois : chaque etape est rangee sous le mois de la date affichee en grand (retouche 12587 : sous 'juillet', des dates de septembre et d'aout genaient la lecture), l'ouverture est dite en petit dans le texte. Pas d'encadre 'attention' (12587 : ca chargeait la page) : l'avertissement de la bourse (apres le 31 mai, le dossier perd sa priorite logement) tient en une phrase dans l'etape. 'C'est fait' en un geste avec Annuler, l'etape va dans 'Deja fait' avec 'Remettre a faire'. Filtres par demarche plutot qu'un choix lyceen/etudiant ; troisieme filtre nomme 'Rentree'. Dates de demo presentees comme officielles (decision du 14/10, POC), alignees sur la frise de la home. Constat prod pour l'implementation (mesure vitest du 15/10, getNextEvent sur TIMELINE_2026, audience lyceen) : le calendrier du site en prod est perime, il affiche 4 dates post-bac et rien sur Parcoursup 2027 ; le calendrier officiel 2027 n'est pas publie (recherche du 15/10, publication habituelle en novembre ou decembre) ; CROSS_FLOW_WARNINGS defini mais affiche nulle part, reminderWindow inutilise. Avant de vrais lyceens, il faudra remplacer les dates de demo par le calendrier officiel des sa publication. Atelier, page '7. Echeances'."
+  },
+  {
+    "date": "2026-10-15",
     "titre": "Maquettes : le detail 'Verifie sur N fiches' s'ouvre sur ce qui a ete verifie, et tout seul sur une absence",
     "statut": "acte",
     "qui": "Matteo (12564 go principes et retrait du lien 'Comment Claire verifie', 12571 validation)",
