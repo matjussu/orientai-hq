@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-15",
+    "titre": "Maquettes : cas sensibles valides (crise, encart d'aide, phrase douce, hors sujet)",
+    "statut": "acte",
+    "qui": "Matteo (12493 principes et reco crise, 12508 validation des ecrans)",
+    "pourquoi": "Dessines sur ce que fait le moteur de prod (routeur v2l : crise en court-circuit, encart complet en tete pour un mal-etre fort et a la fin pour un leger, phrase douce sans numero, hors sujet fige). Presentation seule, textes du moteur inchanges. Aide en carte couleur sable, chaque numero sur une ligne touchable avec bouton d'appel ; encart toujours hors de la reponse de Claire (au-dessus pour fort, apres les sources pour leger) puisque Claire ne le verifie pas. Crise : les 6 numeros au meme niveau, le 15 en premier (la crise couvre aussi violences et harcelement, ou le bon numero n'est pas le 3114) ; titre neutre 'Conversation', pas de badge Verifie ; sur telephone la liste defile (pas de compactage, 12508). Phrase douce en italique sans cadre. Hors sujet sans badge. Bascule Cartes/Tableau retiree de l'ecran 2.3. Atelier, page '3. Cas sensibles' : https://claude.ai/artifact/5Wv9AXDJzdF7KF2hmF7bN3"
+  },
+  {
+    "date": "2026-10-15",
     "titre": "Maquettes : la part de femmes n'apparait pas dans la fiche formation",
     "statut": "acte",
     "qui": "Matteo (12491, reprise de la seance maquettes le 15/10 au matin)",
