@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-15",
+    "titre": "Refonte Clairiere : les PR d'outillage sans effet visible entrent apres la seule verification de Jarvis",
+    "statut": "acte",
+    "qui": "Matteo (12693)",
+    "pourquoi": "Deux Claudette travaillent en parallele (lot 1 et lot 3) et partagent l'outil de comparaison maquette / site. Les PR qui ne changent aucun ecran (outillage de test, harnais) entrent dans la branche d'integration refonte/clairiere apres la verification de Jarvis, sans passer par Matteo. Tout ce qui change un ecran reste soumis a sa validation, planche a l'appui. La prod n'est jamais touchee. Premier cas : le harnais range par lot (un manifeste et un fichier d'etats par lot) pour eviter un conflit garanti entre les deux lots."
+  },
+  {
+    "date": "2026-10-15",
     "titre": "Maquettes : l'accueil avec un rendez-vous pris montre la visio avec l'equipe",
     "statut": "acte",
     "qui": "Matteo (12677, 12678)",
