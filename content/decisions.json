@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-15",
+    "titre": "Maquettes : accueil avec rendez-vous et recherche dans l'historique ; pages reportees ; prototype non remis a jour",
+    "statut": "acte",
+    "qui": "Matteo (12654, 12656, 12662)",
+    "pourquoi": "Deux etats de l'accueil valides : un rendez-vous pris devient la date proche de 'Vos dates' (ordi) et la carte 'Votre rendez-vous' (telephone, mois en entier) ; la loupe de 'Vos questions' cherche dans les titres et le texte des conversations gardees sur l'appareil (ordi : champ dans la barre laterale ; telephone : page 'Vos questions' ouverte par 'Tout voir'). Reportes : la page 'Comment Claire repond ?' (12654, matiere prete : fiche de prod 'Comment je fonctionne' et version courte de docs/LIMITES-v1.md), la page Confidentialite (12656, beaucoup a definir avant ; verifier d'abord ce que la prod sert sur Mistral). Ecarte pour l'instant : 'Ajouter a mon agenda' sur les etapes d'Echeances (12656). Prototype cliquable : pas de remise a jour si l'on passe a l'implementation ; seul l'onglet 'Charte du mouvement' reste la reference, l'atelier fait foi pour les ecrans (avertissement ecrit dans le README des maquettes). Atelier version 116."
+  },
+  {
+    "date": "2026-10-15",
     "titre": "Maquettes : page Reglages courte, le prenom, la lecture, vos donnees",
     "statut": "acte",
     "qui": "Matteo (12637 go principes et ecran tres grand, 12647 retouches, 12652 validation)",
