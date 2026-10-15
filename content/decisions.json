@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-15",
+    "titre": "Maquettes : Mes possibilites en frise seule, sans comparaison, vocabulaire 'sauvegarder'",
+    "statut": "acte",
+    "qui": "Matteo (12542 pas de comparaison, 12553 retouches et animation, 12562 validation et retrait des mentions appareil)",
+    "pourquoi": "La comparaison cote a cote (decidee le 14/10 pour cette page) est supprimee : l'eleve compare en demandant a Claire, qui repond en cartes. Mes possibilites = frise par annees (1re a 5e puis Ensuite), une barre par formation sauvegardee (nom, lieu, places, part ayant recu une proposition ; couleur par type), suites possibles en pointilles pour chaque formation (reperes generaux du site actuel, presentes comme tels), croix pour retirer, toucher pour ouvrir la fiche. Telephone : une formation par ligne avec une piste alignee sur la regle des annees. Page vide : cartes de formations reelles qui defilent (signet qui se remplit, repli si animations reduites) et bouton vers Claire. Une seule formation : frise + invitation a demander d'autres voies a Claire. Pas de phrase d'en-tete ni de mention 'sur cet appareil' (retirees aussi de la home ; l'information ira une fois dans Reglages). 'Garder' devient 'Sauvegarder' partout (fiche, signets, compteur, panne). Atelier, page '5. Mes possibilites'."
+  },
+  {
+    "date": "2026-10-15",
     "titre": "Maquettes : signalement par le drapeau sous chaque reponse (feuille Signaler, confirmation)",
     "statut": "acte",
     "qui": "Matteo (12527 regle et feuille, 12537 validation, confirmation en bas)",
