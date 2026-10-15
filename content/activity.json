@@ -1,6 +1,22 @@
 {
- "genere_le": "2026-10-15T18:09:57Z",
+ "genere_le": "2026-10-15T18:43:39Z",
  "prs": [
+  {
+   "mergedAt": null,
+   "number": 276,
+   "state": "OPEN",
+   "title": "feat(api): refonte Clairière, M2 : POST /v2/signalements (contrat C3)",
+   "url": "https://github.com/matjussu/OrientAI/pull/276",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": null,
+   "number": 275,
+   "state": "OPEN",
+   "title": "feat(api): refonte Clairière, M1 : champs ajoutés à done (C1, C2, C4, tour_id)",
+   "url": "https://github.com/matjussu/OrientAI/pull/275",
+   "repo": "OrientAI"
+  },
   {
    "mergedAt": null,
    "number": 274,
@@ -11,18 +27,18 @@
   },
   {
    "mergedAt": null,
-   "number": 70,
-   "state": "OPEN",
-   "title": "feat(clairiere): Échéances à l'identique de l'atelier (sous-lot 3a)",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/70",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": null,
    "number": 59,
    "state": "CLOSED",
    "title": "CI seulement, ne pas merger (lot du panneau, témoin pnpm)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/59",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-15T18:43:07Z",
+   "number": 70,
+   "state": "MERGED",
+   "title": "feat(clairiere): Échéances à l'identique de l'atelier (sous-lot 3a)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/70",
    "repo": "OrientAI_Platform"
   },
   {
@@ -247,22 +263,6 @@
    "state": "MERGED",
    "title": "feat(prepas): chaîne d'une prépa jusqu'aux banques et écoles, B31, B36 (lot prépas, go 12016)",
    "url": "https://github.com/matjussu/OrientAI/pull/251",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-09T09:44:37Z",
-   "number": 250,
-   "state": "MERGED",
-   "title": "docs(menage): lot ménage en prod, témoins, écart du témoin négatif",
-   "url": "https://github.com/matjussu/OrientAI/pull/250",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-09T09:36:15Z",
-   "number": 249,
-   "state": "MERGED",
-   "title": "feat(outils): lot ménage des outils (B24, B29, B34, M3), code seul",
-   "url": "https://github.com/matjussu/OrientAI/pull/249",
    "repo": "OrientAI"
   },
   {
