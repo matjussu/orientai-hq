@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-15",
+    "titre": "Maquettes : page Reglages courte, le prenom, la lecture, vos donnees",
+    "statut": "acte",
+    "qui": "Matteo (12637 go principes et ecran tres grand, 12647 retouches, 12652 validation)",
+    "pourquoi": "Une page courte ouverte par la roue de la carte de compte : Vous (le prenom seul, modifiable, Retirer ; pas de choix lyceen/etudiant), Lecture (taille du texte en trois crans, Normal / Grand / Tres grand, et police adaptee a la dyslexie), Vos donnees (une seule phrase, de Matteo : 'Vos questions, vos formations sauvegardees et vos reglages sont stockes sur votre appareil', puis 'Effacer l'historique des questions' et 'Tout effacer sur cet appareil' avec une confirmation qui dit ce qui sera efface), A propos (Comment Claire repond ?, Confidentialite, Accessibilite). Retires par rapport au panneau Accessibilite du site actuel : la 'lecture facilitee' (elle promettait dans l'interface une reformulation 'Sprint 14' jamais faite), la synthese vocale (Ecouter est sous chaque reponse) et 'reponses d'un seul bloc' (12647). A l'implementation : afficher la reponse d'un bloc quand le systeme demande moins d'animations (prefers-reduced-motion) et l'annoncer une fois complete aux lecteurs d'ecran ; espace insecable entre un nombre et son unite ('178 €' se coupait en tres grand) ; le site actuel n'a aucune fonction pour effacer ses donnees, a creer. Atelier, page '9. Reglages'."
+  },
+  {
+    "date": "2026-10-15",
     "titre": "Maquettes : page Rendez-vous, un lieu et un creneau, et avant les conseillers un echange avec l'equipe",
     "statut": "acte",
     "qui": "Matteo (12600 go principes, 12612 et 12627 retouches, 12614 go equipe, 12635 validation)",
