@@ -3,8 +3,8 @@
     "date": "2026-10-15",
     "titre": "Refonte Clairiere : branche d'integration et une seule bascule en prod ; Rendez-vous en prod = version avec l'equipe",
     "statut": "acte",
-    "qui": "Matteo (12672)",
-    "pourquoi": "Chaque lot entre dans la branche d'integration refonte/clairiere apres validation de Matteo, avec son apercu en ligne ; la prod bascule une seule fois a la fin, pour ne jamais montrer un site qui melange la nouvelle coquille et les anciennes pages. Branchement au moteur : ecrans sans source reelle faits a l'identique sur une source provisoire, a trancher avant la bascule. Rendez-vous : la version en prod est celle avec l'equipe (ecrans 8.4 et 8.5, visio de 20 minutes avec Ella ou Matteo) ; la version CIO attend des conseillers. Pour l'ouvrir en vrai : un outil d'agenda reel (vrais creneaux libres, reservation dans les agendas avec lien visio), choix au lot 3, et la page Confidentialite avant (e-mail et resume transmis). Ouvert : construire la version CIO plus tard (reco Jarvis 12673)."
+    "qui": "Matteo (12672, 12674)",
+    "pourquoi": "Chaque lot entre dans la branche d'integration refonte/clairiere apres validation de Matteo, avec son apercu en ligne ; la prod bascule une seule fois a la fin, pour ne jamais montrer un site qui melange la nouvelle coquille et les anciennes pages. Branchement au moteur : ecrans sans source reelle faits a l'identique sur une source provisoire, a trancher avant la bascule. Rendez-vous : la version en prod est celle avec l'equipe (ecrans 8.4 et 8.5, visio de 20 minutes avec Ella ou Matteo) ; la version CIO attend des conseillers. Pour l'ouvrir en vrai : un outil d'agenda reel (vrais creneaux libres, reservation dans les agendas avec lien visio), choix au lot 3, et la page Confidentialite avant (e-mail et resume transmis). Version CIO construite plus tard, hors refonte ; outil d'agenda choisi au lot 3 (12674, reco Jarvis 12673)."
   },
   {
     "date": "2026-10-15",
