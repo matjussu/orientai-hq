@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-15",
+    "titre": "Maquettes : pannes validees (reponse incomplete, connexion perdue, Claire indisponible, reponse arretee)",
+    "statut": "acte",
+    "qui": "Matteo (12510 go principes, 12522 validation des ecrans)",
+    "pourquoi": "Dessinees sur le comportement de prod (moteur v2l : reponse de secours a l'echeance de 120 s, erreurs ORIENTIA_TIMEOUT / MODELE_EN_PANNE / INTERNAL ; site fb1ca08 : encadre rouge avec message technique brut). Jamais de rouge ni de message technique : une phrase calme et une seule action. Reponse incomplete = la reponse de secours de Claire, ce qui est verifie en cartes, bouton 'Reprendre la question'. Connexion perdue, Claire indisponible, reponse arretee = une ligne sous la question (icone ocre, un bouton), la question reste. Messages d'interface en 'vous'. Le bouton Arreter existait deja (ecran 2.1). En suspens (12523) : regle unique pour 'Signaler' et feuille de signalement (4.5). Atelier, page '4. Pannes' : https://claude.ai/artifact/5Wv9AXDJzdF7KF2hmF7bN3"
+  },
+  {
+    "date": "2026-10-15",
     "titre": "Maquettes : cas sensibles valides (crise, encart d'aide, phrase douce, hors sujet)",
     "statut": "acte",
     "qui": "Matteo (12493 principes et reco crise, 12508 validation des ecrans)",
