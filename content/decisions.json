@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-15",
+    "titre": "Implementation de l'interface Clairiere lancee : l'atelier comme specification mesuree",
+    "statut": "acte",
+    "qui": "Matteo (12669), methode Jarvis (12670)",
+    "pourquoi": "Matteo veut exactement la meme plateforme que les maquettes, branchee au moteur. Methode : Claudette part des fichiers de l'atelier (clairiere.css et chaque ecran), pas des captures ; chaque ecran code est capture a la taille de son artboard avec les memes donnees et compare cote a cote a la maquette (Jarvis compare avant Matteo, page de revue par lot) ; chaque ecran est aussi joue en vrai contre le moteur. Ordre : carte ecran par ecran (80 ecrans), lot 0 fondations et renommage, lot 1 le coeur avec les 3 ajouts moteur, lot 2 Mes possibilites et fiche, lot 3 Echeances, Rendez-vous, Reglages ; lots 1 et 3 en parallele apres le lot 0 (propose). Propose, en attente de Matteo : une branche d'integration Clairiere et une seule bascule en prod (le site en ligne ne doit pas melanger nouvelle coquille et anciennes pages). Pas de source aujourd'hui pour le calendrier Parcoursup 2027 ni pour un agenda reel CIO / visio equipe : ecrans faits a l'identique sur une source provisoire, a trancher avant la bascule. Ordre 2026-10-15-1634 dispatche a Claudette (ack 16h35)."
+  },
+  {
+    "date": "2026-10-15",
     "titre": "Maquettes : accueil avec rendez-vous et recherche dans l'historique ; pages reportees ; prototype non remis a jour",
     "statut": "acte",
     "qui": "Matteo (12654, 12656, 12662)",
