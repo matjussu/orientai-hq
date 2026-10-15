@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-15",
+    "titre": "Moteur M1 en prod ; sources numerotees au backlog ; Rendez-vous valide",
+    "statut": "acte",
+    "qui": "Matteo (12769)",
+    "pourquoi": "M1 (ajouts au moteur pour la nouvelle interface : numeros de crise et d'aide en liste, detail de Verifie, identifiant de reponse) fusionne par Matteo lui-meme (PR #275, 094f628) et deploye par Railway (vert a 20:57 UTC) ; canary /health vert : version v2l et empreintes inchangees, le coeur de Claire n'est pas touche. Sources numerotees dans le texte : au backlog (le moteur ne les fournit pas ; une journee cote moteur, une heure cote site le jour venu) ; le site garde le texte tel que Claire l'ecrit avec les pastilles de sources en bas. Rendez-vous avec l'equipe valide, avec l'en-tete aligne sur l'invitation : 'echangez 20 minutes en visio avec l'equipe de Clairiere'. Grille des creneaux : lundi a vendredi 17 h 30, 18 h, 18 h 30, 24 h a l'avance, 14 jours."
+  },
+  {
+    "date": "2026-10-15",
     "titre": "Refonte Clairiere : Reglages valide ; Google Agenda pour les visios de l'equipe ; titres generes ; cartes completees au lot 2",
     "statut": "acte",
     "qui": "Matteo (12739, 12752)",
