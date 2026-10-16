@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-10-16T17:16:17Z",
+ "genere_le": "2026-10-16T19:14:23Z",
  "prs": [
   {
    "mergedAt": null,
@@ -8,6 +8,14 @@
    "title": "feat(v2m): mécanismes back (calculer, Clairière, faux relevés, RUBRIC_V2M, contrôles de clarté)",
    "url": "https://github.com/matjussu/OrientAI/pull/274",
    "repo": "OrientAI"
+  },
+  {
+   "mergedAt": null,
+   "number": 106,
+   "state": "OPEN",
+   "title": "test(clairiere): harnais de la vue agrandie avec une fiche réelle",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/106",
+   "repo": "OrientAI_Platform"
   },
   {
    "mergedAt": "2026-10-16T17:14:57Z",
@@ -223,14 +231,6 @@
    "state": "MERGED",
    "title": "Clairière : le toast d'Échéances à la place de sonner dans le parcours",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/82",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-10-16T07:24:37Z",
-   "number": 81,
-   "state": "MERGED",
-   "title": "Clairière lot 2 : contrat C5-bis, insertion de l'établissement (Q7 B)",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/81",
    "repo": "OrientAI_Platform"
   },
   {
