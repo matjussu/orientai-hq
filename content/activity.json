@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-10-16T06:52:55Z",
+ "genere_le": "2026-10-16T07:06:39Z",
  "prs": [
   {
    "mergedAt": null,
@@ -19,18 +19,18 @@
   },
   {
    "mergedAt": null,
-   "number": 78,
-   "state": "OPEN",
-   "title": "Clairière lot 2b : Mes possibilités 5.1 à 5.3, couleurs par famille, « Tout effacer » accessible",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/78",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": null,
    "number": 59,
    "state": "CLOSED",
    "title": "CI seulement, ne pas merger (lot du panneau, témoin pnpm)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/59",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-16T07:06:15Z",
+   "number": 78,
+   "state": "MERGED",
+   "title": "Clairière lot 2b : Mes possibilités 5.1 à 5.3, couleurs par famille, « Tout effacer » accessible",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/78",
    "repo": "OrientAI_Platform"
   },
   {
