@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-10-16T07:06:39Z",
+ "genere_le": "2026-10-16T07:48:56Z",
  "prs": [
   {
    "mergedAt": null,
@@ -11,18 +11,26 @@
   },
   {
    "mergedAt": null,
+   "number": 59,
+   "state": "CLOSED",
+   "title": "CI seulement, ne pas merger (lot du panneau, témoin pnpm)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/59",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-16T07:48:17Z",
    "number": 80,
-   "state": "OPEN",
+   "state": "MERGED",
    "title": "Clairière 3d : texte très grand dans la conversation (9.3)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/80",
    "repo": "OrientAI_Platform"
   },
   {
-   "mergedAt": null,
-   "number": 59,
-   "state": "CLOSED",
-   "title": "CI seulement, ne pas merger (lot du panneau, témoin pnpm)",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/59",
+   "mergedAt": "2026-10-16T07:24:37Z",
+   "number": 81,
+   "state": "MERGED",
+   "title": "Clairière lot 2 : contrat C5-bis, insertion de l'établissement (Q7 B)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/81",
    "repo": "OrientAI_Platform"
   },
   {
@@ -391,14 +399,6 @@
    "state": "MERGED",
    "title": "feat(panneau): lot du panneau P2, panneau de fiche, signets, stockage",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/57",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-10-01T18:23:08Z",
-   "number": 56,
-   "state": "MERGED",
-   "title": "chore(verif): vérif de prod du lot B (FORME=1) et captures des tours réels",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/56",
    "repo": "OrientAI_Platform"
   }
  ]

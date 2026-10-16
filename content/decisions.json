@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-16",
+    "titre": "Tres grand texte valide ; un seul toast partout ; fond de carte au zoom 11 sur un stockage Vercel public",
+    "statut": "acte",
+    "qui": "Matteo (12838)",
+    "pourquoi": "9.3 (tres grand texte dans la conversation) identique a l'atelier, integre. L'ancien toast noir des cartes est remplace par celui d'Echeances : un seul style dans le site. Fond de carte : l'offre gratuite Vercel (1 Go de stockage, 10 Go de transfert par mois, coupure 30 jours au-dela, fichier de plus de 512 Mo jamais en cache) exclut l'extrait de 1,2 Go ; retenu l'extrait France au zoom 11 (487 Mo, echelle d'une ville), dans un stockage public non relie au projet ; la fiche s'affiche sans carte si le stockage est coupe."
+  },
+  {
+    "date": "2026-10-16",
     "titre": "Mes possibilites valide avec 3 recos ; transition entre toutes les pages ; test d'ecriture des signalements dans /health",
     "statut": "acte",
     "qui": "Matteo (12823, 12825)",
