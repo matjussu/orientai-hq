@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-10-15T20:58:33Z",
+ "genere_le": "2026-10-16T05:53:58Z",
  "prs": [
   {
    "mergedAt": null,
@@ -19,10 +19,10 @@
   },
   {
    "mergedAt": null,
-   "number": 74,
+   "number": 76,
    "state": "OPEN",
-   "title": "feat(clairiere): Rendez-vous version équipe à l'identique de l'atelier (sous-lot 3c)",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/74",
+   "title": "docs(clairiere): lot 2, phase A (carte, contrat C5, couverture, Q7, fond de carte)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/76",
    "repo": "OrientAI_Platform"
   },
   {
@@ -31,6 +31,30 @@
    "state": "CLOSED",
    "title": "CI seulement, ne pas merger (lot du panneau, témoin pnpm)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/59",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-16T05:53:21Z",
+   "number": 77,
+   "state": "MERGED",
+   "title": "feat(clairiere): sous-lot 1c, cas sensibles, pannes et Signaler",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/77",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-16T05:46:13Z",
+   "number": 75,
+   "state": "MERGED",
+   "title": "feat(clairiere): lot 1b, la conversation et Vérifié",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/75",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-15T21:18:16Z",
+   "number": 74,
+   "state": "MERGED",
+   "title": "feat(clairiere): Rendez-vous version équipe à l'identique de l'atelier (sous-lot 3c)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/74",
    "repo": "OrientAI_Platform"
   },
   {
@@ -375,30 +399,6 @@
    "state": "MERGED",
    "title": "feat(v2): branchement du cerveau v2 (lot 2, ne pas merger avant le go)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/53",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-09-28T14:56:35Z",
-   "number": 52,
-   "state": "MERGED",
-   "title": "chore(scripts): versionne 3 scripts de vérification Playwright",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/52",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-07-15T13:35:39Z",
-   "number": 51,
-   "state": "MERGED",
-   "title": "H0 quick wins confiance : encart crise, seuil faithfulness, consentement resume, seed aligne",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/51",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-06-20T08:02:56Z",
-   "number": 50,
-   "state": "MERGED",
-   "title": "feat(home): encadré prototype + bouton Nous contacter (état vide) + ancre #contact",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/50",
    "repo": "OrientAI_Platform"
   }
  ]

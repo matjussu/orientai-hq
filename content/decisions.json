@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-10-16",
+    "titre": "Lot 1 valide : conversation, Verifie, cas sensibles, pannes, Signaler ; couleurs par famille ; lot 2 tranche",
+    "statut": "acte",
+    "qui": "Matteo (12803, 12807)",
+    "pourquoi": "Conversation et Verifie (1b) et cas sensibles, pannes, Signaler (1c) valides et dans la branche d'integration (4eaf8bf puis 0c37444), dont : cartes de 3.4 sous l'essentiel (le moteur ne donne pas leur place), etats sans maquette (secours sans donnees, signalement non parti, question restee sans reponse), defaut corrige (2e question d'une conversation annulee). M2 (signalements) : go pour la prod. Adresse du moteur sur les apercus Vercel : non, controle reel de M1 abandonne (canary et vecteurs suffisent). Lot 2 : insertion avec les chiffres de l'etablissement seulement, en mots ; fond de carte heberge chez nous (MapLibre + PMTiles, aucune IP d'eleve chez un tiers) ; couleurs par famille (universite vert, etudes courtes pro ocre, ecoles et prepas greige, sante ardoise clair neuve, autre blanc borde ; LAS avec la sante). Coupure de la nuit : WSL arrete a 02:00 (arret programme cote Windows, comme le 13/10), rien de perdu dans git."
+  },
+  {
     "date": "2026-10-15",
     "titre": "Moteur M1 en prod ; sources numerotees au backlog ; Rendez-vous valide",
     "statut": "acte",
