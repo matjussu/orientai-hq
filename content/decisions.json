@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-16",
+    "titre": "Fiche formation, transitions et noms lisibles integres ; perimetre de la mise en prod fixe",
+    "statut": "acte",
+    "qui": "Matteo (12865, 12867, 12872, 12874)",
+    "pourquoi": "Recos validees en bloc : fiche 2.4 (taux d'insertion en pourcentage et non « 1 sur 3 », cout « X EUR par an » ou bloc absent, apprentissage sans taux, outre-mer sans vignette, definition de « Non selective » reprise de Parcoursup, une seule fiche en colonne aussi depuis Mes possibilites) ; transitions (etapes de Claire affichees apres la montee de la question, delai de 23 a 60 ms accepte, fondu croise). Noms des formations : regle du site (decision 11169) appliquee partout, sans tiret ni ville en double, « LAS » lu dans la donnee (verifie sur Parcoursup) ; les comparaisons a l'atelier utilisaient des textes ecrits a la main, d'ou un passage sur donnees reelles de toutes les pages avant la mise en prod. Perimetre : apres la mise en prod (plateforme utilisee par personne) l'agenda reel des visios, les pages Confidentialite et « Comment Claire repond ? », l'encadre Prototype, la mention des dates Parcoursup 2027 ; Rendez-vous garde ses creneaux fictifs, a regler avant toute diffusion publique. Avant : ecrans finis, defauts bloquants des donnees reelles, limite de debit sans adresse IP, retrait des anciens ecrans, offre Vercel a verifier. Matteo teste ensuite la prod a distance."
+  },
+  {
+    "date": "2026-10-16",
     "titre": "Tres grand texte valide ; un seul toast partout ; fond de carte au zoom 11 sur un stockage Vercel public",
     "statut": "acte",
     "qui": "Matteo (12838)",
