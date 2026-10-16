@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-10-16T19:14:23Z",
+ "genere_le": "2026-10-16T20:50:25Z",
  "prs": [
   {
    "mergedAt": null,
@@ -8,6 +8,14 @@
    "title": "feat(v2m): mécanismes back (calculer, Clairière, faux relevés, RUBRIC_V2M, contrôles de clarté)",
    "url": "https://github.com/matjussu/OrientAI/pull/274",
    "repo": "OrientAI"
+  },
+  {
+   "mergedAt": null,
+   "number": 107,
+   "state": "OPEN",
+   "title": "Fluidité, étape 1 : diagnostic mesuré et défauts du téléphone",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/107",
+   "repo": "OrientAI_Platform"
   },
   {
    "mergedAt": null,
@@ -223,14 +231,6 @@
    "state": "MERGED",
    "title": "feat(clairiere): sous-lot mouvement, transitions de navigation (question et pages)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/84",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-10-16T08:14:02Z",
-   "number": 82,
-   "state": "MERGED",
-   "title": "Clairière : le toast d'Échéances à la place de sonner dans le parcours",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/82",
    "repo": "OrientAI_Platform"
   },
   {
