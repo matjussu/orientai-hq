@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-16",
+    "titre": "Mes possibilites valide avec 3 recos ; transition entre toutes les pages ; test d'ecriture des signalements dans /health",
+    "statut": "acte",
+    "qui": "Matteo (12823, 12825)",
+    "pourquoi": "Mes possibilites (#78) : toast de retrait au style d'Echeances et aux couleurs de Clairiere (l'ancien toast noir sort de la charte), barre d'1 an (PASS) qui garde sa longueur avec le lieu et les chiffres sur une ligne dessous, formation sans duree et filtres non repris tels quels. Mouvement : drapeau View Transitions de Next active ; en plus de la charte (qui ne definissait pas le passage d'une page a l'autre), une transition identique et sobre sur le contenu de toutes les pages, barre immobile, rien en mouvement reduit, video montree avant integration. Canary : le temoin d'ecriture du volume des signalements n'a pas pu etre mesure en prod, il devient un champ de /health lu par le canary, livre avec la PR moteur C5. #79 (docs BACKLOG) fusionnee dans la branche d'integration (f45f646)."
+  },
+  {
+    "date": "2026-10-16",
     "titre": "Lot 1 valide : conversation, Verifie, cas sensibles, pannes, Signaler ; couleurs par famille ; lot 2 tranche",
     "statut": "acte",
     "qui": "Matteo (12803, 12807)",

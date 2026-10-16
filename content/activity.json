@@ -1,14 +1,6 @@
 {
- "genere_le": "2026-10-16T05:53:58Z",
+ "genere_le": "2026-10-16T06:52:55Z",
  "prs": [
-  {
-   "mergedAt": null,
-   "number": 276,
-   "state": "OPEN",
-   "title": "feat(api): refonte Clairière, M2 : POST /v2/signalements (contrat C3)",
-   "url": "https://github.com/matjussu/OrientAI/pull/276",
-   "repo": "OrientAI"
-  },
   {
    "mergedAt": null,
    "number": 274,
@@ -19,10 +11,18 @@
   },
   {
    "mergedAt": null,
-   "number": 76,
+   "number": 80,
    "state": "OPEN",
-   "title": "docs(clairiere): lot 2, phase A (carte, contrat C5, couverture, Q7, fond de carte)",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/76",
+   "title": "Clairière 3d : texte très grand dans la conversation (9.3)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/80",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": null,
+   "number": 78,
+   "state": "OPEN",
+   "title": "Clairière lot 2b : Mes possibilités 5.1 à 5.3, couleurs par famille, « Tout effacer » accessible",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/78",
    "repo": "OrientAI_Platform"
   },
   {
@@ -32,6 +32,30 @@
    "title": "CI seulement, ne pas merger (lot du panneau, témoin pnpm)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/59",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-16T06:51:44Z",
+   "number": 79,
+   "state": "MERGED",
+   "title": "docs(clairiere): BACKLOG, M1 contrôle abandonné (12803), M2 déployé",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/79",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-16T06:34:52Z",
+   "number": 76,
+   "state": "MERGED",
+   "title": "docs(clairiere): lot 2, phase A (carte, contrat C5, couverture, Q7, fond de carte)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/76",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-16T06:29:21Z",
+   "number": 276,
+   "state": "MERGED",
+   "title": "feat(api): refonte Clairière, M2 : POST /v2/signalements (contrat C3)",
+   "url": "https://github.com/matjussu/OrientAI/pull/276",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-10-16T05:53:21Z",
@@ -375,30 +399,6 @@
    "state": "MERGED",
    "title": "chore(verif): vérif de prod du lot B (FORME=1) et captures des tours réels",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/56",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-10-01T17:57:15Z",
-   "number": 55,
-   "state": "MERGED",
-   "title": "feat(forme): lot B front, blocs de formations, animation A, ligne « Vérifié » (OrientIA ordre 2026-10-01-1750)",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/55",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-10-01T12:51:31Z",
-   "number": 54,
-   "state": "MERGED",
-   "title": "feat(relais): lot 3, retrait du v1 (OrientIA, décision 11043)",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/54",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-09-28T17:39:37Z",
-   "number": 53,
-   "state": "MERGED",
-   "title": "feat(v2): branchement du cerveau v2 (lot 2, ne pas merger avant le go)",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/53",
    "repo": "OrientAI_Platform"
   }
  ]
