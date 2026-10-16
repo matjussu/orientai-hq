@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-16",
+    "titre": "Fond de carte de la fiche en ligne",
+    "statut": "acte",
+    "qui": "Matteo (12921, 12928)",
+    "pourquoi": "La petite carte de la fiche reste le dessin de l'atelier et ouvre la vue agrandie du prototype, avec la vraie carte (OpenStreetMap, extrait France au zoom 11, 487 Mo, heberge chez nous sur Vercel Blob a Paris), chargee seulement au clic. Une ouverture : environ 768 Ko servis par le cache, 0 operation Blob ; sans le stockage, la carte simple s'affiche sans erreur. Pas de lien vers Plans ni d'epingle cliquable (rien n'envoie la position a un tiers). A ameliorer plus tard : tous les lieux de la reponse, bas de carte vide au niveau France, zoom au geste."
+  },
+  {
+    "date": "2026-10-16",
     "titre": "MISE EN PROD de la nouvelle plateforme Clairiere",
     "statut": "acte",
     "qui": "Matteo (12909)",

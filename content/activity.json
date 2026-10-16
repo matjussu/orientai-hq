@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-10-16T15:08:57Z",
+ "genere_le": "2026-10-16T17:16:17Z",
  "prs": [
   {
    "mergedAt": null,
@@ -8,6 +8,22 @@
    "title": "feat(v2m): mécanismes back (calculer, Clairière, faux relevés, RUBRIC_V2M, contrôles de clarté)",
    "url": "https://github.com/matjussu/OrientAI/pull/274",
    "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-10-16T17:14:57Z",
+   "number": 104,
+   "state": "MERGED",
+   "title": "docs(clairiere): BACKLOG, réserve de Q1 (bloc d'étapes peut-être vide)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/104",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-16T17:14:55Z",
+   "number": 105,
+   "state": "MERGED",
+   "title": "feat(clairiere): fond de carte réel dans la vue agrandie de la fiche (F3)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/105",
+   "repo": "OrientAI_Platform"
   },
   {
    "mergedAt": "2026-10-16T14:43:53Z",
@@ -210,27 +226,11 @@
    "repo": "OrientAI_Platform"
   },
   {
-   "mergedAt": "2026-10-16T07:48:17Z",
-   "number": 80,
-   "state": "MERGED",
-   "title": "Clairière 3d : texte très grand dans la conversation (9.3)",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/80",
-   "repo": "OrientAI_Platform"
-  },
-  {
    "mergedAt": "2026-10-16T07:24:37Z",
    "number": 81,
    "state": "MERGED",
    "title": "Clairière lot 2 : contrat C5-bis, insertion de l'établissement (Q7 B)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/81",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-10-16T06:51:44Z",
-   "number": 79,
-   "state": "MERGED",
-   "title": "docs(clairiere): BACKLOG, M1 contrôle abandonné (12803), M2 déployé",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/79",
    "repo": "OrientAI_Platform"
   },
   {
