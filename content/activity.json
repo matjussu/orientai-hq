@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-10-16T10:53:54Z",
+ "genere_le": "2026-10-16T15:08:57Z",
  "prs": [
   {
    "mergedAt": null,
@@ -8,6 +8,166 @@
    "title": "feat(v2m): mécanismes back (calculer, Clairière, faux relevés, RUBRIC_V2M, contrôles de clarté)",
    "url": "https://github.com/matjussu/OrientAI/pull/274",
    "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-10-16T14:43:53Z",
+   "number": 102,
+   "state": "MERGED",
+   "title": "Bascule : nouvelle plateforme Clairière en prod",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/102",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-16T14:40:47Z",
+   "number": 103,
+   "state": "MERGED",
+   "title": "fix(clairiere): fil en région live, e2e réécrits pour la refonte",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/103",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-16T14:10:44Z",
+   "number": 101,
+   "state": "MERGED",
+   "title": "chore(clairiere): routes de l'ancienne interface redirigées vers l'accueil",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/101",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-16T14:04:04Z",
+   "number": 100,
+   "state": "MERGED",
+   "title": "chore(clairiere): fonctions du site en cdg1 (Paris)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/100",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-16T13:57:57Z",
+   "number": 99,
+   "state": "MERGED",
+   "title": "docs(clairiere): limite de débit, option A refusée sur Hobby",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/99",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-16T13:52:22Z",
+   "number": 98,
+   "state": "MERGED",
+   "title": "docs(clairiere): limite de débit, phase 1 et backlog",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/98",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-16T13:48:01Z",
+   "number": 279,
+   "state": "MERGED",
+   "title": "chore(clairiere): vecteur C4-02 réaligné sur le site (décision 12886)",
+   "url": "https://github.com/matjussu/OrientAI/pull/279",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-10-16T13:46:36Z",
+   "number": 97,
+   "state": "MERGED",
+   "title": "fix(clairiere): vecteur C4-02, nos pages hors des pages officielles",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/97",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-16T13:43:09Z",
+   "number": 96,
+   "state": "MERGED",
+   "title": "test(clairiere): transitions, propriété de la scène en verdict, budget en relevé",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/96",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-16T13:40:51Z",
+   "number": 95,
+   "state": "MERGED",
+   "title": "fix(clairiere): défauts des planches réelles 2, 3, 4, 5, 8, 10",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/95",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-16T13:36:55Z",
+   "number": 278,
+   "state": "MERGED",
+   "title": "chore(prod): le canary exige le bloc signalements_ecriture",
+   "url": "https://github.com/matjussu/OrientAI/pull/278",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-10-16T13:26:49Z",
+   "number": 277,
+   "state": "MERGED",
+   "title": "feat(clairiere): C5, fiche formation visuelle, et écriture des signalements mesurée",
+   "url": "https://github.com/matjussu/OrientAI/pull/277",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-10-16T13:14:49Z",
+   "number": 94,
+   "state": "MERGED",
+   "title": "fix(clairiere): vecteurs C5, coût de la trame absent quand la route n'en a pas",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/94",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-16T13:00:15Z",
+   "number": 93,
+   "state": "MERGED",
+   "title": "chore(clairiere): retirer next-themes, le tooltip, l'aide a11y orpheline et les fichiers publics du gabarit",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/93",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-16T12:31:32Z",
+   "number": 92,
+   "state": "MERGED",
+   "title": "chore(clairiere): retirer les restes des anciens écrans (A, C, D du relevé)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/92",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-16T12:08:05Z",
+   "number": 91,
+   "state": "MERGED",
+   "title": "fix(clairiere): le focus reste dans le menu du téléphone",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/91",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-16T11:56:57Z",
+   "number": 90,
+   "state": "MERGED",
+   "title": "chore(clairiere): retirer les orphelins de l'ancien panneau",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/90",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-16T11:47:35Z",
+   "number": 89,
+   "state": "MERGED",
+   "title": "fix(clairiere): le corps de la fiche 2.4 défile, focus gardé dans la feuille du téléphone",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/89",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-16T11:31:35Z",
+   "number": 88,
+   "state": "MERGED",
+   "title": "docs(clairiere): planches avec données réelles, 13 défauts mesurés",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/88",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-16T11:15:45Z",
+   "number": 87,
+   "state": "MERGED",
+   "title": "feat(clairiere): fiche formation au téléphone (feuille du bas, 2.4)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/87",
+   "repo": "OrientAI_Platform"
   },
   {
    "mergedAt": "2026-10-16T10:52:28Z",
@@ -66,27 +226,11 @@
    "repo": "OrientAI_Platform"
   },
   {
-   "mergedAt": "2026-10-16T07:06:15Z",
-   "number": 78,
-   "state": "MERGED",
-   "title": "Clairière lot 2b : Mes possibilités 5.1 à 5.3, couleurs par famille, « Tout effacer » accessible",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/78",
-   "repo": "OrientAI_Platform"
-  },
-  {
    "mergedAt": "2026-10-16T06:51:44Z",
    "number": 79,
    "state": "MERGED",
    "title": "docs(clairiere): BACKLOG, M1 contrôle abandonné (12803), M2 déployé",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/79",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-10-16T06:34:52Z",
-   "number": 76,
-   "state": "MERGED",
-   "title": "docs(clairiere): lot 2, phase A (carte, contrat C5, couverture, Q7, fond de carte)",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/76",
    "repo": "OrientAI_Platform"
   },
   {
@@ -98,116 +242,12 @@
    "repo": "OrientAI"
   },
   {
-   "mergedAt": "2026-10-16T05:53:21Z",
-   "number": 77,
-   "state": "MERGED",
-   "title": "feat(clairiere): sous-lot 1c, cas sensibles, pannes et Signaler",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/77",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-10-16T05:46:13Z",
-   "number": 75,
-   "state": "MERGED",
-   "title": "feat(clairiere): lot 1b, la conversation et Vérifié",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/75",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-10-15T21:18:16Z",
-   "number": 74,
-   "state": "MERGED",
-   "title": "feat(clairiere): Rendez-vous version équipe à l'identique de l'atelier (sous-lot 3c)",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/74",
-   "repo": "OrientAI_Platform"
-  },
-  {
    "mergedAt": "2026-10-15T20:53:22Z",
    "number": 275,
    "state": "MERGED",
    "title": "feat(api): refonte Clairière, M1 : champs ajoutés à done (C1, C2, C4, tour_id)",
    "url": "https://github.com/matjussu/OrientAI/pull/275",
    "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-15T19:29:26Z",
-   "number": 72,
-   "state": "MERGED",
-   "title": "feat(clairiere): Réglages à l'identique de l'atelier, effacement des données (sous-lot 3b)",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/72",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-10-15T19:17:51Z",
-   "number": 73,
-   "state": "MERGED",
-   "title": "fix(clairiere): contraste du texte discret et des placeholders (Matteo 12731)",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/73",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-10-15T19:00:54Z",
-   "number": 71,
-   "state": "MERGED",
-   "title": "test(clairiere): éléments sans paire déclarés nommément dans la garde du décalage",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/71",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-10-15T18:43:07Z",
-   "number": 70,
-   "state": "MERGED",
-   "title": "feat(clairiere): Échéances à l'identique de l'atelier (sous-lot 3a)",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/70",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-10-15T18:09:11Z",
-   "number": 69,
-   "state": "MERGED",
-   "title": "feat(clairiere): lot 1a, l'accueil (1.3, 1.5, 1.6 équipe, 1.7) et le mouvement du menu",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/69",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-10-15T17:47:13Z",
-   "number": 68,
-   "state": "MERGED",
-   "title": "test(clairiere): zone « coin haut gauche » et limite connue du compte strict",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/68",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-10-15T17:44:07Z",
-   "number": 65,
-   "state": "MERGED",
-   "title": "docs(clairiere): lot 1, étape 1A, contrats C1 à C4 et vecteurs partagés",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/65",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-10-15T17:37:04Z",
-   "number": 67,
-   "state": "MERGED",
-   "title": "test(clairiere): compte strict des pixels, décalage sous-pixel déclaré, capture stable",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/67",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-10-15T17:15:56Z",
-   "number": 66,
-   "state": "MERGED",
-   "title": "test(clairiere): harnais par lot, gardien du défilement, référence masquée réellement lue",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/66",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-10-15T16:31:11Z",
-   "number": 64,
-   "state": "MERGED",
-   "title": "Refonte Clairière, lot 0 : fondations (coquille et accueil à l'identique de l'atelier)",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/64",
-   "repo": "OrientAI_Platform"
   },
   {
    "mergedAt": "2026-10-14T08:25:48Z",
@@ -360,46 +400,6 @@
    "title": "docs(pass-las): lot PASS/LAS en prod (9b375eea, 6c5787eb), témoins, B56 et B57",
    "url": "https://github.com/matjussu/OrientAI/pull/255",
    "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-12T08:03:49Z",
-   "number": 254,
-   "state": "MERGED",
-   "title": "feat(pass-las): chaîne des voies santé PASS/LAS et kiné, base neuve, B47 (lot PASS/LAS, go 12076)",
-   "url": "https://github.com/matjussu/OrientAI/pull/254",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-09T17:47:06Z",
-   "number": 252,
-   "state": "MERGED",
-   "title": "docs(prepas): lot prépas en prod (5d5b92da, b26c87ad), témoins",
-   "url": "https://github.com/matjussu/OrientAI/pull/252",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-09T17:37:45Z",
-   "number": 251,
-   "state": "MERGED",
-   "title": "feat(prepas): chaîne d'une prépa jusqu'aux banques et écoles, B31, B36 (lot prépas, go 12016)",
-   "url": "https://github.com/matjussu/OrientAI/pull/251",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-03T16:08:30Z",
-   "number": 63,
-   "state": "MERGED",
-   "title": "feat(domaines): M2 front, frise et panneau par domaines principaux",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/63",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-10-02T14:48:22Z",
-   "number": 62,
-   "state": "MERGED",
-   "title": "test(verify): vérif de la prod des finitions de la réponse",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/62",
-   "repo": "OrientAI_Platform"
   }
  ]
 }

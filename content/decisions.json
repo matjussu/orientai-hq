@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-16",
+    "titre": "MISE EN PROD de la nouvelle plateforme Clairiere",
+    "statut": "acte",
+    "qui": "Matteo (12909)",
+    "pourquoi": "Bascule unique de la refonte (PR #102, main 69e721a, deploiement de prod Ready a 16h44 sur orientai-platform.fr, fonctions a Paris). 71 ecrans valides un par un, identiques a l'atelier, plus les correctifs trouves sur donnees reelles (fiche qui defile, intertitres, codes internes, Vos questions, dates d'Echeances, pages Clairiere non comptees officielles). Le controle GitHub vers la prod, jamais joue pendant la refonte, a trouve un vrai defaut avant la bascule : la reponse de Claire n'etait plus annoncee aux lecteurs d'ecran (corrige, #103). Controle apres bascule vert (pages, redirections des anciennes adresses, vraie question, fiche, signalement de test). Moteur : ajouts de la fiche en prod (#277), alerte sur l'ecriture des signalements active. Lenteur constatee : le moteur met 85 a 110 s par reponse (premiere etape a 4-16 s), sujet moteur separe. Reste avant diffusion publique : agenda reel, Confidentialite, Comment Claire repond, encadre Prototype, dates 2027, test des phrases de detresse, passage en Pro et limite de debit, controle d'accessibilite automatique."
+  },
+  {
+    "date": "2026-10-16",
     "titre": "Fiche formation, transitions et noms lisibles integres ; perimetre de la mise en prod fixe",
     "statut": "acte",
     "qui": "Matteo (12865, 12867, 12872, 12874)",

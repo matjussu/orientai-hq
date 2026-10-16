@@ -65,7 +65,7 @@
   {
     "nom": "Clairiere : refonte du design autour de la nouvelle DA et renommage complet",
     "statut": "en_cours",
-    "horizon": "16/10 12h55 : 70 ecrans sur 71 valides et identiques a l'atelier dans la branche d'integration (041e5f2) : fiche formation a l'ordinateur, transitions, toast unique, noms lisibles. En cours : fiche au telephone (dernier ecran), passage de toutes les pages sur donnees reelles (livraison ce soir). Avant la mise en prod : fond de carte (depot par Matteo), ajout moteur pour la fiche, defauts bloquants, limite de debit, retrait des anciens ecrans, offre Vercel. Apres : agenda reel, Confidentialite, Comment Claire repond, encadre Prototype, dates 2027. Une seule bascule, puis tests de Matteo sur la prod.",
+    "horizon": "16/10 16h44 : nouvelle plateforme EN PROD (orientai-platform.fr, main 69e721a), controle apres bascule vert. En cours : tests de Matteo sur telephone et ordi. Ensuite : fond de carte de la fiche (fichier a deposer par Matteo), vitesse du moteur (85 a 110 s par reponse), puis avant toute diffusion publique : agenda reel des visios, Confidentialite, Comment Claire repond, encadre Prototype, dates 2027, test des phrases de detresse, passage en Pro et limite de debit, accessibilite en CI.",
     "resume": "Refaire tout le design de l'app autour de la direction artistique Clairiere (logos, vert foret, sauge, ocre, creme) et faire tout le renommage OrientAI vers Clairiere a ce moment-la, pas avant. Claire parle a la premiere personne (Matteo 11389 : la personnalite autour du modele, c'est ce qui marche). A prevoir : favicon simplifie (le logo est illisible a 32 px). Pas de depot INPI prevu pour l'instant.",
     "liens": []
   },
