@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-16",
+    "titre": "Fluidite : plan en 3 etapes, etape 1 en prod, flous et grain remplaces par des images",
+    "statut": "acte",
+    "qui": "Matteo (12941 plan valide, zero barre garde ; 12952 go prod etape 1 ; 12954 flous et grain en images), mesures Claudette, relecture Jarvis",
+    "pourquoi": "Premiers retours de test de Matteo (12936) : fluidite insuffisante, surtout sur iPhone. Mesure : les halos flous et le grain du decor figent le menu et la barre laterale 0,5 a 0,75 s sous le moteur de Safari, environ 0,1 s sans eux. Etape 1 (bord a bord, menu a glisser, ecran fixe, attente apres l'envoi) en prod 586f68b ; etape 2 = decor en images puis systeme de mouvement de la charte ; etape 3 = animations des icones au survol."
+  },
+  {
+    "date": "2026-10-16",
     "titre": "Fond de carte de la fiche en ligne",
     "statut": "acte",
     "qui": "Matteo (12921, 12928)",

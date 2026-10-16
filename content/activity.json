@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-10-16T20:50:25Z",
+ "genere_le": "2026-10-16T21:52:05Z",
  "prs": [
   {
    "mergedAt": null,
@@ -10,19 +10,19 @@
    "repo": "OrientAI"
   },
   {
-   "mergedAt": null,
-   "number": 107,
-   "state": "OPEN",
-   "title": "Fluidité, étape 1 : diagnostic mesuré et défauts du téléphone",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/107",
+   "mergedAt": "2026-10-16T21:48:25Z",
+   "number": 106,
+   "state": "MERGED",
+   "title": "test(clairiere): harnais de la vue agrandie avec une fiche réelle",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/106",
    "repo": "OrientAI_Platform"
   },
   {
-   "mergedAt": null,
-   "number": 106,
-   "state": "OPEN",
-   "title": "test(clairiere): harnais de la vue agrandie avec une fiche réelle",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/106",
+   "mergedAt": "2026-10-16T21:48:23Z",
+   "number": 107,
+   "state": "MERGED",
+   "title": "Fluidité, étape 1 : diagnostic mesuré et défauts du téléphone",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/107",
    "repo": "OrientAI_Platform"
   },
   {
