@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-17",
+    "titre": "Barre laterale, logo et animations de survol en prod ; deux Claudette en parallele",
+    "statut": "acte",
+    "qui": "Matteo (13002, 13004, 13011 choix des icones, 13021 go prod), Claudette 1 et 2, relecture Jarvis",
+    "pourquoi": "Barre laterale : le saut sec est remplace par une colonne qui s'elargit et une page qui s'ajuste a chaque image (le glitch de fin venait de la transition de vue) ; un seul symbole Clairiere aligne au pixel sur les 6 pages. Icones : Envoyer C, Micro B, Mes possibilites A, Echeances B, Rendez-vous A, Loupe B, choisis sur une page de demo jamais mise en prod. Les plantages de WSL du jour suivaient tous un crash du navigateur de test WebKit : arret de WebKit, ordinateur seulement (12995)."
+  },
+  {
+    "date": "2026-10-17",
     "titre": "Fluidite 2a en prod, bandes au backlog, priorite a l'ordinateur",
     "statut": "acte",
     "qui": "Matteo (12970 recette iPhone, 12988 go prod et priorite ordinateur), Claudette, relecture Jarvis",

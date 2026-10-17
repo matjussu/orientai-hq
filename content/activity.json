@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-10-17T11:24:11Z",
+ "genere_le": "2026-10-17T14:05:00Z",
  "prs": [
   {
    "mergedAt": null,
@@ -8,6 +8,30 @@
    "title": "feat(v2m): mécanismes back (calculer, Clairière, faux relevés, RUBRIC_V2M, contrôles de clarté)",
    "url": "https://github.com/matjussu/OrientAI/pull/274",
    "repo": "OrientAI"
+  },
+  {
+   "mergedAt": null,
+   "number": 110,
+   "state": "OPEN",
+   "title": "Démo : survol des icônes, 3 variantes par bouton (à ne pas fusionner)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/110",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-17T14:00:30Z",
+   "number": 111,
+   "state": "MERGED",
+   "title": "Clairière : survol des icônes, les 6 choix de Matteo (ordinateur)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/111",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-17T13:45:01Z",
+   "number": 109,
+   "state": "MERGED",
+   "title": "feat(clairiere): barre latérale qui glisse et logo (fluidité 2b-a)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/109",
+   "repo": "OrientAI_Platform"
   },
   {
    "mergedAt": "2026-10-17T11:20:27Z",
@@ -207,30 +231,6 @@
    "state": "MERGED",
    "title": "feat(clairiere): fiche formation au téléphone (feuille du bas, 2.4)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/87",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-10-16T10:52:28Z",
-   "number": 86,
-   "state": "MERGED",
-   "title": "feat(clairiere): noms sans mot doublé ni morceau d'intitulé redit",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/86",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-10-16T10:43:56Z",
-   "number": 85,
-   "state": "MERGED",
-   "title": "feat(clairiere): noms et lieux lisibles partout, une seule règle",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/85",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-10-16T10:06:40Z",
-   "number": 84,
-   "state": "MERGED",
-   "title": "feat(clairiere): sous-lot mouvement, transitions de navigation (question et pages)",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/84",
    "repo": "OrientAI_Platform"
   },
   {
