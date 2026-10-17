@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-10-17T14:05:00Z",
+ "genere_le": "2026-10-17T15:48:46Z",
  "prs": [
   {
    "mergedAt": null,
@@ -15,6 +15,30 @@
    "state": "OPEN",
    "title": "Démo : survol des icônes, 3 variantes par bouton (à ne pas fusionner)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/110",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-17T15:46:56Z",
+   "number": 114,
+   "state": "MERGED",
+   "title": "feat(clairiere): fiche depuis la droite, appui, marque-page et graphiques (ordinateur)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/114",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-17T15:22:34Z",
+   "number": 113,
+   "state": "MERGED",
+   "title": "feat(clairiere): rythme de Claire et transitions entre pages (fluidité, morceau 2)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/113",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-17T15:14:08Z",
+   "number": 112,
+   "state": "MERGED",
+   "title": "fix(verify): conformité rouge sur main, souris écartée avant la fin des animations",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/112",
    "repo": "OrientAI_Platform"
   },
   {
@@ -207,30 +231,6 @@
    "state": "MERGED",
    "title": "chore(clairiere): retirer les orphelins de l'ancien panneau",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/90",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-10-16T11:47:35Z",
-   "number": 89,
-   "state": "MERGED",
-   "title": "fix(clairiere): le corps de la fiche 2.4 défile, focus gardé dans la feuille du téléphone",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/89",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-10-16T11:31:35Z",
-   "number": 88,
-   "state": "MERGED",
-   "title": "docs(clairiere): planches avec données réelles, 13 défauts mesurés",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/88",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-10-16T11:15:45Z",
-   "number": 87,
-   "state": "MERGED",
-   "title": "feat(clairiere): fiche formation au téléphone (feuille du bas, 2.4)",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/87",
    "repo": "OrientAI_Platform"
   },
   {

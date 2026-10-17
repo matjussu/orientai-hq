@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-17",
+    "titre": "Transitions, rythme de Claire et fiche en prod : fluidite ordinateur terminee",
+    "statut": "acte",
+    "qui": "Matteo (13038, 13050 go prod ; 13041 il fait la recette lui-meme, pas de tests en trop ; 13045 mouvement reduit non prioritaire), Claudette 1 et 2, relecture Jarvis",
+    "pourquoi": "Etapes de Claire revelees une par une (au moins 1,5 s chacune, sans retarder la reponse en pratique), plus de clignement, une respiration avant la reponse, pages en fondu enchaine sans superposition ; fiche qui s'ouvre depuis la droite en un seul mouvement (avant : saut de 264 px). Cout assume : environ 0,25 s de plus avant la reponse, 0,5 s par changement de page. Un test de conformite rouge apres les icones venait de l'outil de test (souris retiree pendant la mesure), corrige (PR #112)."
+  },
+  {
+    "date": "2026-10-17",
     "titre": "Barre laterale, logo et animations de survol en prod ; deux Claudette en parallele",
     "statut": "acte",
     "qui": "Matteo (13002, 13004, 13011 choix des icones, 13021 go prod), Claudette 1 et 2, relecture Jarvis",
