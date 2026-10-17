@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-17",
+    "titre": "Nouvelle adresse : clairiere.eu",
+    "statut": "acte",
+    "qui": "Matteo (13054 achat chez OVH, 13056 DNS et autorisation Vercel, 13058 go redirection), Jarvis",
+    "pourquoi": "La plateforme porte enfin son nom : https://clairiere.eu, certificat https automatique. Les anciennes adresses (orientai-platform.fr, www) et www.clairiere.eu redirigent en permanence vers clairiere.eu. Reste a reparer chez OVH le DNS de orientai-platform.fr, modifie pendant le nettoyage (anciens liens casses en attendant)."
+  },
+  {
+    "date": "2026-10-17",
     "titre": "Transitions, rythme de Claire et fiche en prod : fluidite ordinateur terminee",
     "statut": "acte",
     "qui": "Matteo (13038, 13050 go prod ; 13041 il fait la recette lui-meme, pas de tests en trop ; 13045 mouvement reduit non prioritaire), Claudette 1 et 2, relecture Jarvis",
