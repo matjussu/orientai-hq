@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-10-17",
+    "titre": "Fluidite 2a en prod, bandes au backlog, priorite a l'ordinateur",
+    "statut": "acte",
+    "qui": "Matteo (12970 recette iPhone, 12988 go prod et priorite ordinateur), Claudette, relecture Jarvis",
+    "pourquoi": "Recette iPhone : plus fluide, menu mieux ; deux defauts trouves et corriges avant la prod (menu recouvert par des elements de page, deja en prod depuis l'etape 1 ; fond de page qui suit l'ecran pour les bandes de Safari). Les bandes restent a retravailler. L'ordinateur sera la principale utilisation au debut : la suite du mouvement commence par la barre laterale et le logo."
+  },
+  {
     "date": "2026-10-16",
     "titre": "Fluidite : plan en 3 etapes, etape 1 en prod, flous et grain remplaces par des images",
     "statut": "acte",
