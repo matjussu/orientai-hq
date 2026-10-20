@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-10-20T08:52:57Z",
+ "genere_le": "2026-10-20T15:06:37Z",
  "prs": [
   {
    "mergedAt": null,
@@ -16,6 +16,22 @@
    "title": "Démo : survol des icônes, 3 variantes par bouton (à ne pas fusionner)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/110",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-20T15:03:27Z",
+   "number": 115,
+   "state": "MERGED",
+   "title": "feat(clairiere): mention « Claire est une IA » en tête de chaque conversation",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/115",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-20T08:55:41Z",
+   "number": 281,
+   "state": "MERGED",
+   "title": "docs(prod): bascule du cerveau vers Scaleway exécutée le 20/10",
+   "url": "https://github.com/matjussu/OrientAI/pull/281",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-10-20T08:38:17Z",
@@ -234,14 +250,6 @@
    "repo": "OrientAI_Platform"
   },
   {
-   "mergedAt": "2026-10-16T11:56:57Z",
-   "number": 90,
-   "state": "MERGED",
-   "title": "chore(clairiere): retirer les orphelins de l'ancien panneau",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/90",
-   "repo": "OrientAI_Platform"
-  },
-  {
    "mergedAt": "2026-10-16T06:29:21Z",
    "number": 276,
    "state": "MERGED",
@@ -391,14 +399,6 @@
    "state": "MERGED",
    "title": "docs(insertion): lot insertion en prod, relevés et témoins réels",
    "url": "https://github.com/matjussu/OrientAI/pull/257",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-12T13:08:56Z",
-   "number": 256,
-   "state": "MERGED",
-   "title": "feat(insertion): lot insertion (BTS santé, CFA, chiffre national InserSup), base 9b47dad5f5e5",
-   "url": "https://github.com/matjussu/OrientAI/pull/256",
    "repo": "OrientAI"
   }
  ]

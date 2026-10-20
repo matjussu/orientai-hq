@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-20",
+    "titre": "Claire se presente comme une IA, une seule fois, en tete de chaque conversation",
+    "statut": "acte",
+    "qui": "Matteo (13159 une seule mention, 13166 option C et vouvoiement, 13188 go prod), Claudette, Jarvis",
+    "pourquoi": "AI Act, article 50 : informer clairement l'utilisateur qu'il echange avec une IA, au plus tard a la premiere interaction, applicable depuis le 02/08/2026 ; le site ne le disait nulle part de facon visible. Mention unique au vouvoiement : Claire est une intelligence artificielle. Elle peut se tromper : verifiez les sources, ou demandez a un conseiller. Pas d'encadre Prototype. EN PROD le 20/10 a 17h05 (PR #115, 0835ad2) ; controle sur clairiere.eu, 10 cas sur 10."
+  },
+  {
+    "date": "2026-10-20",
     "titre": "Le cerveau de Claire passe chez Scaleway, a Paris, Mistral en secours",
     "statut": "acte",
     "qui": "Matteo (13091 options, 13095 go bascule, 13096 perimetre), Jarvis, Claudette",
