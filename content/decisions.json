@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-20",
+    "titre": "Le fil de conversation suit de nouveau la reflexion et la reponse de Claire",
+    "statut": "acte",
+    "qui": "Matteo (13228 defaut constate sur clairiere.eu, 13230 go ordre, 13241 go prod), Claudette, Jarvis",
+    "pourquoi": "Depuis la refonte de la conversation (retrait de l'ancienne vue, 9e49d48), plus aucun code ne deplacait le fil : des la 2e question, l'etape en cours etait hors ecran 45 fois sur 45 et le debut de la reponse jamais visible, ce qui aurait fige la demo filmee de l'oral du 23/10. Correction : hook use-suivi-fil (suit l'etape pendant la reflexion, place la question en haut a l'arrivee de la reponse, regle 11210 du 02/10 ; s'arrete si l'eleve remonte). EN PROD le 20/10 a 19h53 (PR #116, 36c6319e, dpl_HD3Cmy4HBHrMAHtq1VpY42w4fNkZ) ; controle prod Chromium 32/32, 0 erreur console ; parcours avec le vrai moteur a confirmer par Matteo."
+  },
+  {
+    "date": "2026-10-20",
     "titre": "Claire se presente comme une IA, une seule fois, en tete de chaque conversation",
     "statut": "acte",
     "qui": "Matteo (13159 une seule mention, 13166 option C et vouvoiement, 13188 go prod), Claudette, Jarvis",

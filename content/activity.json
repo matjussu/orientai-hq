@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-10-20T15:06:37Z",
+ "genere_le": "2026-10-20T17:57:15Z",
  "prs": [
   {
    "mergedAt": null,
@@ -15,6 +15,14 @@
    "state": "OPEN",
    "title": "Démo : survol des icônes, 3 variantes par bouton (à ne pas fusionner)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/110",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-20T17:53:08Z",
+   "number": 116,
+   "state": "MERGED",
+   "title": "fix(clairiere): le fil suit la réflexion puis la réponse de Claire",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/116",
    "repo": "OrientAI_Platform"
   },
   {
@@ -239,14 +247,6 @@
    "state": "MERGED",
    "title": "chore(clairiere): retirer les restes des anciens écrans (A, C, D du relevé)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/92",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-10-16T12:08:05Z",
-   "number": 91,
-   "state": "MERGED",
-   "title": "fix(clairiere): le focus reste dans le menu du téléphone",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/91",
    "repo": "OrientAI_Platform"
   },
   {
