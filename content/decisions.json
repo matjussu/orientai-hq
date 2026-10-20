@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-10-20",
+    "titre": "Le cerveau de Claire passe chez Scaleway, a Paris, Mistral en secours",
+    "statut": "acte",
+    "qui": "Matteo (13091 options, 13095 go bascule, 13096 perimetre), Jarvis, Claudette",
+    "pourquoi": "Diagnostic du 20/10 : notre code pese moins de 1 % du temps de reponse, le reste est le raisonnement de GLM 5.3, et le debit de Mistral varie fortement (la meme question 100 s puis 27 s a deux minutes d'ecart ; fenetre lente du 16/10 a 3 a 10 fois le temps normal). Banc du meme jour, meme GLM 5.3 : Scaleway 27,2 s de mediane contre 48,7 s chez Mistral, 0 echec sur 12 contre 2, justesse au moins egale (relecture des 24 reponses). Seul le cerveau bascule cette semaine (PR #280, Mistral reprend tout appel refuse) ; le filtre et la recherche restent chez Mistral jusqu'apres l'oral (test de detresse et reindexation a faire)."
+  },
+  {
+    "date": "2026-10-20",
+    "titre": "Oral de l'incubateur Paris Dauphine-PSL : preparation theme par theme",
+    "statut": "acte",
+    "qui": "Matteo (13064, 13083, 13100), Ella, Jarvis",
+    "pourquoi": "Candidature au programme CREATE retenue pour l'etape 2 : oral en visio vendredi 23/10 apres-midi, 6 a 10 min de pitch et 6 a 10 min de questions, 8 slides au plus. Preparation ensemble, un theme a la fois (13 themes : probleme, produit, traction, clients, concurrence, equipe, tech, donnees, mineurs, couverture, finances, impact, apport de l'incubateur), fiches dans une page partagee. Chantier vitesse borne a mercredi midi ; demo vendredi avec sonde de debit et video de secours."
+  },
+  {
     "date": "2026-10-17",
     "titre": "Nouvelle adresse : clairiere.eu",
     "statut": "acte",

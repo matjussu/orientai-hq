@@ -205,8 +205,8 @@
   },
   {
     "nom": "Vitesse et qualite de reponse (apres le cerveau)",
-    "statut": "a_venir",
-    "horizon": "Repousse par Matteo le 27/09 (10914), quand il sera devant son PC ; herite des planchers non tenus du cerveau (01/10)",
+    "statut": "en_cours",
+    "horizon": "20/10 : DIAGNOSTIC FAIT (temps chez GLM, code < 1 %, debit Mistral tres variable) ; banc Mistral contre Scaleway gagne par Scaleway (27,2 s contre 48,7 s, 0 echec contre 2) ; PR #280 ouverte (cerveau chez Scaleway, Mistral en secours, reglage ORIENTIA_CERVEAU), fusion et bascule sur go de Matteo. Gel mercredi 22/10 midi. Apres l'oral : filtre et recherche chez Scaleway, bascule sur debit lent, plafond de longueur.",
     "resume": "Planchers du contrat du cerveau non tenus a la cloture (01/10) : latence p90 50 s (plancher 15 s), refus 14 % (plancher 10 %, 8 refus sur 11 = reponses de secours quand l'API Mistral traine), chiffres attendus cites justes 73 % (plancher 85 %). Pistes deja mesurees : un autre hebergeur donnerait x2 au mieux, 15 s exige aussi un modele qui ecrit moins ; juge des etapes 5 (GF1-3) reporte ici. Backlog qualite : caracteres chinois de GLM, filtre G5-07, parent G5-08, listes nationales E11/E20, D636-69 a sectionner."
   },
   {

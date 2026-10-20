@@ -1,6 +1,14 @@
 {
- "genere_le": "2026-10-17T16:56:38Z",
+ "genere_le": "2026-10-20T08:30:02Z",
  "prs": [
+  {
+   "mergedAt": null,
+   "number": 280,
+   "state": "OPEN",
+   "title": "feat(api): cerveau servi par Scaleway, Mistral en secours appel par appel",
+   "url": "https://github.com/matjussu/OrientAI/pull/280",
+   "repo": "OrientAI"
+  },
   {
    "mergedAt": null,
    "number": 274,
@@ -391,14 +399,6 @@
    "state": "MERGED",
    "title": "feat(insertion): lot insertion (BTS santé, CFA, chiffre national InserSup), base 9b47dad5f5e5",
    "url": "https://github.com/matjussu/OrientAI/pull/256",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-12T08:56:41Z",
-   "number": 255,
-   "state": "MERGED",
-   "title": "docs(pass-las): lot PASS/LAS en prod (9b375eea, 6c5787eb), témoins, B56 et B57",
-   "url": "https://github.com/matjussu/OrientAI/pull/255",
    "repo": "OrientAI"
   }
  ]
