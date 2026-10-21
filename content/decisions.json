@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-21",
+    "titre": "Lot A du telephone en prod : fond de l'accueil sous Safari, filtres d'Echeances bord a bord, clavier de Chrome",
+    "statut": "acte",
+    "qui": "Matteo (13316 variante 1 du fond, 13328 R2 et R3 valides et go prod), Claudette (deux tours, fusion et rejeux), Jarvis (temoin prod)",
+    "pourquoi": "Deuxieme tour apres la recette refusee de 18h40. Fond de l'accueil : Safari peint ses barres d'une seule couleur, donc la page se fond vers cette couleur en haut et en bas (variante 1 choisie par Matteo sur son iPhone parmi 3). Filtres d'Echeances de bord a bord (0 a 390 px, contre 16 a 390 avant). Clavier de Chrome iOS : la page remontait trop pendant la montee du clavier (sonde Chromium : 398 px pour 320 justes), corrige. PR #118 fusionnee (38b65aa), prod Ready. Rejeux sur main : garde du lot A 49/49, gestes 28/28, conformite 71/71. Temoin Claudette sur clairiere.eu 14/14 (4 KO sur la prod precedente, exactement l'apport du lot). Temoin Jarvis sur clairiere.eu : pages 200 sans debordement, filtres 0 a 390, vraie question puis fiche fermee au glisse, 0 erreur console. Reste au BACKLOG : garde ecran-fixe rouge depuis le lot B (a attribuer), ombre du menu sur le bord bas."
+  },
+  {
+    "date": "2026-10-21",
     "titre": "Lot B du telephone en prod seul : fiche fermable au glisse, rangee du menu fluide jusqu'au bord",
     "statut": "acte",
     "qui": "Matteo (13300 go prod du lot B seul), Claudette 2 (fusion et rejeux), Jarvis (temoin prod)",

@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-10-21T17:03:30Z",
+ "genere_le": "2026-10-21T18:45:37Z",
  "prs": [
   {
    "mergedAt": null,
@@ -11,18 +11,18 @@
   },
   {
    "mergedAt": null,
-   "number": 118,
-   "state": "OPEN",
-   "title": "fix(clairiere): téléphone, lot A, mise en page (bandes Safari, glissé d'Échéances, clavier, « ? », Vos questions)",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/118",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": null,
    "number": 110,
    "state": "OPEN",
    "title": "Démo : survol des icônes, 3 variantes par bouton (à ne pas fusionner)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/110",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-21T18:36:42Z",
+   "number": 118,
+   "state": "MERGED",
+   "title": "fix(clairiere): téléphone, lot A, mise en page (bandes Safari, glissé d'Échéances, clavier, « ? », Vos questions)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/118",
    "repo": "OrientAI_Platform"
   },
   {
