@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-21",
+    "titre": "Telephone : lot B valide, lot A refuse a la recette iPhone sur trois points, deuxieme tour lance",
+    "statut": "acte",
+    "qui": "Matteo (13287 lot B valide, 13294-13296 recette lot A avec video et photos), Jarvis (mesure, ordre), Claudette (lot A iteration 2)",
+    "pourquoi": "Lot B (PR #117) valide sur l'iPhone de Matteo. Lot A (PR #118) refuse sur trois points : fond de l'accueil sous les barres de Safari (les deux fines bandes de 2 px n'ont pas l'effet suppose, photo du 21/10 14h38 ; Matteo demande de prolonger le fond sans bouger les elements), filtres d'Echeances coupes a la marge laterale (photo), clavier de Chrome iOS (video 25 s : zone creme vide plusieurs secondes au toucher du champ, page qui saute). Les erreurs de Claire vues sur la preversion sont propres aux preversions : 500 sur les deux, 200 en prod au meme moment (mesure Jarvis par une vraie question, 21/10 18h40). Ordre 2026-10-21-1845 a Claudette : 2 a 4 variantes du fond comparees par Matteo en une visite, faute d'instrument Safari de notre cote. Aucune fusion ; prod du lot B seul proposee a Matteo, en attente de sa reponse."
+  },
+  {
+    "date": "2026-10-21",
     "titre": "Chantier telephone relance : deux lots en parallele, mise en page et gestes",
     "statut": "acte",
     "qui": "Matteo (13263 relance, 13269-13276 retours iPhone, 13281 go lots A et B), Jarvis (mesure), Claudette (lot A), Claudette 2 (lot B)",
