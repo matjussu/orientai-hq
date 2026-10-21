@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-10-21",
+    "titre": "Chantier telephone relance : deux lots en parallele, mise en page et gestes",
+    "statut": "acte",
+    "qui": "Matteo (13263 relance, 13269-13276 retours iPhone, 13281 go lots A et B), Jarvis (mesure), Claudette (lot A), Claudette 2 (lot B)",
+    "pourquoi": "Mesure Jarvis du 21/10 (Chrome au format iPhone 16e, 8 pages, une conversation, menu, fiche) : rien de casse, aucun debordement du document, aucun champ sous 16 px, reponse en 40 s. Retours de Matteo sur son iPhone (6 captures Safari, 2 Chrome) : bandes de Safari en haut et en bas qui ne prennent pas la couleur de la page (fond #1F3626 partout, viewport sans viewport-fit=cover), page Echeances qui glisse a l'horizontale (carte Prochaine etape 478 px dans 358, filtres 427 dans 374), clavier qui cache le champ dans Chrome seulement, fiche formation non fermable en glissant, carrousel des questions du menu peu fluide et coupe. Lot A mise en page (ordre 2026-10-21-0826, Claudette) : bandes, Echeances, clavier Chrome, point d'interrogation orphelin, page Vos questions vide. Lot B gestes (ordre 2026-10-21-0827, Claudette 2) : fiche fermable en glissant comme le menu, carrousel jusqu'au bord du menu. Livraison attendue le 21/10 a 17h en preversion testee par Matteo sur son iPhone ; mise en prod avant ou apres l'oral du 23/10 sur sa decision."
+  },
+  {
     "date": "2026-10-20",
     "titre": "Le fil de conversation suit de nouveau la reflexion et la reponse de Claire",
     "statut": "acte",
