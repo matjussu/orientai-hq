@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-21",
+    "titre": "Lot B du telephone en prod seul : fiche fermable au glisse, rangee du menu fluide jusqu'au bord",
+    "statut": "acte",
+    "qui": "Matteo (13300 go prod du lot B seul), Claudette 2 (fusion et rejeux), Jarvis (temoin prod)",
+    "pourquoi": "Lot B valide a la recette iPhone (13287) et independant du lot A, qui repart pour un tour : mis en prod seul pour etre en ligne avant l'oral du 23/10. PR #117 fusionnee (530c06c, meme arbre que la branche recettee), deploiement prod Ready a 16:52 UTC sur clairiere.eu. Rejeux sur main : gestes du telephone 28/28 (15 rouges avant), glisse du menu 14/14, conformite 71/71. Temoin Jarvis sur clairiere.eu (Chrome au format iPhone, vraie question) : fiche ouverte puis fermee par glisse vers le bas, 0 erreur console ; ordinateur : fiche ouverte et fermee. Le lot A sera rebase sur ce main."
+  },
+  {
+    "date": "2026-10-21",
     "titre": "Telephone : lot B valide, lot A refuse a la recette iPhone sur trois points, deuxieme tour lance",
     "statut": "acte",
     "qui": "Matteo (13287 lot B valide, 13294-13296 recette lot A avec video et photos), Jarvis (mesure, ordre), Claudette (lot A iteration 2)",

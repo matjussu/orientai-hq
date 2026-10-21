@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-10-20T17:57:15Z",
+ "genere_le": "2026-10-21T17:03:30Z",
  "prs": [
   {
    "mergedAt": null,
@@ -11,10 +11,26 @@
   },
   {
    "mergedAt": null,
+   "number": 118,
+   "state": "OPEN",
+   "title": "fix(clairiere): téléphone, lot A, mise en page (bandes Safari, glissé d'Échéances, clavier, « ? », Vos questions)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/118",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": null,
    "number": 110,
    "state": "OPEN",
    "title": "Démo : survol des icônes, 3 variantes par bouton (à ne pas fusionner)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/110",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-21T16:52:01Z",
+   "number": 117,
+   "state": "MERGED",
+   "title": "Clairière téléphone, lot B : fiche fermable au glissé, rangée du menu fluide jusqu'au bord",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/117",
    "repo": "OrientAI_Platform"
   },
   {
@@ -231,22 +247,6 @@
    "state": "MERGED",
    "title": "fix(clairiere): vecteurs C5, coût de la trame absent quand la route n'en a pas",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/94",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-10-16T13:00:15Z",
-   "number": 93,
-   "state": "MERGED",
-   "title": "chore(clairiere): retirer next-themes, le tooltip, l'aide a11y orpheline et les fichiers publics du gabarit",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/93",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-10-16T12:31:32Z",
-   "number": 92,
-   "state": "MERGED",
-   "title": "chore(clairiere): retirer les restes des anciens écrans (A, C, D du relevé)",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/92",
    "repo": "OrientAI_Platform"
   },
   {
