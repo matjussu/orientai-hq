@@ -7,10 +7,10 @@
     "liens": []
   },
   {
-    "nom": "Domaine economie-gestion : contrat (10/2026)",
+    "nom": "Domaine economie-gestion : lot 1 sans BTS (10/2026)",
     "statut": "en_cours",
-    "horizon": "Contrat lance le 22/10 14h40, rendu ~18h, puis decision de Matteo. Droit au domaine suivant (13362).",
-    "resume": "Contrat du domaine eco-gestion a partir des sources nationales (Parcoursup, MonMaster, InserSup, annexe licence vers master, metiers) : perimetre et volumes mesures, cas limites (MIASHS, AES, doubles licences), liens licence-master-metier, cout de la phase code. Prerequis du test Dauphine.",
+    "horizon": "Contrat livre et verifie le 22/10 (3e0280f0), 7 recos validees par Matteo (13369). Lot 1 lance le 22/10 14h50, 2 a 2,5 jours, bancs 10 USD max sur go. Lot 2 = BTS. Droit au domaine suivant.",
+    "resume": "Mesure du 22/10 (hors ligne, base de prod) : une question d'eco rend aujourd'hui d'autres domaines (licence d'economie -> 12 LAS sante sur 20 ; prepa ECG -> 508 prepas scientifiques). Lot 1 : 1 077 fiches Parcoursup + 1 127 masters, base 3 945 -> ~6 150 puis ~8 000 avec les BTS. Controles : perimetre a la ligne, sorties info/maths/sante identiques a l'octet, phrase de perimetre (droit non couvert). Masters d'etablissement Dauphine sans cle nationale : ajoutes a l'etape Dauphine avec preuve nationale d'existence (Q6).",
     "liens": []
   },
   {
