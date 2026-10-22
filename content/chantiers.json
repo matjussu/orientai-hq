@@ -1,16 +1,16 @@
 [
   {
     "nom": "Test source etablissement : site de Paris Dauphine-PSL (10/2026)",
-    "statut": "en_cours",
-    "horizon": "Lance le 22/10 14h35 (Matteo 13360, go 13362). Premier point ~15h30, rendu ~18h. Rien en prod.",
-    "resume": "Cartographier dauphine.psl.eu (licences, masters, liens licence vers master, ~50 fiches metiers, insertion) en lecture seule, mesurer ce qui se rattache a la base C et ce que ca apporte. Source affichee avec lien et date de consultation dans les fiches et les reponses de Claire ; chiffres de l'universite etiquetes selon l'universite. Methode a rendre reproductible pour les autres universites. Mesure de depart (copie base 14/10) : 7 formations Dauphine/PSL sur 3 945. Ensuite : integration sur copie + banc d'une vingtaine de questions avec et sans.",
+    "statut": "termine",
+    "horizon": "Cartographie livree et verifiee le 22/10 (branche docs/cartographie-dauphine 7aeeee93). Page : https://claude.ai/artifact/MWMGBxFCeJcCgsuniCwHAZ. Integration = lot a part, apres eco-gestion.",
+    "resume": "163 formations sur le site (8 en base, 13 hors domaine, 142 hors sources nationales dont 90 M2) ; 130 des 155 absentes ont une preuve nationale (InserSup, RNCP, psup/mm), 25 aucune. L1 MIDO : base seule 0 poursuite 0 metier, avec le site 22 formations et 21 metiers selon l'universite. 983 pages, 0 LLM. Incident : 212 requetes interdites (robotparser sans joker) + 589 doublons http, corriges (analyseur RFC 9309, garde-fous a la requete, budget). Reste a decider : metiers du site vs Onisep (5/63 noms exacts), schema de provenance, fiche nee d'un site sans cle nationale.",
     "liens": []
   },
   {
     "nom": "Domaine economie-gestion : lot 1 sans BTS (10/2026)",
-    "statut": "en_cours",
-    "horizon": "Contrat livre et verifie le 22/10 (3e0280f0), 7 recos validees par Matteo (13369). Lot 1 lance le 22/10 14h50, 2 a 2,5 jours, bancs 10 USD max sur go. Lot 2 = BTS. Droit au domaine suivant.",
-    "resume": "Mesure du 22/10 (hors ligne, base de prod) : une question d'eco rend aujourd'hui d'autres domaines (licence d'economie -> 12 LAS sante sur 20 ; prepa ECG -> 508 prepas scientifiques). Lot 1 : 1 077 fiches Parcoursup + 1 127 masters, base 3 945 -> ~6 150 puis ~8 000 avec les BTS. Controles : perimetre a la ligne, sorties info/maths/sante identiques a l'octet, phrase de perimetre (droit non couvert). Masters d'etablissement Dauphine sans cle nationale : ajoutes a l'etape Dauphine avec preuve nationale d'existence (Q6).",
+    "statut": "attente",
+    "horizon": "STAND-BY jusqu'au week-end (Matteo 13435, 22/10 18h44). Branche feat/eco-gestion-lot1 9e5c748f, PR #282 brouillon, rien en prod. Decision ouverte : budget du banc de recette (option 1 reduite ~6 USD sans le vertical juge ; option 2 complete ~19,5 USD, lot porte a 22 USD, reco Jarvis). Puis echantillon d'insertion (section 6) et mise en prod apres l'oral.",
+    "resume": "Lot 1 construit et controle : 2 594 fiches (1 182 Parcoursup + apprentissage + 1 237 masters), base 2e84c02478c2, prompt v8 (phrase de perimetre calculee depuis la base) valide par Matteo. Relecture validee (13393), R1 non applique aux BUT (13404, 37 metiers rendus visibles, diff verifie a 37 liens exactement). Suite complete 4 919 verts. Eclaireur 16 tours 2,32 USD (Scaleway ~0,156 USD/tour) : K1-K7, K9 verts ; K8 et E11 = defauts anterieurs a la prod (B139 recherche geographique sans 'plus proches', B140 filtre licence incluant les LAS), K10 depassement de 0,027 USD corrige (garde a marge 0,43, temoin rouge).",
     "liens": []
   },
   {
