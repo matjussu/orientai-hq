@@ -1,5 +1,19 @@
 [
   {
+    "nom": "Test source etablissement : site de Paris Dauphine-PSL (10/2026)",
+    "statut": "en_cours",
+    "horizon": "Lance le 22/10 14h35 (Matteo 13360, go 13362). Premier point ~15h30, rendu ~18h. Rien en prod.",
+    "resume": "Cartographier dauphine.psl.eu (licences, masters, liens licence vers master, ~50 fiches metiers, insertion) en lecture seule, mesurer ce qui se rattache a la base C et ce que ca apporte. Source affichee avec lien et date de consultation dans les fiches et les reponses de Claire ; chiffres de l'universite etiquetes selon l'universite. Methode a rendre reproductible pour les autres universites. Mesure de depart (copie base 14/10) : 7 formations Dauphine/PSL sur 3 945. Ensuite : integration sur copie + banc d'une vingtaine de questions avec et sans.",
+    "liens": []
+  },
+  {
+    "nom": "Domaine economie-gestion : contrat (10/2026)",
+    "statut": "en_cours",
+    "horizon": "Contrat lance le 22/10 14h40, rendu ~18h, puis decision de Matteo. Droit au domaine suivant (13362).",
+    "resume": "Contrat du domaine eco-gestion a partir des sources nationales (Parcoursup, MonMaster, InserSup, annexe licence vers master, metiers) : perimetre et volumes mesures, cas limites (MIASHS, AES, doubles licences), liens licence-master-metier, cout de la phase code. Prerequis du test Dauphine.",
+    "liens": []
+  },
+  {
     "nom": "Clarte des reponses de Claire : lot v2m (10/2026)",
     "statut": "attente",
     "horizon": "14/10 16h50 : MIS DE COTE (Matteo 12467), a reprendre. Construit sur la branche feat/v2m-mecanismes-back (PR #274 non mergee, merger = prod) : consigne v8.1 (forme seulement), calculer, faux releves du verificateur corriges, textes d'outils sans meta, tirets normalises, grille du juge RUBRIC_V2M. Banc v2m2 : clarte 4 cibles sur 5 (1re phrase 24 mots contre 31, 3 chiffres par reponse contre 12, plus de puces en rafale, meta 3 sur 143 contre 51), mais justesse manquee par 2 reponses vides a l'echeance de 120 s. Plan de reprise : couts calcules par le code dans la fiche, mesure du premier token, banc eclaireur cible, puis grand banc + juge unique.",
