@@ -1,6 +1,14 @@
 {
- "genere_le": "2026-10-21T18:45:37Z",
+ "genere_le": "2026-10-25T14:59:55Z",
  "prs": [
+  {
+   "mergedAt": null,
+   "number": 282,
+   "state": "OPEN",
+   "title": "Domaine économie-gestion, lot 1 (v2n) : brouillon pour la CI, ne pas merger",
+   "url": "https://github.com/matjussu/OrientAI/pull/282",
+   "repo": "OrientAI"
+  },
   {
    "mergedAt": null,
    "number": 274,
@@ -391,14 +399,6 @@
    "state": "MERGED",
    "title": "feat(rendu): lot rendu propre R1 à R4 (B28, B40, B51, B52, B20, B57) - NE PAS MERGER SEUL",
    "url": "https://github.com/matjussu/OrientAI/pull/258",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-12T13:19:18Z",
-   "number": 257,
-   "state": "MERGED",
-   "title": "docs(insertion): lot insertion en prod, relevés et témoins réels",
-   "url": "https://github.com/matjussu/OrientAI/pull/257",
    "repo": "OrientAI"
   }
  ]

@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-10-23",
+    "titre": "Oral de l'incubateur Paris Dauphine-PSL (programme CREATE) passe, reponse attendue du 26 au 28/10",
+    "statut": "acte",
+    "qui": "Matteo et Ella (oral), Jarvis (preparation)",
+    "pourquoi": "Oral en visio le vendredi 23/10 a 16h30. Selon Matteo (Telegram 13448, 25/10) : bien passe, retours positifs et retours constructifs sur ce que Clairiere devrait faire, a consigner quand Matteo les dicte. Reponse de l'incubateur entre lundi 26/10 et mercredi 28/10. Le lot eco-gestion reste en stand-by jusqu'a nouvel ordre de Matteo."
+  },
+  {
     "date": "2026-10-21",
     "titre": "Lot A du telephone en prod : fond de l'accueil sous Safari, filtres d'Echeances bord a bord, clavier de Chrome",
     "statut": "acte",
