@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-10-26",
+    "titre": "Retours du jury Dauphine : commencer en B2C (pack saison Parcoursup / MonMaster + freemium avec conseillers en premium), trouver les premiers conseillers",
+    "statut": "ouvert",
+    "qui": "Jury de l'incubateur (oral du 23/10), Matteo (13450, 13452), Jarvis (analyse)",
+    "pourquoi": "Point principal du jury : le premier client public prendra trop de temps, commencer en B2C pour tester le produit et faire une petite tresorerie. Matteo retient un pack saison Parcoursup / MonMaster paye par la famille et un freemium dont l'offre premium donne acces a de vrais conseillers d'orientation (a confirmer avec Ella). Second retour : comment avoir les premiers conseillers sur la plateforme, en analysant comment Doctolib a eu ses premiers medecins (analyse lancee par Jarvis le 26/10). Consequences notees : comptes et paiement avances de 2027 a maintenant ; cout IA a remesurer avant de fixer un prix (previsionnel 0,042 EUR par echange mesure chez Mistral les 03-04/10, contre 0,114 USD par tour mesure chez Scaleway le 22/10). Note vault : 01-Projets/Actifs/Clairiere-Retours-Jury-Dauphine-2026-10-23."
+  },
+  {
     "date": "2026-10-23",
     "titre": "Oral de l'incubateur Paris Dauphine-PSL (programme CREATE) passe, reponse attendue du 26 au 28/10",
     "statut": "acte",
