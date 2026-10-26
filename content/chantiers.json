@@ -1,8 +1,8 @@
 [
   {
     "nom": "Test source etablissement : site de Paris Dauphine-PSL (10/2026)",
-    "statut": "termine",
-    "horizon": "Cartographie livree et verifiee le 22/10 (branche docs/cartographie-dauphine 7aeeee93). Page : https://claude.ai/artifact/MWMGBxFCeJcCgsuniCwHAZ. Integration = lot a part, apres eco-gestion.",
+    "statut": "attente",
+    "horizon": "26/10 : MIS A PLUS TARD (Matteo 13498), on reste sur le chantier en cours (eco-gestion puis vitesse). Integration = lot a part, apres la mise en prod du lot eco-gestion (13 formations Dauphine absentes car droit/eco hors domaine). Decisions de Matteo avant tout code : U2 (fiche nee du site seul), U3 (provenance par page), U8 (licence des pages d'universite). Points U1-U9 seulement sur la branche docs/cartographie-dauphine, a reporter au backlog principal a la fusion du lot eco. | Avant : Cartographie livree et verifiee le 22/10 (branche docs/cartographie-dauphine 7aeeee93). Page : https://claude.ai/artifact/MWMGBxFCeJcCgsuniCwHAZ. Integration = lot a part, apres eco-gestion.",
     "resume": "163 formations sur le site (8 en base, 13 hors domaine, 142 hors sources nationales dont 90 M2) ; 130 des 155 absentes ont une preuve nationale (InserSup, RNCP, psup/mm), 25 aucune. L1 MIDO : base seule 0 poursuite 0 metier, avec le site 22 formations et 21 metiers selon l'universite. 983 pages, 0 LLM. Incident : 212 requetes interdites (robotparser sans joker) + 589 doublons http, corriges (analyseur RFC 9309, garde-fous a la requete, budget). Reste a decider : metiers du site vs Onisep (5/63 noms exacts), schema de provenance, fiche nee d'un site sans cle nationale.",
     "liens": []
   },

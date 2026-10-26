@@ -1,14 +1,6 @@
 {
- "genere_le": "2026-10-26T08:02:38Z",
+ "genere_le": "2026-10-26T11:46:49Z",
  "prs": [
-  {
-   "mergedAt": null,
-   "number": 283,
-   "state": "OPEN",
-   "title": "docs(backlog): vitesse et coût par question, mesures du 26/10",
-   "url": "https://github.com/matjussu/OrientAI/pull/283",
-   "repo": "OrientAI"
-  },
   {
    "mergedAt": null,
    "number": 282,
@@ -32,6 +24,30 @@
    "title": "Démo : survol des icônes, 3 variantes par bouton (à ne pas fusionner)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/110",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-26T10:59:45Z",
+   "number": 283,
+   "state": "MERGED",
+   "title": "docs(backlog): vitesse et coût par question, mesures du 26/10",
+   "url": "https://github.com/matjussu/OrientAI/pull/283",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-10-26T10:56:45Z",
+   "number": 285,
+   "state": "MERGED",
+   "title": "docs(prod): témoin du journal par appel, Scaleway omet le détail du cache (B123)",
+   "url": "https://github.com/matjussu/OrientAI/pull/285",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-10-26T10:35:18Z",
+   "number": 284,
+   "state": "MERGED",
+   "title": "feat(api): journal par appel du cerveau, coupure ORIENTIA_TIMEOUT journalisée",
+   "url": "https://github.com/matjussu/OrientAI/pull/284",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-10-21T18:36:42Z",
@@ -383,22 +399,6 @@
    "state": "MERGED",
    "title": "docs(recette): banc de recette v2i, verdict gelable (G1 1/59, G2 4,21)",
    "url": "https://github.com/matjussu/OrientAI/pull/262",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-13T06:09:18Z",
-   "number": 260,
-   "state": "MERGED",
-   "title": "docs(couverture): mesure du 12/10 sur la base de prod, BACKLOG lots 3 à 8 à jour",
-   "url": "https://github.com/matjussu/OrientAI/pull/260",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-12T14:53:07Z",
-   "number": 259,
-   "state": "MERGED",
-   "title": "docs(rendu): lot rendu propre en prod (c37a315c), témoins et B70",
-   "url": "https://github.com/matjussu/OrientAI/pull/259",
    "repo": "OrientAI"
   }
  ]
