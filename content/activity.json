@@ -1,6 +1,14 @@
 {
- "genere_le": "2026-10-26T06:53:10Z",
+ "genere_le": "2026-10-26T08:02:38Z",
  "prs": [
+  {
+   "mergedAt": null,
+   "number": 283,
+   "state": "OPEN",
+   "title": "docs(backlog): vitesse et coût par question, mesures du 26/10",
+   "url": "https://github.com/matjussu/OrientAI/pull/283",
+   "repo": "OrientAI"
+  },
   {
    "mergedAt": null,
    "number": 282,
@@ -391,14 +399,6 @@
    "state": "MERGED",
    "title": "docs(rendu): lot rendu propre en prod (c37a315c), témoins et B70",
    "url": "https://github.com/matjussu/OrientAI/pull/259",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-12T14:40:36Z",
-   "number": 258,
-   "state": "MERGED",
-   "title": "feat(rendu): lot rendu propre R1 à R4 (B28, B40, B51, B52, B20, B57) - NE PAS MERGER SEUL",
-   "url": "https://github.com/matjussu/OrientAI/pull/258",
    "repo": "OrientAI"
   }
  ]
