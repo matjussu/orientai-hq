@@ -1,12 +1,12 @@
 {
- "genere_le": "2026-10-26T13:15:21Z",
+ "genere_le": "2026-10-26T21:47:54Z",
  "prs": [
   {
    "mergedAt": null,
-   "number": 282,
+   "number": 287,
    "state": "OPEN",
-   "title": "Domaine économie-gestion, lot 1 (v2n) : brouillon pour la CI, ne pas merger",
-   "url": "https://github.com/matjussu/OrientAI/pull/282",
+   "title": "docs(vitesse-2): analyse chiffrée de trois pistes, sonde Scaleway (glm-5.3 accepte « none »)",
+   "url": "https://github.com/matjussu/OrientAI/pull/287",
    "repo": "OrientAI"
   },
   {
@@ -24,6 +24,30 @@
    "title": "Démo : survol des icônes, 3 variantes par bouton (à ne pas fusionner)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/110",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-26T21:47:31Z",
+   "number": 288,
+   "state": "MERGED",
+   "title": "docs(prod-v2p): v2p en prod, témoins, BACKLOG et rapport",
+   "url": "https://github.com/matjussu/OrientAI/pull/288",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-10-26T21:36:57Z",
+   "number": 286,
+   "state": "MERGED",
+   "title": "feat(v2o): lot vitesse, liste d'outils compactée (L3 plafond codé mais éteint)",
+   "url": "https://github.com/matjussu/OrientAI/pull/286",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-10-26T21:36:55Z",
+   "number": 282,
+   "state": "MERGED",
+   "title": "v2p en prod : économie-gestion lot 1 et liste d'outils compactée",
+   "url": "https://github.com/matjussu/OrientAI/pull/282",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-10-26T10:59:45Z",
@@ -375,30 +399,6 @@
    "state": "MERGED",
    "title": "feat(recherche): B72, mots de discipline des diplômes de santé dans la recherche par intitulé",
    "url": "https://github.com/matjussu/OrientAI/pull/264",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-13T06:35:59Z",
-   "number": 263,
-   "state": "MERGED",
-   "title": "docs(couverture): B72 mesuré, cause lexicale, correctif proposé",
-   "url": "https://github.com/matjussu/OrientAI/pull/263",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-13T06:11:16Z",
-   "number": 261,
-   "state": "MERGED",
-   "title": "feat(eval): version v2i du lanceur multiversion (banc de recette), garde au facturé",
-   "url": "https://github.com/matjussu/OrientAI/pull/261",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-13T06:10:09Z",
-   "number": 262,
-   "state": "MERGED",
-   "title": "docs(recette): banc de recette v2i, verdict gelable (G1 1/59, G2 4,21)",
-   "url": "https://github.com/matjussu/OrientAI/pull/262",
    "repo": "OrientAI"
   }
  ]
