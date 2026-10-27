@@ -1132,5 +1132,12 @@
     "statut": "acte",
     "qui": "Matteo (13645), sur les recos de Jarvis (13641, 13643)",
     "pourquoi": "Relectures groupees des lots BTS (RELECTURE-bts.md) et masters (RELECTURE-masters.md) de Claudette 1. BTS : 72 groupes lus valides, 27 groupes donnes par domaine (ingenieur, vie, eco-gestion pour les technico-commerciaux, arts, sciences humaines), travail social 332 en sciences humaines, communication 32 en lettres-langues-com, groupe 343 en sciences de la vie, 345 (juriste notarial) en droit, regle R1 du 05/10 appliquee aux BTS (128 metiers sur 339 retires). Masters : insertion InserSup validee pour tous les domaines neufs, 18 mentions prises du libelle MonMaster exact, MEEF (1 121 masters) en nouveau domaine d'affichage Enseignement et education, masters de sante gardes dans leur discipline, theologie en sciences humaines, AEI en droit, 4 secteurs proposes valides, metiers valides (98 mentions sans metier en B201)."
+  },
+  {
+    "date": "2026-10-27",
+    "titre": "Chantier vitesse : on arrete les reglages du modele, on range proprement, on garde deux filets de fiabilite",
+    "statut": "acte",
+    "qui": "Matteo (13649, 13651), sur la reco de Jarvis (13650)",
+    "pourquoi": "Bancs du 26 et 27/10 : les deux reglages du modele (plafond de longueur L3, premier appel sans reflexion v2q) ont paye leur gain de temps en qualite (v2q : references -0,152, defaut B173, raisonnement du modele servi 3 fois). Acquis gardes en prod : liste d'outils compactee, journal par appel, cerveau chez Scaleway. Le levier vitesse restant est le fournisseur (decision fin novembre, facture et mesures sur plusieurs jours ; Mistral debitait deux fois plus vite que Scaleway le 27/10). Gardes : B174 (ne jamais servir le raisonnement du modele) et B172 (basculer sur Mistral quand Scaleway ne repond plus, panne du 27/10 11h00-11h34), prod sur go. Claudette 2 rejoint ensuite la couverture (version moteur de P1)."
   }
 ]
