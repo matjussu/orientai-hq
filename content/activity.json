@@ -1,12 +1,28 @@
 {
- "genere_le": "2026-10-27T06:38:09Z",
+ "genere_le": "2026-10-28T07:40:56Z",
  "prs": [
   {
    "mergedAt": null,
-   "number": 274,
+   "number": 297,
    "state": "OPEN",
-   "title": "feat(v2m): mécanismes back (calculer, Clairière, faux relevés, RUBRIC_V2M, contrôles de clarté)",
-   "url": "https://github.com/matjussu/OrientAI/pull/274",
+   "title": "feat(couverture): lot L4, formations spécifiques (+ recopie de la relecture L3, 13655)",
+   "url": "https://github.com/matjussu/OrientAI/pull/297",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": null,
+   "number": 293,
+   "state": "CLOSED",
+   "title": "feat(couverture): lot L3, licences, BUT et CPGE littéraires ; relectures 13645 recopiées",
+   "url": "https://github.com/matjussu/OrientAI/pull/293",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": null,
+   "number": 291,
+   "state": "CLOSED",
+   "title": "feat(couverture): L2, tous les masters rangés par secteur SISE (empilée sur #290)",
+   "url": "https://github.com/matjussu/OrientAI/pull/291",
    "repo": "OrientAI"
   },
   {
@@ -16,6 +32,70 @@
    "title": "Démo : survol des icônes, 3 variantes par bouton (à ne pas fusionner)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/110",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-28T07:19:25Z",
+   "number": 299,
+   "state": "MERGED",
+   "title": "docs(reprise): pause après P1, aucun ordre actif, prochain chantier probable",
+   "url": "https://github.com/matjussu/OrientAI/pull/299",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-10-28T07:14:35Z",
+   "number": 298,
+   "state": "MERGED",
+   "title": "docs(prod): témoins de la v2r en prod, procédure exécutée, BACKLOG et REPRISE",
+   "url": "https://github.com/matjussu/OrientAI/pull/298",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-10-28T07:00:09Z",
+   "number": 290,
+   "state": "MERGED",
+   "title": "feat(couverture): L1, tous les BTS rangés par groupe NSF, métiers, B183",
+   "url": "https://github.com/matjussu/OrientAI/pull/290",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-10-28T07:00:07Z",
+   "number": 296,
+   "state": "MERGED",
+   "title": "v2r en prod : P1, base L3 (BTS, masters, licences, BUT, CPGE littéraires), avec les filets B172 et B174",
+   "url": "https://github.com/matjussu/OrientAI/pull/296",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-10-28T06:20:43Z",
+   "number": 295,
+   "state": "MERGED",
+   "title": "docs(prod): témoins des filets B172 et B174 en prod, sonde appariée, REPRISE",
+   "url": "https://github.com/matjussu/OrientAI/pull/295",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-10-27T17:52:49Z",
+   "number": 294,
+   "state": "MERGED",
+   "title": "fix(api): filets de fiabilité B172 (Scaleway muet bascule) et B174 (garde de rendu)",
+   "url": "https://github.com/matjussu/OrientAI/pull/294",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-10-27T17:46:15Z",
+   "number": 292,
+   "state": "MERGED",
+   "title": "docs(vitesse-2): clôture du chantier, éclaireur et banc vertical de la v2q (docs seules)",
+   "url": "https://github.com/matjussu/OrientAI/pull/292",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-10-27T10:56:28Z",
+   "number": 289,
+   "state": "MERGED",
+   "title": "feat(couverture): L0, périmètre piloté par table et outillage générique de lot",
+   "url": "https://github.com/matjussu/OrientAI/pull/289",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-10-27T06:35:15Z",
@@ -319,86 +399,6 @@
    "state": "MERGED",
    "title": "feat(api): refonte Clairière, M1 : champs ajoutés à done (C1, C2, C4, tour_id)",
    "url": "https://github.com/matjussu/OrientAI/pull/275",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-14T08:25:48Z",
-   "number": 273,
-   "state": "MERGED",
-   "title": "docs(v2m): faisabilité clarté (ordre 2026-10-14-0930)",
-   "url": "https://github.com/matjussu/OrientAI/pull/273",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-14T05:57:32Z",
-   "number": 270,
-   "state": "MERGED",
-   "title": "docs(limites): erratum, 3 345 formations distinctes (et non 3 408)",
-   "url": "https://github.com/matjussu/OrientAI/pull/270",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-13T20:48:11Z",
-   "number": 272,
-   "state": "MERGED",
-   "title": "docs(v2l): relevés de la mise en prod du 13/10",
-   "url": "https://github.com/matjussu/OrientAI/pull/272",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-13T20:36:17Z",
-   "number": 271,
-   "state": "MERGED",
-   "title": "v2l en prod : prompt v7.1, routeur à trois niveaux, repères (ordre 2026-10-13-1305)",
-   "url": "https://github.com/matjussu/OrientAI/pull/271",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-13T11:00:23Z",
-   "number": 269,
-   "state": "MERGED",
-   "title": "docs(prod): v1.1-fiches en prod (B74 à B77 fermés, REPRISE, statut)",
-   "url": "https://github.com/matjussu/OrientAI/pull/269",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-13T10:52:11Z",
-   "number": 268,
-   "state": "MERGED",
-   "title": "fix(v2): fiches non trouvées, B74 à B77 (plafond, sigles, communes, coût dans comparer)",
-   "url": "https://github.com/matjussu/OrientAI/pull/268",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-13T08:49:11Z",
-   "number": 267,
-   "state": "MERGED",
-   "title": "docs(audits): 4 audits de forme et du routeur, synthèse pour la séance maquettes (ordre 1018)",
-   "url": "https://github.com/matjussu/OrientAI/pull/267",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-13T07:52:56Z",
-   "number": 266,
-   "state": "MERGED",
-   "title": "docs(gel): v1 « corpus restreint », limites, version courte, règle de gel",
-   "url": "https://github.com/matjussu/OrientAI/pull/266",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-13T07:36:09Z",
-   "number": 265,
-   "state": "MERGED",
-   "title": "docs(recherche): B72 en prod, procédure jouée et témoins réels",
-   "url": "https://github.com/matjussu/OrientAI/pull/265",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-13T07:10:09Z",
-   "number": 264,
-   "state": "MERGED",
-   "title": "feat(recherche): B72, mots de discipline des diplômes de santé dans la recherche par intitulé",
-   "url": "https://github.com/matjussu/OrientAI/pull/264",
    "repo": "OrientAI"
   }
  ]

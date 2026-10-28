@@ -1160,5 +1160,12 @@
     "statut": "acte",
     "qui": "Matteo (13687), sur les recos de Jarvis (13685)",
     "pourquoi": "Version moteur v2r (Claudette 2, PR #296) qui sert la base L3 (30 043 formations, 17 domaines). Valide : phrases des 5 domaines neufs ; phrase honnete sur les ecoles specifiques absentes jusqu'a P2 ; 37 sigles BTS/BUT (MCO, NDRC, GPME, CG...) et STAPS ; plafond de test metiers releve a 5 500 caracteres ; fiche Comment je fonctionne corrigee (17 domaines, 29 649 formations, cerveau Scaleway avec Mistral en secours, conservation des donnees selon la doc Scaleway). Go des depenses : recalcul de l'index (plafond 0,05 USD) et recette P1 (eclaireur puis recette chez Mistral contre la reference v2p du 26/10, plafond 20,20 USD). Mise en prod de P1 sur go separe si la recette passe."
+  },
+  {
+    "date": "2026-10-28",
+    "titre": "Reprise apres P1 : ordre des chantiers valide, train P2 et verificateur lances, lancement de janvier en freemium (questions gratuites puis abonnement mensuel + pack Parcoursup/MonMaster)",
+    "statut": "acte",
+    "qui": "Matteo (13707), sur le plan et les recos de Jarvis (13706)",
+    "pourquoi": "Plan de Jarvis (13706) : Claudette 1 train P2 (base L4 + bugs de recette P1, Dauphine B240 d'abord) puis Dauphine, clarte et metiers, P3 catalogue 2027 (carte le 17/12, prod avant le 08/01) ; Claudette 2 verificateur des chiffres (chiffres designes, decision du 14/10) pour monter dans P2, puis comptes. Matteo valide l'ordre ; dates indicatives (on avance plus vite que les estimations). Go P2 et verificateur (ordres 2026-10-28-0840). Comptes des le 9/11 : on verra selon l'avancement. Reco Jarvis (gratuit en janvier, paiement par les etablissements ensuite) NON retenue : en janvier, quelques questions gratuites puis abonnement, avec deux offres : abonnement mensuel et pack Parcoursup/MonMaster. Consequence : le chantier comptes inclut le paiement et le compteur de questions gratuites pour janvier. Points ouverts : nombre de questions gratuites, prix, prestataire de paiement, cout par question mesure 0,11 USD (26/10) contre 0,042 EUR au business plan."
   }
 ]
