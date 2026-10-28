@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-10-28",
+    "titre": "Go prod P1 et relecture L4 validee",
+    "statut": "acte",
+    "qui": "Matteo",
+    "pourquoi": "Recette P1 reussie selon la regle (13,62 USD, erreurs de fait 1 contre 3). Go mise en prod P1 (v2r, base L3 30 043 formations, 17 domaines) et fusion #295 (13691). Relecture L4 (13693) : Droit-Maths inexistant constate ; insertion des 164 doubles L3 gardee cachee jusqu'a P2 ; regle du diplome d'ingenieur unique validee (140 fiches)."
+  },
+  {
     "date": "2026-10-26",
     "titre": "Retours du jury Dauphine : B2C d'abord (freemium IA + pack saison Parcoursup / MonMaster), conseillers en 2027 a la commission",
     "statut": "ouvert",
