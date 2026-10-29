@@ -1167,5 +1167,19 @@
     "statut": "acte",
     "qui": "Matteo (13707), sur le plan et les recos de Jarvis (13706)",
     "pourquoi": "Plan de Jarvis (13706) : Claudette 1 train P2 (base L4 + bugs de recette P1, Dauphine B240 d'abord) puis Dauphine, clarte et metiers, P3 catalogue 2027 (carte le 17/12, prod avant le 08/01) ; Claudette 2 verificateur des chiffres (chiffres designes, decision du 14/10) pour monter dans P2, puis comptes. Matteo valide l'ordre ; dates indicatives (on avance plus vite que les estimations). Go P2 et verificateur (ordres 2026-10-28-0840). Comptes des le 9/11 : on verra selon l'avancement. Reco Jarvis (gratuit en janvier, paiement par les etablissements ensuite) NON retenue : en janvier, quelques questions gratuites puis abonnement, avec deux offres : abonnement mensuel et pack Parcoursup/MonMaster. Consequence : le chantier comptes inclut le paiement et le compteur de questions gratuites pour janvier. Points ouverts : nombre de questions gratuites, prix, prestataire de paiement, cout par question mesure 0,11 USD (26/10) contre 0,042 EUR au business plan."
+  },
+  {
+    "date": "2026-10-29",
+    "titre": "P2 en prod (v2s) : 33 547 formations, formations specifiques, Dauphine, fourchettes sur l'ensemble, parcours metiers ; recette non concluante a la lettre, mise en prod sur go",
+    "statut": "acte",
+    "qui": "Matteo (13803), sur le verdict et la reco de Jarvis (13802)",
+    "pourquoi": "Recette P2 (Claudette 1, 16,95 USD sur 20,70) : D1a tenu (1 contre 1), D8 non imputable apres rejeu cible alterne de 26 tours (7 contre 6), K-P2 verts sauf b (fourchette resserree 1 contre 2 pour la v2r : rouge, cause mesuree hors regression), D1b non concluant a -0,101 (-0,042 hors echeances), juge sans derive. Prod : merge #297 32abb9bb, deploiement Railway 2021cee0, base base_c_20261029_v2s a54f69f9a042, corpus a553acf4db99 (regles des chaines travail social, art, IEP, magistrat), filets B172/B174, cerveau Scaleway ; temoins S1, T9, E12 verts ; retour arriere : revert 32abb9bb + ORIENTIA_BASE_C_PATH sur base_c_20261028_v2r. Corrige aussi un defaut de la v2r (B273). Limite Mistral 100 EUR atteinte deux fois pendant la recette, relevee par Matteo."
+  },
+  {
+    "date": "2026-10-29",
+    "titre": "Verificateur des chiffres : forme 'jetons ecrits par le modele' abandonnee, voie (b) en cours ; carte de la reflexion de Claire etablie",
+    "statut": "acte",
+    "qui": "Jarvis, Matteo informe (13770, 13787, 13792)",
+    "pourquoi": "Recette du lot (3 bras Scaleway) arretee a 36 tours : 9 coupures sur 12 contre 4, la reflexion part trop loin. Rejeu avec capture du raisonnement puis banc de capture (19 tours, 2,23 USD) : recherche = 52 % de choix d'outil, redaction sans poste dominant, reecriture = 35 % de forme des chiffres. Voie (b) (redaction v8 puis appel court qui pose les jetons, controle mot pour mot et concordance) : eclaireur 4,47 USD, ne passe pas sur les echeances (4 contre 3, aucune due a l'appel), 1 reecriture contre 6, moins cher, 0 paire fausse ; forme a corriger. Decouverte B296 : le SDK Mistral n'envoie pas reasoning_effort low/medium, trois anciennes conclusions marquees non etablies."
   }
 ]

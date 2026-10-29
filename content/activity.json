@@ -1,14 +1,6 @@
 {
- "genere_le": "2026-10-28T07:40:56Z",
+ "genere_le": "2026-10-29T16:42:45Z",
  "prs": [
-  {
-   "mergedAt": null,
-   "number": 297,
-   "state": "OPEN",
-   "title": "feat(couverture): lot L4, formations spécifiques (+ recopie de la relecture L3, 13655)",
-   "url": "https://github.com/matjussu/OrientAI/pull/297",
-   "repo": "OrientAI"
-  },
   {
    "mergedAt": null,
    "number": 293,
@@ -32,6 +24,14 @@
    "title": "Démo : survol des icônes, 3 variantes par bouton (à ne pas fusionner)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/110",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-29T16:35:26Z",
+   "number": 297,
+   "state": "MERGED",
+   "title": "v2s en prod : P2, base P2 (formations spécifiques du lot L4), chaînes, campus à l'étranger, bornes de l'ensemble",
+   "url": "https://github.com/matjussu/OrientAI/pull/297",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-10-28T07:19:25Z",
