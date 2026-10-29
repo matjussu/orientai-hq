@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-10-29T16:42:45Z",
+ "genere_le": "2026-10-29T19:25:34Z",
  "prs": [
   {
    "mergedAt": null,
@@ -24,6 +24,14 @@
    "title": "Démo : survol des icônes, 3 variantes par bouton (à ne pas fusionner)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/110",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-29T17:05:54Z",
+   "number": 300,
+   "state": "MERGED",
+   "title": "docs(prod-v2s): témoins de la mise en prod de la v2s (29/10)",
+   "url": "https://github.com/matjussu/OrientAI/pull/300",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-10-29T16:35:26Z",
@@ -391,14 +399,6 @@
    "state": "MERGED",
    "title": "feat(api): refonte Clairière, M2 : POST /v2/signalements (contrat C3)",
    "url": "https://github.com/matjussu/OrientAI/pull/276",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-15T20:53:22Z",
-   "number": 275,
-   "state": "MERGED",
-   "title": "feat(api): refonte Clairière, M1 : champs ajoutés à done (C1, C2, C4, tour_id)",
-   "url": "https://github.com/matjussu/OrientAI/pull/275",
    "repo": "OrientAI"
   }
  ]

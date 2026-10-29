@@ -1181,5 +1181,12 @@
     "statut": "acte",
     "qui": "Jarvis, Matteo informe (13770, 13787, 13792)",
     "pourquoi": "Recette du lot (3 bras Scaleway) arretee a 36 tours : 9 coupures sur 12 contre 4, la reflexion part trop loin. Rejeu avec capture du raisonnement puis banc de capture (19 tours, 2,23 USD) : recherche = 52 % de choix d'outil, redaction sans poste dominant, reecriture = 35 % de forme des chiffres. Voie (b) (redaction v8 puis appel court qui pose les jetons, controle mot pour mot et concordance) : eclaireur 4,47 USD, ne passe pas sur les echeances (4 contre 3, aucune due a l'appel), 1 reecriture contre 6, moins cher, 0 paire fausse ; forme a corriger. Decouverte B296 : le SDK Mistral n'envoie pas reasoning_effort low/medium, trois anciennes conclusions marquees non etablies."
+  },
+  {
+    "date": "2026-10-29",
+    "titre": "Verificateur des chiffres : bancs en pause apres l'eclaireur 2 de la voie (b), reprise apres le chantier vitesse",
+    "statut": "acte",
+    "qui": "Jarvis, Matteo informe (13818) et d'accord (13819)",
+    "pourquoi": "Eclaireur 2 (27 tours par bras, 7,68 USD) : garantie tenue (0 paire fausse sur 135, 0 mot change, 0 defaut de forme), plus rapide (0,927) et moins cher, mais C1a/C1c (4 echeances contre 0) et C6 (3 phrases justes retirees) tombent ; aucune echeance ne vient de l'appel. Le taux d'echeances varie de 0 a 23 % d'un banc a l'autre sur le meme code : tout critere d'echeance mesure surtout le hasard. Priorite au chantier vitesse (carte de la reflexion : choix d'outil 52 % des recherches). Cause probable des crashs Ubuntu de la semaine : 28 a 31 Go de copies de base gardees par suite de tests ; correctif tmp_path_retention_policy = failed (5b06bb09) a faire entrer dans main."
   }
 ]
