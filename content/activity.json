@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-10-30T09:31:35Z",
+ "genere_le": "2026-10-30T18:28:15Z",
  "prs": [
   {
    "mergedAt": null,
@@ -23,6 +23,38 @@
    "state": "OPEN",
    "title": "Démo : survol des icônes, 3 variantes par bouton (à ne pas fusionner)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/110",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-30T18:27:39Z",
+   "number": 304,
+   "state": "MERGED",
+   "title": "docs(prod-v2t): v2t en prod, témoins, rouge du front (B336) et correctif",
+   "url": "https://github.com/matjussu/OrientAI/pull/304",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-10-30T18:23:26Z",
+   "number": 120,
+   "state": "MERGED",
+   "title": "fix(clairiere): retirer les identifiants univ restés à un crochet dans le texte",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/120",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-30T18:05:33Z",
+   "number": 303,
+   "state": "MERGED",
+   "title": "v2t en prod : lot Dauphine (fiches du site de l'université) et F1",
+   "url": "https://github.com/matjussu/OrientAI/pull/303",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-10-30T11:48:11Z",
+   "number": 119,
+   "state": "MERGED",
+   "title": "feat(universite): fiches lues sur le site d'une université affichées comme les autres (F1, lot Dauphine)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/119",
    "repo": "OrientAI_Platform"
   },
   {
@@ -354,14 +386,6 @@
    "repo": "OrientAI_Platform"
   },
   {
-   "mergedAt": "2026-10-16T13:48:01Z",
-   "number": 279,
-   "state": "MERGED",
-   "title": "chore(clairiere): vecteur C4-02 réaligné sur le site (décision 12886)",
-   "url": "https://github.com/matjussu/OrientAI/pull/279",
-   "repo": "OrientAI"
-  },
-  {
    "mergedAt": "2026-10-16T13:46:36Z",
    "number": 97,
    "state": "MERGED",
@@ -375,30 +399,6 @@
    "state": "MERGED",
    "title": "test(clairiere): transitions, propriété de la scène en verdict, budget en relevé",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/96",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-10-16T13:40:51Z",
-   "number": 95,
-   "state": "MERGED",
-   "title": "fix(clairiere): défauts des planches réelles 2, 3, 4, 5, 8, 10",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/95",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-10-16T13:36:55Z",
-   "number": 278,
-   "state": "MERGED",
-   "title": "chore(prod): le canary exige le bloc signalements_ecriture",
-   "url": "https://github.com/matjussu/OrientAI/pull/278",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-16T13:14:49Z",
-   "number": 94,
-   "state": "MERGED",
-   "title": "fix(clairiere): vecteurs C5, coût de la trame absent quand la route n'en a pas",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/94",
    "repo": "OrientAI_Platform"
   }
  ]

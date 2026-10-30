@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-30",
+    "titre": "Dauphine en prod (v2t) : 130 formations du site, fiches cliquables, Claire repond apres la L1 MIDO",
+    "statut": "acte",
+    "qui": "Matteo (13908 go prod, 13912 autorisation des gestes Railway), Jarvis (gestes de prod, temoins), Claudette 1",
+    "pourquoi": "EN PROD le 30/10 a 19h11 : merge #303 2a48941f, deploiement Railway e244b5f1, base base_c_20261030_v2t 2e86c1b31161 (33 677 formations dont 130 nees du site de Dauphine), prompt v10, /health verifie. Front #119 (fiches universite) en prod a 13h, correctif #120 (identifiants univ bruts dans le texte, vus au temoin Jarvis sur clairiere.eu) a 19h25. Recette 12,09 USD : erreurs de fait 1 contre 1, criteres Dauphine verts, delais non imputables (rejeu alterne 4 contre 5), note des references -0,089 non concluant (meme profil que P2), go Matteo. Mise en prod 1,15 USD. A suivre : B336 (identifiant a un crochet = carte perdue, fond back), B339 (Claire dit MIDO = nom de la L3). Retour arriere : revert 2a48941f + ORIENTIA_BASE_C_PATH sur base_c_20261029_v2s."
+  },
+  {
+    "date": "2026-10-30",
     "titre": "Dauphine : fiches cliquables dans le meme lot, compteur normal, meme liste, prompt v10 valide ; alerte Mistral en prod",
     "statut": "acte",
     "qui": "Matteo (13835, 13851, 13863), Jarvis, Claudette 1 et 2",
