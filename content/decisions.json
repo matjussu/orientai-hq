@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-10-30",
+    "titre": "Dauphine : fiches cliquables dans le meme lot, compteur normal, meme liste, prompt v10 valide ; alerte Mistral en prod",
+    "statut": "acte",
+    "qui": "Matteo (13835, 13851, 13863), Jarvis, Claudette 1 et 2",
+    "pourquoi": "Dauphine (v2t, Claudette 1) : 130 formations nees du site ajoutees (117 rattachees a InserSup + 13 M2 relies a leur M1, 12 dehors), base construite et verte (diff : ajouts seulement), temoin L1 MIDO passe (L2 puis L3, plus de metiers apres une L1), sigle MIDO reconnu. Fiches cliquables (F1) dans le meme lot (Matteo 13851) : meme liste avec etiquette, bouton Voir sur le site de Dauphine, compteur normal sans mention, et selon l'universite = source officielle de l'universite, pas une reserve (13863). Prompt v10 valide (4 ajouts). Prod visee le 13/11. Vitesse (v2u, Claudette 2) : lot 1 livre (mesure du temps independante du debit du jour), lot 2 code, lot 3 recadre par les besoins des eleves (outils qui decident a la place du modele, infos sante d'office), un seul banc a la fin (~35 USD, ~12/11). Alerte prod sur les refus Mistral (PR #302, fd45fc21) en prod, /health verifie, Claire inchangee (v2s)."
+  },
+  {
+    "date": "2026-10-30",
     "titre": "Plan recale apres P2 : Dauphine et chantier vitesse lances, produit complet vers le 08/01",
     "statut": "acte",
     "qui": "Matteo (13829 plan, 13830 go), Jarvis, Claudette 1 et 2",
