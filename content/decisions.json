@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-10-30",
+    "titre": "Plan recale apres P2 : Dauphine et chantier vitesse lances, produit complet vers le 08/01",
+    "statut": "acte",
+    "qui": "Matteo (13829 plan, 13830 go), Jarvis, Claudette 1 et 2",
+    "pourquoi": "P2 livre le 29/10, environ deux semaines avant le 15/11 prevu. Plan indicatif recale : Claudette 1 Dauphine (02-13/11), clarte et metiers (16/11-04/12), liste avant diffusion publique (07-16/12), P3 catalogue 2027 (17/12-08/01) ; Claudette 2 chantier vitesse (02-13/11, pourquoi Claire reflechit autant : choix d'outil 52 % du temps de recherche, 35 % des reecritures dues aux chiffres), reprise du verificateur (16-20/11), comptes et paiement (23/11-18/12). Mise en ligne publique mi-janvier, avant l'ouverture des voeux le 18/01. La date depend desormais des decisions des comptes (gratuit, prix, prestataire) d'ici mi-novembre, de l'avis juridique sur les mineurs et du passage Vercel Pro. Ordres 2026-10-30-0840 : phase 0 gratuite pour les deux, decisions de Matteo avant le code (Dauphine U2, U3, U5, U8) et avant tout banc payant (vitesse)."
+  },
+  {
     "date": "2026-10-28",
     "titre": "Go prod P1 et relecture L4 validee",
     "statut": "acte",
