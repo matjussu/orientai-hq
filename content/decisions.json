@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-10-31",
+    "titre": "Vitesse : eclaireurs joues, banc final chez Mistral lundi, puis comptes et paiement",
+    "statut": "acte",
+    "qui": "Matteo (13880 option A, 13923 bancs chez Mistral, 13932 plan valide), Jarvis, Claudette 2",
+    "pourquoi": "Eclaireur L2 (4,58 USD, Scaleway) tenu : reecriture des seuls chiffres sans reflexion 3 fois plus rapide, cout -12 %, aucune perte. Eclaireur L3 (7,45 USD) ne passe pas ses criteres K1/K2 mais outils rates 1 contre 6, cout median -28 % et temps normalise 57,5 contre 79,6 s, en partie dus au hasard du jour (les tours sans mecanisme gagnent deja ~20 s) : seul un banc de 79 tours peut trancher. Arret du 30/10 sur le plafond de 120 s par appel non releve par le banc : corrige (levier et garde d'echeance). Decisions : bancs desormais chez Mistral (2 a 3 fois moins cher, meme modele), test court chez Scaleway avant chaque prod ; chez Mistral, la reecriture sans reflexion est refusee par le modele, donc eteinte au banc et revalidee au test court Scaleway. Banc commun v2t contre v2u (9 changements : menage des outils, theme retire, noms de filiere et rayon resolus par l'outil, homonymes, bloc de la formation nommee, cout et salaire a la demande, profil par le code, sante d'office) lundi : 12 USD estimes, plafond 15. Gain attendu surtout fiabilite et cout (~10-15 %), vitesse modeste. Ensuite Claudette 2 passe aux comptes et au paiement."
+  },
+  {
     "date": "2026-10-30",
     "titre": "Dauphine en prod (v2t) : 130 formations du site, fiches cliquables, Claire repond apres la L1 MIDO",
     "statut": "acte",
