@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-10-31T11:40:43Z",
+ "genere_le": "2026-11-02T12:07:43Z",
  "prs": [
   {
    "mergedAt": null,
@@ -24,6 +24,14 @@
    "title": "Démo : survol des icônes, 3 variantes par bouton (à ne pas fusionner)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/110",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-10-31T11:44:01Z",
+   "number": 305,
+   "state": "MERGED",
+   "title": "docs(reprise): point de reprise du 31/10, B339",
+   "url": "https://github.com/matjussu/OrientAI/pull/305",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-10-30T18:27:39Z",
@@ -247,14 +255,6 @@
    "state": "MERGED",
    "title": "docs(prod): bascule du cerveau vers Scaleway exécutée le 20/10",
    "url": "https://github.com/matjussu/OrientAI/pull/281",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-20T08:38:17Z",
-   "number": 280,
-   "state": "MERGED",
-   "title": "feat(api): cerveau servi par Scaleway, Mistral en secours appel par appel",
-   "url": "https://github.com/matjussu/OrientAI/pull/280",
    "repo": "OrientAI"
   },
   {

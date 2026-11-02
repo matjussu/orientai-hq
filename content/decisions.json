@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-11-02",
+    "titre": "Seance d'etude du moteur de Claire, audit A a Z lance, banc vitesse decale, jugement humain prevu",
+    "statut": "acte",
+    "qui": "Matteo (13985, 13990), Jarvis",
+    "pourquoi": "Etude du moteur etape par etape sur une vraie question (page privee, 8 etapes) et rejeu en conditions de prod (Scaleway, 92 s, 0,19 USD). 8 constats mesures, dont : fausse alerte du verificateur sur un nombre de procedure juste (« 3 propositions », la section dit « trois »), reecriture de 53 s sur 92, deux fois sur deux ; identifiants ecrits a un crochet, donc aucune carte affichee (rare aux bancs, tombe sur le rejeu) ; secours hors de la question ; textes fixes du filtre a l'ancien perimetre. Decisions : 1 A audit par Claudette 1 en lecture seule, confronte au BACKLOG et classe par impact ; 2 C jugement humain d'abord sur les questions de banc rejouees, puis sur de vraies conversations anonymisees ; 3 banc commun vitesse decale apres l'audit."
+  },
+  {
     "date": "2026-10-31",
     "titre": "Vitesse : eclaireurs joues, banc final chez Mistral lundi, puis comptes et paiement",
     "statut": "acte",
