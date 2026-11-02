@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-02",
+    "titre": "Lecture de Matteo : la version actuelle reste la reference, A sans reflexion non retenu ; verificateur en observation, limite de temps portee a 210 s, badge 'D'apres N fiches officielles'",
+    "statut": "acte",
+    "qui": "Matteo (14049, 14054, 14056, 14059), Jarvis",
+    "pourquoi": "Matteo a lu les 12 questions de l'eclaireur : la version actuelle est nettement meilleure, elle croise les donnees ; A sans reflexion fait des generalites et se trompe (20 voeux, 178 euros, 'Bonne nouvelle'). Le verificateur n'en est pas la cause : sur 12 reponses, 6 brouillons servis tels quels, 3 reecritures qui reformulent, et il abime une reponse (phrase d'ouverture retiree, V-INF-08). Les 3 depassements ne viennent pas d'une reecriture mais de la reflexion du premier brouillon. Decisions : pas de banc de 79 questions ; verificateur en observation (PR #307, v2v) ; limite du tour relevee a environ 210 s si Vercel le permet, avec rejeu de 4 USD au plus ; badge renomme, le controle n'etant plus assure. Rien n'est encore en prod : go de Matteo attendu. Prix accepte : 4 reponses sur 382 auraient servi un vrai defaut ; la vitesse generale ne s'ameliore pas."
+  },
+  {
+    "date": "2026-11-02",
     "titre": "Prototype A teste : la redaction sans reflexion divise la duree par 3 et le cout par 2, mais ecrit parfois de memoire ; pas de prod, lecture humaine d'abord",
     "statut": "en_cours",
     "qui": "Claudette 2 (rapport PROTOTYPE-A.md, PR #306 brouillon), Jarvis ; decision de Matteo attendue",
