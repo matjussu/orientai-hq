@@ -1,6 +1,20 @@
 [
   {
     "date": "2026-11-02",
+    "titre": "v2v EN PROD : verificateur en observation, limite du tour a 210 s, badge 'D'apres N fiches officielles', phrases d'attente et reprise apres arret",
+    "statut": "acte",
+    "qui": "Matteo (14073, autorisation dans le terminal de Claudette 1), Claudette 1, Jarvis",
+    "pourquoi": "Site #121 dafafff6, moteur #307 26e15aad, deploiement Railway 8a7a980f a 19h39. /health conforme (v2v, e9f4e54923d4, observation, 210 s, Scaleway), canary vert. Temoins : tour reel de Claudette 1 vert (57,6 s) ; temoin Chrome de Jarvis sur clairiere.eu vert (43 s, badge, cartes, phrase d'attente, 0 erreur). Non prouve : la chaine entiere sur une reponse au-dela de 120 s, les deux autres temoins non joues (garde de budget), la suite de tests complete avec base. Rejeu a 210 s : 1 reponse sur 15 sauvee par la limite, 13 sur 15 sans secours, 3 reculs. Retour arriere par variable. A lire dans les journaux : ce que le verificateur aurait attrape, duree reelle, citations invalides servies."
+  },
+  {
+    "date": "2026-11-02",
+    "titre": "Essai de mistral-large-4 et glm-5-3-flash sur le prototype A : a l'etude, lecture de Matteo attendue",
+    "statut": "en_cours",
+    "qui": "Claudette 2, Jarvis ; decision de Matteo attendue",
+    "pourquoi": "12 questions, 0,69 USD. Duree mediane 60,8 s (prod) / 47,2 (Large 4) / 16,4 (Flash) / 17,3 (GLM puis Flash). Lecture a l'aveugle automatique : le rapide n'est pas aussi bon, celui qui tient la qualite n'est pas beaucoup plus rapide. La lecture de Matteo tranche. Rien en prod."
+  },
+  {
+    "date": "2026-11-02",
     "titre": "Lecture de Matteo : la version actuelle reste la reference, A sans reflexion non retenu ; verificateur en observation, limite de temps portee a 210 s, badge 'D'apres N fiches officielles'",
     "statut": "acte",
     "qui": "Matteo (14049, 14054, 14056, 14059), Jarvis",

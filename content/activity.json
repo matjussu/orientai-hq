@@ -1,14 +1,6 @@
 {
- "genere_le": "2026-11-02T16:20:24Z",
+ "genere_le": "2026-11-02T18:43:35Z",
  "prs": [
-  {
-   "mergedAt": null,
-   "number": 307,
-   "state": "OPEN",
-   "title": "v2v : vérificateur en observation seule, interrupteur ORIENTIA_VERIFICATEUR",
-   "url": "https://github.com/matjussu/OrientAI/pull/307",
-   "repo": "OrientAI"
-  },
   {
    "mergedAt": null,
    "number": 306,
@@ -39,6 +31,22 @@
    "state": "OPEN",
    "title": "Démo : survol des icônes, 3 variantes par bouton (à ne pas fusionner)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/110",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-11-02T18:35:51Z",
+   "number": 307,
+   "state": "MERGED",
+   "title": "v2v : vérificateur en observation et tour de 210 s, par variables",
+   "url": "https://github.com/matjussu/OrientAI/pull/307",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-11-02T18:13:13Z",
+   "number": 121,
+   "state": "MERGED",
+   "title": "Tour de 210 s : client et relais patients, badge, attente et renvoi (B364, B365)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/121",
    "repo": "OrientAI_Platform"
   },
   {
@@ -391,14 +399,6 @@
    "state": "MERGED",
    "title": "fix(clairiere): vecteur C4-02, nos pages hors des pages officielles",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/97",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-10-16T13:43:09Z",
-   "number": 96,
-   "state": "MERGED",
-   "title": "test(clairiere): transitions, propriété de la scène en verdict, budget en relevé",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/96",
    "repo": "OrientAI_Platform"
   }
  ]
