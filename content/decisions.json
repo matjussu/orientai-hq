@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-02",
+    "titre": "Etude d'architecture : le verificateur ne protege presque plus, la reflexion de redaction est le seul levier d'ordre de grandeur ; deux prototypes lances",
+    "statut": "acte",
+    "qui": "Matteo (13999, 14002, 14009), Jarvis, Claudette 1",
+    "pourquoi": "Etude sur 457 tours de bancs, 0 USD (ETUDE-architecture.md). Verificateur sur v2s/v2t/v2u : 97 tours reecrits, 72 pour des fausses alertes seules (1 212 s), 4 vrais defauts dont 1 chiffre faux ; il laisse passer des chiffres rattaches a la mauvaise formation. Vitesse chez Scaleway : 39 s medianes dont 32 s de reflexion ; 'un coup' 29 s ; rediger sans reflexion 11 s et premier mot vers 5 s (plafonds, justesse non etablie) ; cout : entree 60 %, reflexion 36 %, texte 4 %. Decisions : prototype A (un appel decide, le code cherche, un appel redige, avec et sans reflexion ; eclaireur 36 tours Scaleway, plafond 6 USD, branche a part) ; prototype B (forme des chiffres libre, un seul controle : un chiffre attribue a une formation doit exister pour cette formation, phrase retiree, jamais de reecriture ; mesure gratuite sur 461 brouillons). Les corrections fines de l'audit du matin sont absorbees."
+  },
+  {
+    "date": "2026-11-02",
     "titre": "Seance d'etude du moteur de Claire, audit A a Z lance, banc vitesse decale, jugement humain prevu",
     "statut": "acte",
     "qui": "Matteo (13985, 13990), Jarvis",
