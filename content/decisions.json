@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-02",
+    "titre": "Prototype A teste : la redaction sans reflexion divise la duree par 3 et le cout par 2, mais ecrit parfois de memoire ; pas de prod, lecture humaine d'abord",
+    "statut": "en_cours",
+    "qui": "Claudette 2 (rapport PROTOTYPE-A.md, PR #306 brouillon), Jarvis ; decision de Matteo attendue",
+    "pourquoi": "Eclaireur chez Scaleway, 12 questions x 3 versions, 3,61 USD au tarif plein. Version actuelle / A avec reflexion / A sans reflexion : duree mediane 60,8 / 73,0 / 18,0 s ; cout 0,130 / 0,112 / 0,060 USD ; reponses de secours 3 / 3 / 0. A sans reflexion passe les 5 points durs ecrits avant le banc, mais ecrit des faits de memoire sous une citation (178 euros pour le paramedical, 20 formations sur Parcoursup), que ni le verificateur ni le filtre B ne voient. A avec reflexion ecarte. Limites : 12 questions, une seule lecture, celle de l'autrice du prototype. Un plantage WSL a coupe le banc a 21 tours sur 36, repris sans rejeu."
+  },
+  {
+    "date": "2026-11-02",
     "titre": "Etude d'architecture : le verificateur ne protege presque plus, la reflexion de redaction est le seul levier d'ordre de grandeur ; deux prototypes lances",
     "statut": "acte",
     "qui": "Matteo (13999, 14002, 14009), Jarvis, Claudette 1",

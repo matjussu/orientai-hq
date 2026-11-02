@@ -1,6 +1,22 @@
 {
- "genere_le": "2026-11-02T13:45:44Z",
+ "genere_le": "2026-11-02T15:13:07Z",
  "prs": [
+  {
+   "mergedAt": null,
+   "number": 307,
+   "state": "OPEN",
+   "title": "v2v : vérificateur en observation seule, interrupteur ORIENTIA_VERIFICATEUR",
+   "url": "https://github.com/matjussu/OrientAI/pull/307",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": null,
+   "number": 306,
+   "state": "OPEN",
+   "title": "feat(un-coup): prototype A, un appel décide, le code cherche, un appel rédige (éclaireur, rien en prod)",
+   "url": "https://github.com/matjussu/OrientAI/pull/306",
+   "repo": "OrientAI"
+  },
   {
    "mergedAt": null,
    "number": 293,
@@ -186,14 +202,6 @@
    "repo": "OrientAI"
   },
   {
-   "mergedAt": "2026-10-26T21:36:55Z",
-   "number": 282,
-   "state": "MERGED",
-   "title": "v2p en prod : économie-gestion lot 1 et liste d'outils compactée",
-   "url": "https://github.com/matjussu/OrientAI/pull/282",
-   "repo": "OrientAI"
-  },
-  {
    "mergedAt": "2026-10-26T10:59:45Z",
    "number": 283,
    "state": "MERGED",
@@ -248,14 +256,6 @@
    "title": "feat(clairiere): mention « Claire est une IA » en tête de chaque conversation",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/115",
    "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-10-20T08:55:41Z",
-   "number": 281,
-   "state": "MERGED",
-   "title": "docs(prod): bascule du cerveau vers Scaleway exécutée le 20/10",
-   "url": "https://github.com/matjussu/OrientAI/pull/281",
-   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-10-17T15:46:56Z",
