@@ -1,5 +1,11 @@
 [
   {
+    "nom": "Comptes, abonnements et paiement (11/2026)",
+    "statut": "en_cours",
+    "horizon": "avant les vœux Parcoursup, le 18/01/2027",
+    "resume": "03/11 : offre, parcours et données décidés avec Matteo (page https://claude.ai/artifact/KcFDe9Auj9qxGNMJRUCubZ, ADR 08-Decisions/2026-11-03-clairiere-offre-parcours-donnees-comptes-abonnements). Point de départ : ni compte, ni base, ni paiement. Étude technique confiée à Claudette 1, livraison 04/11 midi, puis découpage en lots. Restent : les écrans avec Matteo, les prix après le banc, la micro-entreprise et l'avis juridique, la zéro rétention Mistral."
+  },
+  {
     "nom": "Choix du modele : Mistral Large 4 candidat (11/2026)",
     "statut": "en_cours",
     "horizon": "avant le lancement de janvier",
