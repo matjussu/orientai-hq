@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-03",
+    "titre": "Comptes, abonnements et paiement : cadrage lancé avec Matteo ; banc Large 4 lancé à 18h29 au lieu de la nuit",
+    "statut": "acte",
+    "qui": "Matteo (14121, 14126), Jarvis, Claudette 2",
+    "pourquoi": "Matteo avance le chantier comptes (prévu en décembre) : séance en 4 parties (offre, parcours, données, écrans) sur une page de revue https://claude.ai/artifact/KcFDe9Auj9qxGNMJRUCubZ. Point de départ lu sur origin/main dafafff : aucune dépendance de compte, de base ou de paiement, données élève dans le navigateur, moteur à clé commune. Banc : 191 tours, plafond 14 USD, montage bh, superviseur 207768, avancé pour pouvoir le relancer si WSL tombe (REGLE-banc.md section 4). Rien n'est encore tranché sur l'offre."
+  },
+  {
+    "date": "2026-11-03",
     "titre": "Chantier vitesse et lot verificateur des chiffres clos ; PR #274 v2m fermee",
     "statut": "acte",
     "qui": "Matteo (14119), Jarvis",
