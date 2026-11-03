@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-03",
+    "titre": "Écrans d'inscription : la clairière dessinée avec le soleil est retenue (A2)",
+    "statut": "acte",
+    "qui": "Matteo (14182), dessinée avec Jarvis",
+    "pourquoi": "Après six tours comparés le 03/11 : forêt vectorielle faite par script, sans image générée ni photo ; rejetés : langage imprimé, fond sombre, futaie. Textes de Matteo repris. Champ e-mail et code réécrits à partir des idées de deux composants fournis par Matteo (licence annoncée MIT non lue, source non repris). Écrans sur l'atelier https://claude.ai/artifact/5Wv9AXDJzdF7KF2hmF7bN3, page 10. Testé en local avec le moteur de l'atelier, pas encore dans son navigateur. Mouvement des arbres : test publié, décision de Matteo attendue. Écrans suivants à dessiner : onboarding, mur d'achat, Mon compte."
+  },
+  {
+    "date": "2026-11-03",
     "titre": "Banc complet Large 4 terminé : 191 tours sans panne, relecture de Matteo le 04/11",
     "statut": "acte",
     "qui": "Claudette 2, Matteo (14126)",
