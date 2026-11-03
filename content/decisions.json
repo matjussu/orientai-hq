@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-03",
+    "titre": "Chantier vitesse et lot verificateur des chiffres clos ; PR #274 v2m fermee",
+    "statut": "acte",
+    "qui": "Matteo (14119), Jarvis",
+    "pourquoi": "La recherche de vitesse a bascule sur le choix du modele, et le verificateur est en observation en prod. Banc commun v2u (environ 12 USD) abandonne. Le code reste sur feat/vitesse-lot3, feat/verificateur-chiffres et feat/v2m-mecanismes-back : on en reprendra l'utile si la relecture du banc Large 4 le demande."
+  },
+  {
+    "date": "2026-11-03",
     "titre": "Mistral Large 4 retenu comme candidat, dans la boucle actuelle ; banc complet de 191 tours sur signal de Matteo",
     "statut": "acte",
     "qui": "Matteo (14107, 14110, 14115), Jarvis, Claudette 2 (etude 34eda47e)",
