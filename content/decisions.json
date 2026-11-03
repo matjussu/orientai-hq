@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-03",
+    "titre": "Banc complet Large 4 terminé : 191 tours sans panne, relecture de Matteo le 04/11",
+    "statut": "acte",
+    "qui": "Claudette 2, Matteo (14126)",
+    "pourquoi": "Lancé 18h29, fini 20h22, montage boucle high. 7,60 USD au catalogue UE, 3,91 au prix doc UE, estimation par jetons, facture à lire. Médiane 36,7 s, p90 67,2 s, max 219,9 s. 0 panne, 0 vide, 23 court-circuits, 2 échéances en secours (V-SAN-06.0, E8.0), plafond de recherches sur 78 tours, 65 tours sans fiche montrée. Ce sont des compteurs, aucun verdict : la lecture reste à faire. Sorties dc648a47 sur feat/archi-un-coup, prod inchangée."
+  },
+  {
+    "date": "2026-11-03",
     "titre": "Offre, parcours et données des comptes décidés : 5 questions gratuites par semaine, premium 40 par jour ou pack saison, à partir de 15 ans, données stockées en France",
     "statut": "acte",
     "qui": "Matteo (14130 à 14137), Jarvis",
