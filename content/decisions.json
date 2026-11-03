@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-03",
+    "titre": "Banc combo corrige et Large 4 livre, lecture a l'aveugle de Matteo en cours, aucun modele choisi",
+    "statut": "en cours",
+    "qui": "Claudette 2 (rapport COMBO-CORRIGE.md, bb17e3fe), Jarvis (page), Matteo (lecture)",
+    "pourquoi": "85 tours, 0 panne, 6,81 USD (7,22 au prix haut de Large 4). Sur 15 tours nouveaux : prod 63,0 s et 0,127 USD ; combo high 45,4 s et 0,078 ; combo max 76,9 s et 0,080 ; Large 4 49,8 s et 0,025 a 0,050 (joue apres les autres). L'appel de decision GLM ajoute a la correction fait 43 a 48 % du temps de combo high et 59 % du cout du combo. Page : https://claude.ai/artifact/7Dh3fpoHgCoWrKdVWqkoGE. Prod inchangee, PR #306 en brouillon."
+  },
+  {
+    "date": "2026-11-03",
     "titre": "Essai des modeles : Matteo retient le combo plan GLM 5.3 + redaction Flash comme candidat, banc de confirmation sur 24 questions face a la vraie prod",
     "statut": "acte",
     "qui": "Matteo (14089, 14091, 14093), Jarvis ; ordre a Claudette 2 (2026-11-03-1116)",
