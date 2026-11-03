@@ -3,7 +3,7 @@
     "nom": "Comptes, abonnements et paiement (11/2026)",
     "statut": "en_cours",
     "horizon": "avant les vœux Parcoursup, le 18/01/2027",
-    "resume": "03/11 : offre, parcours et données décidés avec Matteo (page https://claude.ai/artifact/KcFDe9Auj9qxGNMJRUCubZ, ADR 08-Decisions/2026-11-03-clairiere-offre-parcours-donnees-comptes-abonnements). Point de départ : ni compte, ni base, ni paiement. Étude technique confiée à Claudette 1, livraison 04/11 midi, puis découpage en lots. Écrans d'inscription : version A2, la clairière avec le soleil, retenue le 03/11 (atelier, page 10), mouvement des arbres validé. Onboarding dessiné et jouable, avec les offres à la bienvenue (atelier, page 11, 04/11). Restent : le paiement et l'accord parental des 15-17 ans, le mur et Mon compte à dessiner, les prix après le banc, la micro-entreprise et l'avis juridique, la zéro rétention Mistral."
+    "resume": "03/11 : offre, parcours et données décidés avec Matteo (page https://claude.ai/artifact/KcFDe9Auj9qxGNMJRUCubZ, ADR 08-Decisions/2026-11-03-clairiere-offre-parcours-donnees-comptes-abonnements). Point de départ : ni compte, ni base, ni paiement. Étude technique confiée à Claudette 1, livraison 04/11 midi, puis découpage en lots. Écrans d'inscription : version A2, la clairière avec le soleil, retenue le 03/11 (atelier, page 10), mouvement des arbres validé. Onboarding dessiné et jouable (atelier, page 11). Offres à la bienvenue : trois propositions vendeuses en page 12, choix de Matteo attendu (04/11). Restent : le paiement et l'accord parental des 15-17 ans, le mur et Mon compte à dessiner, les prix après le banc, la micro-entreprise et l'avis juridique, la zéro rétention Mistral."
   },
   {
     "nom": "Choix du modele : Mistral Large 4 candidat (11/2026)",
