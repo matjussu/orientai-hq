@@ -1,5 +1,11 @@
 [
   {
+    "nom": "Choix du modele : Mistral Large 4 candidat (11/2026)",
+    "statut": "en_cours",
+    "horizon": "avant le lancement de janvier",
+    "resume": "03/11 : lecture a l'aveugle de Matteo sur 12 nouvelles questions, Large 4 et combo GLM + Flash devant la prod sur le rapport qualite, cout et duree ; Large 4 retenu comme candidat. Cout 0,028 a 0,072 USD par tour selon le prix reel (facture a venir), contre 0,127 pour la v2v ; aucun gain de vitesse etabli. Pas de changement de pipeline necessaire ; prototype A en option (PR #306 brouillon). Banc complet de 191 tours prepare, lancement sur signal de Matteo. Ensuite : relecture, themes compares au backlog, puis lots fournisseur (secours Scaleway), donnees (zero retention, section 05, B392), recette. Etude : docs/un_coup/large4/ETUDE.md."
+  },
+  {
     "nom": "Couverture totale avant la vague Parcoursup (10/2026-01/2027)",
     "statut": "en_cours",
     "horizon": "mi-janvier 2027",

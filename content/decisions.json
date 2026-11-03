@@ -1,8 +1,15 @@
 [
   {
     "date": "2026-11-03",
+    "titre": "Mistral Large 4 retenu comme candidat, dans la boucle actuelle ; banc complet de 191 tours sur signal de Matteo",
+    "statut": "acte",
+    "qui": "Matteo (14107, 14110, 14115), Jarvis, Claudette 2 (etude 34eda47e)",
+    "pourquoi": "Lecture a l'aveugle de Matteo : hesitation Large 4 / combo high ; le combo perd son avantage a cause de l'appel de decision (43 a 48 % du temps, 59 % du cout). Sonde : Large 4 tourne dans la boucle de la prod sans panne, a duree equivalente au prototype A, qui reste en option (PR #306). Prod inchangee. Defaut B392 (Claire dit que rien n'est envoye a une autre entreprise, section 05 masquee, variable absente en prod) : non urgent selon Matteo, zero utilisateur."
+  },
+  {
+    "date": "2026-11-03",
     "titre": "Banc combo corrige et Large 4 livre, lecture a l'aveugle de Matteo en cours, aucun modele choisi",
-    "statut": "en cours",
+    "statut": "acte",
     "qui": "Claudette 2 (rapport COMBO-CORRIGE.md, bb17e3fe), Jarvis (page), Matteo (lecture)",
     "pourquoi": "85 tours, 0 panne, 6,81 USD (7,22 au prix haut de Large 4). Sur 15 tours nouveaux : prod 63,0 s et 0,127 USD ; combo high 45,4 s et 0,078 ; combo max 76,9 s et 0,080 ; Large 4 49,8 s et 0,025 a 0,050 (joue apres les autres). L'appel de decision GLM ajoute a la correction fait 43 a 48 % du temps de combo high et 59 % du cout du combo. Page : https://claude.ai/artifact/7Dh3fpoHgCoWrKdVWqkoGE. Prod inchangee, PR #306 en brouillon."
   },
