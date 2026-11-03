@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-11-03",
+    "titre": "Essai des modeles : Matteo retient le combo plan GLM 5.3 + redaction Flash comme candidat, banc de confirmation sur 24 questions face a la vraie prod",
+    "statut": "acte",
+    "qui": "Matteo (14089, 14091, 14093), Jarvis ; ordre a Claudette 2 (2026-11-03-1116)",
+    "pourquoi": "Lecture a l'aveugle de Matteo : hesitation entre Large 4 et le combo, retenu pour la duree (17,3 s contre 47,2 s) a cout comparable (0,030 USD contre 0,024 a 0,05) et pour le cout et l'attente des bancs. Releve : fautes graves prod 7/10, Large 4 11/11, combo 8/12 ; 6 phrases trompeuses sur 37 signalements (tri de Jarvis, une passe). La prod ne change pas. Claudette 2 corrige 2 trous (seconde serie de recherches par GLM 5.3, plan sans recherche repasse), puis banc 3 bras (prod v2v, combo Flash high, combo Flash max) sur 12 questions connues et 12 nouvelles figees, plafond 8 USD. Diffusion du texte au fil de l'eau : apres le choix du modele. Trace : ~/projets/_orientai-ref/seance-moteur-2026-11-02/PROTOTYPE-MODELES.md"
+  },
+  {
     "date": "2026-11-02",
     "titre": "v2v EN PROD : verificateur en observation, limite du tour a 210 s, badge 'D'apres N fiches officielles', phrases d'attente et reprise apres arret",
     "statut": "acte",
