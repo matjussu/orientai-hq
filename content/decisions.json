@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-04",
+    "titre": "Paiement dessiné avec les champs Stripe dans notre page, et parcours des 15-17 ans",
+    "statut": "acte",
+    "qui": "Matteo (14217), Jarvis propose",
+    "pourquoi": "Reco : Checkout Sessions avec Payment Element dans notre page plutôt que la page hébergée (doc Stripe lue le 04/11) : tout autour et couleurs, police, bordures et arrondis sont à nous ; disposition des champs, boutons Apple Pay et Google Pay et validation 3D Secure ne le sont pas. Parcours 15-17 ans : lien au parent ou case d'accord, gratuit toujours accessible. Les 40 questions par jour vont aux conditions d'utilisation, retirées de la carte. À l'avis juridique : case de rétractation, case d'accord sans preuve, L121-7, e-mail du parent. Atelier page 13 ; vu en Play sur ordinateur (17 ans, accord, paiement), autres chemins et téléphone en local, pas sur iPhone."
+  },
+  {
+    "date": "2026-11-04",
     "titre": "Offres : version A retenue, intégrée à l'onboarding ; pack valable pour la campagne en cours, sans vente à l'avance",
     "statut": "acte",
     "qui": "Matteo (14210)",
