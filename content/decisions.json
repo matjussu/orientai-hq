@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-04",
+    "titre": "Personne sans compte : réponse complète, invitation à l'envoi de la deuxième question ; étiquette « Dernière question » retirée",
+    "statut": "acte",
+    "qui": "Matteo (14262, 14267)",
+    "pourquoi": "Le parcours n'était pas complet : Se connecter menait nulle part, l'invitation ne se fermait pas, pas de retour à la conversation. Page 17 de l'atelier, version 275 : e-mail et code communs, le texte reste dans la barre, la détresse est servie sans invitation. Petite carte d'état en haut à droite. 67 contrôles du parcours et 68 de saisie en local, Play sur ordinateur jusqu'à l'e-mail de connexion, rien sur iPhone."
+  },
+  {
+    "date": "2026-11-04",
     "titre": "Dates officielles de Parcoursup 2027 en prod",
     "statut": "acte",
     "qui": "Matteo (14254, validation dans le terminal de Claudette 1)",
