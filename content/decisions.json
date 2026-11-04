@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-04",
+    "titre": "Étude technique v2 lancée en parallèle des retours de Matteo sur les écrans",
+    "statut": "en_cours",
+    "qui": "Matteo (14248), Claudette 1 exécute",
+    "pourquoi": "Écart au code écran par écran, états non dessinés, Stripe face aux écrans, portage de la scène, compteur et mur, changements depuis le 03/11, proposition de lots. Lecture seule, aucun compte créé. À rendre le 05/11 à midi. Le plan complet se fait ensuite à partir de cette étude."
+  },
+  {
+    "date": "2026-11-04",
     "titre": "Mur : la sixième question n'existe plus, élève et parent peuvent résilier, Réglages allégés",
     "statut": "acte",
     "qui": "Matteo (14242)",
