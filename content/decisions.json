@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-04",
+    "titre": "Dates officielles de Parcoursup 2027 en prod",
+    "statut": "acte",
+    "qui": "Matteo (14254, validation dans le terminal de Claudette 1)",
+    "pourquoi": "PR #123 fusionnée (3c78744) : 18 janvier, 1er juin, 4 au 7 juin, 9 septembre, d'après le PDF officiel. Relu sur clairiere.eu le 04/11, / et /echeances, 0 erreur console ; rien sur un vrai téléphone. Restent à arbitrer : la fin au 10 juillet de l'apprentissage, absente du PDF ; la note « relevées sur les sites officiels » alors que bourse, Crous, CVEC, inscription et aide à la mobilité restent des dates de démo. La CI ne joue pas la conformité, 28 écrans de conversation rouges sur main, cause non recherchée, au BACKLOG."
+  },
+  {
+    "date": "2026-11-04",
     "titre": "Mur : refus à l'envoi, la détresse reste servie ; écrans bas en défilement ; dates Parcoursup du site à corriger",
     "statut": "acte",
     "qui": "Matteo (14254)",
