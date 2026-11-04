@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-04",
+    "titre": "Plan de construction proposé à Matteo, à valider",
+    "statut": "propose",
+    "qui": "Jarvis",
+    "pourquoi": "https://claude.ai/artifact/EENNPwB7dh6KRTMV13ow7d. Deux Claudette, plafond de dépense d'abord, jalons à tester les 20/11, 04/12, 18/12 et 08/01, gel le 11/01. Durées supposées (40,5 jours, étude v2). Quatre décisions à lui : détresse à la déconnexion, rappels de dates, ouverture du paiement, adresse fixe. Aucun lot lancé."
+  },
+  {
+    "date": "2026-11-04",
     "titre": "Personne sans compte : réponse complète, invitation à l'envoi de la deuxième question ; étiquette « Dernière question » retirée",
     "statut": "acte",
     "qui": "Matteo (14262, 14267)",
