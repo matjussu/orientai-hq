@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-04",
+    "titre": "Mur : refus à l'envoi, la détresse reste servie ; écrans bas en défilement ; dates Parcoursup du site à corriger",
+    "statut": "acte",
+    "qui": "Matteo (14254)",
+    "pourquoi": "Le refus au clic, choix de Jarvis, empêchait d'écrire une détresse (étude v2). Refus à l'envoi : le texte reste dans la barre. Écrans bas : la forêt reste en fond, le contenu garde sa taille et défile. Atelier version 253, vu en partie en Play sur ordinateur, reste en local, rien sur iPhone. Correction des dates dispatchée à Claudette 1, PR à venir."
+  },
+  {
+    "date": "2026-11-04",
     "titre": "Étude technique v2 livrée : constructible pour le 18/01, sans la marge d'un mois",
     "statut": "acte",
     "qui": "Claudette 1, relue par Jarvis",
