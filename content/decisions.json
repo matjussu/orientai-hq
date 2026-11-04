@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-11-05",
+    "titre": "Écrans de comptes et d'abonnements verrouillés",
+    "statut": "acte",
+    "qui": "Matteo (14275, 14280)",
+    "pourquoi": "Atelier version 284. Direction A pour la classe et la voie : classes à égalité, illustrations par domaine, intégrée à l'onboarding. Page 19 : 26 écrans manquants. Anciennes versions rangées en pages Archives, rien de supprimé. Contrôles locaux : 67 parcours sans compte, 68 saisie, 26 page 19 ; Play réel partiel, rien sur iPhone."
+  },
+  {
     "date": "2026-11-04",
     "titre": "On verrouille tous les écrans avant le plan d'implémentation ; rien n'est lancé",
     "statut": "acte",
@@ -11,7 +18,7 @@
     "titre": "Plan de construction proposé à Matteo, à valider",
     "statut": "propose",
     "qui": "Jarvis",
-    "pourquoi": "https://claude.ai/artifact/EENNPwB7dh6KRTMV13ow7d. Deux Claudette, plafond de dépense d'abord, jalons à tester les 20/11, 04/12, 18/12 et 08/01, gel le 11/01. Durées supposées (40,5 jours, étude v2). Quatre décisions à lui : détresse à la déconnexion, rappels de dates, ouverture du paiement, adresse fixe. Aucun lot lancé."
+    "pourquoi": "https://claude.ai/artifact/EENNPwB7dh6KRTMV13ow7d, mis à jour le 05/11 avec les remarques de Matteo. Deux Claudette, plafond de dépense d'abord, tout testé sans compte réel, jalons à tester les 20/11, 04/12, 18/12 et 08/01, gel le 11/01. Durées supposées (40,5 jours, étude v2, non recalculés). Reste à trancher : rappels de dates, date du paiement réel. Attend son go, aucun lot lancé."
   },
   {
     "date": "2026-11-04",
