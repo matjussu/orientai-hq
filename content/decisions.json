@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-04",
+    "titre": "Mur : la sixième question n'existe plus, élève et parent peuvent résilier, Réglages allégés",
+    "statut": "acte",
+    "qui": "Matteo (14242)",
+    "pourquoi": "Plus de question gardée, ce qui remplace le mur du 03/11 : au moment où un compte gratuit essaie d'écrire après ses 5 questions, la barre s'ouvre sur le refus et propose les offres. Réglages : Lecture et À propos ; Vous et Vos données dans Mon compte. Atelier version 252, vu en partie en Play sur ordinateur, reste en local, rien sur iPhone. Le mur vaut aussi pour la question de l'accueil, à faire au développement."
+  },
+  {
+    "date": "2026-11-04",
     "titre": "Mur des questions et Mon compte dessinés, trois décisions attendues",
     "statut": "propose",
     "qui": "Jarvis, go de Matteo (14229)",
