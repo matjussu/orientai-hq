@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-04",
+    "titre": "Paiement repris : carte qui glisse, saisie testable, sans case de rétractation ni mention Stripe",
+    "statut": "acte",
+    "qui": "Matteo (14222), Jarvis exécute",
+    "pourquoi": "La carte choisie reste le même élément de l'escalier au paiement, le vent emporte les autres. Case de rétractation retirée par Matteo : remboursement intégral possible dans les 14 jours même après usage (L221-25, sources secondaires), à rappeler dans les conditions de vente, à l'avis juridique. Mention Stripe retirée : aucune obligation trouvée dans le SSA, annexes non lues. Page du parent enrichie, case d'accord gardée. Saisie testable, cartes de test seulement, 68 contrôles au banc local ; elle imite Stripe, les vrais champs demandent un compte Stripe de test à créer par Matteo. Atelier version 247 ; vu en Play sur ordinateur sans saisie de numéro, téléphone en local, rien sur iPhone."
+  },
+  {
+    "date": "2026-11-04",
     "titre": "Paiement dessiné avec les champs Stripe dans notre page, et parcours des 15-17 ans",
     "statut": "acte",
     "qui": "Matteo (14217), Jarvis propose",
