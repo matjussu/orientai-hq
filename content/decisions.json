@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-04",
+    "titre": "Paiement validé par Matteo : fin de parcours avec un sceau en points tiré du logo",
+    "statut": "acte",
+    "qui": "Matteo (14229)",
+    "pourquoi": "Le disque du bouton Payer voyage et s'ouvre selon la grille du symbole, le V sur le soleil, à la couleur de l'offre ; le logo de page reste intact. Partie paiement close dans l'atelier, version 250, vue sur ordinateur, téléphone en local, rien sur iPhone. Suite : mur quand les questions sont épuisées, puis Mon compte."
+  },
+  {
+    "date": "2026-11-04",
     "titre": "Paiement repris : carte qui glisse, saisie testable, sans case de rétractation ni mention Stripe",
     "statut": "acte",
     "qui": "Matteo (14222), Jarvis exécute",
