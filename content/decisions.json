@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-04",
+    "titre": "Mur des questions et Mon compte dessinés, trois décisions attendues",
+    "statut": "propose",
+    "qui": "Jarvis, go de Matteo (14229)",
+    "pourquoi": "Atelier pages 14 et 15, version 251. Le mur réutilise offres, paiement et sceau validés, puis Claire répond à la question gardée. Mon compte : carte de l'offre, résiliation en trois clics, données. Attendu de Matteo : question gardée le samedi, résiliation quand un parent a payé, sort de la page Réglages devenue fausse avec les comptes. Vu en Play sur ordinateur en partie, reste en local, rien sur iPhone."
+  },
+  {
+    "date": "2026-11-04",
     "titre": "Paiement validé par Matteo : fin de parcours avec un sceau en points tiré du logo",
     "statut": "acte",
     "qui": "Matteo (14229)",
