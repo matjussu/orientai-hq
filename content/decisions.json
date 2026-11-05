@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-05",
+    "titre": "Front : le style recent s'etend ecran par ecran, en commencant par l'accueil",
+    "statut": "acte",
+    "qui": "Matteo (14432, 14440)",
+    "pourquoi": "L'interface d'avant le chantier comptes et le parcours recent n'ont pas la meme direction artistique, Matteo prefere le recent. Claudette 2 montre 2 directions d'accueil, avec et sans compte, ordre 2026-11-05-1915. Reglages revient a son etat d'avant la correction #148, Compte passe en 2 colonnes. Teintes du logo : question ouverte par Matteo, variante a comparer."
+  },
+  {
+    "date": "2026-11-05",
     "titre": "Prochain run : front avec Matteo, analyse du banc Large 4, puis modele, prix, backlog et plan d'action",
     "statut": "acte",
     "qui": "Matteo (14423, 14429)",
