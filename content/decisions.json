@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-05",
+    "titre": "Plafond de dépense en prod, fuite conversation_id fermée",
+    "statut": "acte",
+    "qui": "Claudette 1, sur autorisation de Matteo dans son terminal",
+    "pourquoi": "Moteur #311 91dbbfc, site #129 de8f1fa, ORIENTIA_BILLET=exige à 09h57 (déploiement e79b7e03). Plafond 30 USD par jour. Témoins : sans billet 401, 2 vraies questions depuis Chromium, canary vert. Alertes au journal seul, plafond Scaleway ni posé ni essayé, cerveau inchangé e9f4e54923d4."
+  },
+  {
+    "date": "2026-11-05",
     "titre": "Plafond de dépense et corrections de confidentialité : passage en prod autorisé",
     "statut": "acte",
     "qui": "Matteo (14322, autorisation dans le terminal de Claudette 1)",
