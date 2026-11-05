@@ -1,6 +1,27 @@
 [
   {
     "date": "2026-11-05",
+    "titre": "Plafond de dépense et corrections de confidentialité : passage en prod autorisé",
+    "statut": "acte",
+    "qui": "Matteo (14322, autorisation dans le terminal de Claudette 1)",
+    "pourquoi": "#311 et #129, déroulés par Claudette 1 selon PROCEDURE-prod-L1. Ferme la fuite conversation_id mesurée et pose le budget de 30 USD par jour."
+  },
+  {
+    "date": "2026-11-05",
+    "titre": "Paiement, compteur et ouverture : 4 décisions",
+    "statut": "acte",
+    "qui": "Matteo (14327, 14329, 14331, 14333)",
+    "pourquoi": "Managed Payments coupé, notre page gardée, à reconsidérer avec l'avis juridique (3,5 % en plus, page imposée par Stripe). Une question arrêtée compte dès que la réponse s'affiche, sauf panne et détresse. Session morte : données de l'appareil effacées, détresse comprise. Interrupteur des comptes, fermé par défaut, pour faire tourner le code en prod avant d'ouvrir."
+  },
+  {
+    "date": "2026-11-05",
+    "titre": "Après la recette : plus de défilement sur ordinateur courant",
+    "statut": "acte",
+    "qui": "Matteo (14317, 14320)",
+    "pourquoi": "Remplace le défilement des écrans bas du 04/11 (14254). Sur un téléphone trop petit, le défilement reste en dernier recours."
+  },
+  {
+    "date": "2026-11-05",
     "titre": "Comptes et abonnements construits sur chantier/comptes, recette de Matteo ouverte",
     "statut": "acte",
     "qui": "Claudette 1, Claudette 2, Jarvis (nuit du 05/11, cadre Matteo 14292, 14306)",
