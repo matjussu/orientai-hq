@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-05",
+    "titre": "Comptes et abonnements construits sur chantier/comptes, recette de Matteo ouverte",
+    "statut": "acte",
+    "qui": "Claudette 1, Claudette 2, Jarvis (nuit du 05/11, cadre Matteo 14292, 14306)",
+    "pourquoi": "Lots L0 à L5, écrans, paiement en test, revue à froid (11 défauts réels), chaîne réelle 38 sur 38 sur le vrai cerveau, 1,18 USD. main et prod inchangés. Fuite conversation_id en prod mesurée, correctif dans #311 et #129, à passer par Matteo. Vérification d'écrans allégée (14300). Non établi : iPhone, Apple Pay, vrais e-mails, webhooks réels, base réelle."
+  },
+  {
+    "date": "2026-11-05",
     "titre": "Chantier comptes lancé : comptes et paiement réel visés au 18/01, sans calendrier",
     "statut": "acte",
     "qui": "Matteo (14292)",
