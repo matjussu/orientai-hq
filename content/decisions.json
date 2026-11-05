@@ -1,10 +1,17 @@
 [
   {
     "date": "2026-11-05",
+    "titre": "Modele : GLM reste en prod, aucun nouveau banc ; accueil en pause, preference V3",
+    "statut": "acte",
+    "qui": "Matteo (14463, 14474)",
+    "pourquoi": "Analyse du banc Large 4 (Claudette 1, ordre 2026-11-05-1839) : GLM devant sur 125 paires, mais Large 4 gagne une partie des reponses, Matteo hesite. Rien ne change en prod ; ce que Large 4 apporte (completude) a chercher dans le prompt et les donnees au croisement avec le backlog. Accueil : 3 versions de meme structure, chantier en pause, preference V3 (vallon vif), 10 fonds d'illustration commandes (ordre 2026-11-05-2015). Logo variante valide (14455)."
+  },
+  {
+    "date": "2026-11-05",
     "titre": "Accueil : 2 directions livrees, choix de Matteo attendu",
-    "statut": "ouvert",
+    "statut": "acte",
     "qui": "Claudette 2, ordre 2026-11-05-1915",
-    "pourquoi": "A : clairiere en pleine page. B : cartes colorees sur creme. Avec et sans compte, plus une variante de teintes du logo a comparer. Branche locale maquette/accueil-direction fa68fb9, rien en prod."
+    "pourquoi": "A : clairiere en pleine page. B : cartes colorees sur creme. Avec et sans compte, plus une variante de teintes du logo a comparer. Branche locale maquette/accueil-direction fa68fb9, rien en prod. Refusees par Matteo (14455) : il voulait la meme structure. Remplacees par 3 versions de style, meme structure (V1, V2, V3)."
   },
   {
     "date": "2026-11-05",
