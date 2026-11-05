@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-05",
+    "titre": "Comptes et paiement réel ouverts en prod, sans communication",
+    "statut": "acte",
+    "qui": "Claudette 1, sur phrase de Matteo, 16h30",
+    "pourquoi": "CLAIRIERE_COMPTES=on, CLAIRIERE_STRIPE_REEL=oui. /api/v1/moi 200, base chiffrée, prix provisoires servis. Premier parcours réel à jouer par Matteo. Rétractation, pages légales et prix définitifs : à faire avant de communiquer."
+  },
+  {
+    "date": "2026-11-05",
     "titre": "Paiement réel ouvert malgré les manques légaux, tout propre avant communication",
     "statut": "acte",
     "qui": "Matteo (14401), après alerte (14397, 14400)",
