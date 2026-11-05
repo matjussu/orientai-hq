@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-05",
+    "titre": "Paiement réel en prod via le Stripe de Matteo, base des comptes sur Railway",
+    "statut": "acte",
+    "qui": "Matteo (14346, 14348, 14351, 14359)",
+    "pourquoi": "Comptes et paiement réel s'ouvrent ensemble, à son signal. Prix à fixer ensemble avant d'ouvrir. Base PostgreSQL sur Railway Pro, aux Pays-Bas, plutôt que Scaleway Paris : plus simple et crédit déjà payé. E-mails restent chez Scaleway pour l'instant. Vercel Pro au plus tard, avant d'encaisser. Stripe réel configuré : habillage, Google Pay, domaine clairiere.eu."
+  },
+  {
+    "date": "2026-11-05",
     "titre": "Plafond de dépense en prod, fuite conversation_id fermée",
     "statut": "acte",
     "qui": "Claudette 1, sur autorisation de Matteo dans son terminal",
