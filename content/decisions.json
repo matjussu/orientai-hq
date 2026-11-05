@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-05",
+    "titre": "Prochain run : front avec Matteo, analyse du banc Large 4, puis modele, prix, backlog et plan d'action",
+    "statut": "acte",
+    "qui": "Matteo (14423, 14429)",
+    "pourquoi": "Pas de rejeu de la prod : comparaison des modeles sur les reponses GLM existantes, limite ecrite (159 tours sur 174 compares a la v2t, 15 a la v2v). Analyse confiee a Claudette 1, ordre 2026-11-05-1839. Front avec Claudette 2 des que Matteo a envoye sa liste."
+  },
+  {
+    "date": "2026-11-05",
     "titre": "Comptes et paiement réel ouverts en prod, sans communication",
     "statut": "acte",
     "qui": "Claudette 1, sur phrase de Matteo, 16h30",
