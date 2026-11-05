@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-05",
+    "titre": "Chantier comptes lancé : comptes et paiement réel visés au 18/01, sans calendrier",
+    "statut": "acte",
+    "qui": "Matteo (14292)",
+    "pourquoi": "Go de la construction, nuit en autonomie avec les deux Claudette. Option C : comptes et paiement réel à l'ouverture des vœux, sous réserve de ses gestes à venir (micro-entreprise, avis juridique, prix, Stripe réel, infrastructure réelle). Rappels de dates : ligne « bientôt » sur les offres, construits juste avant le paiement réel. Dates du plan abandonnées, on avance par enchaînement. Fusions du chantier vers la branche chantier/comptes par un script autorisé dans le terminal, main et la prod restent à Matteo."
+  },
+  {
+    "date": "2026-11-05",
     "titre": "Écrans de comptes et d'abonnements verrouillés",
     "statut": "acte",
     "qui": "Matteo (14275, 14280)",
