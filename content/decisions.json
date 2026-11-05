@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-05",
+    "titre": "Code des comptes en prod, comptes fermés",
+    "statut": "acte",
+    "qui": "Claudette 1, sur phrase de Matteo",
+    "pourquoi": "Moteur #310 162c7251, site #124 851a009, CLAIRIERE_COMPTES absente. /api/v1/moi en 404. Comparaison fermée contre l'ancienne prod : 150 sur 151, l'écart est un aléa sur /questions reproduit des deux côtés. Base Railway créée, Brevo authentifié, Stripe réel habillé, produits provisoires, webhook créé. Reste : clés Stripe, Vercel Pro, prix, pages légales, ouverture à son signal."
+  },
+  {
+    "date": "2026-11-05",
     "titre": "Paiement réel en prod via le Stripe de Matteo, base des comptes sur Railway",
     "statut": "acte",
     "qui": "Matteo (14346, 14348, 14351, 14359)",
