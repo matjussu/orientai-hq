@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-11-06",
+    "titre": "Accueil retenu : V3 (vallon vif) avec le fond 11 vert, chemins et oiseaux",
+    "statut": "acte",
+    "qui": "Matteo (14490, 14495)",
+    "pourquoi": "Meme structure que l'accueil de main, style recent, fond 11 (l'allee qui se divise en trois) dans le vert des fonds 1 a 10, oiseaux qui volent. Retouches en cours (ordre 2026-11-06-1440). Rien en prod ; a la mise en prod, corriger aussi le Bonjour sans prenom."
+  },
+  {
     "date": "2026-11-05",
     "titre": "Croisement du backlog avec l'analyse du banc, plan d'action par grands leviers",
     "statut": "acte",
