@@ -2,9 +2,9 @@
   {
     "date": "2026-11-07",
     "titre": "Nouveau front en prod a l'ordinateur seulement, telephone plus tard",
-    "statut": "en_cours",
+    "statut": "acte",
     "qui": "Matteo (14575), Claudette 2, ordre 2026-11-07-1603",
-    "pourquoi": "Accueil V3, vague 1 et vague 2 valides. Branche propre feat/front-v3-ordinateur : V3 par defaut a l'ordinateur, telephone inchange. PR, controles, preversion, puis fusion sur go de Matteo et vraie question posee en prod juste apres."
+    "pourquoi": "Accueil V3, vague 1 et vague 2 valides. Branche propre feat/front-v3-ordinateur : V3 par defaut a l'ordinateur, telephone inchange. PR, controles, preversion, puis fusion sur go de Matteo et vraie question posee en prod juste apres. En prod le 07/11 a 18h14 (PR #150, 3d15289, fusionnee par Matteo). Temoins : accueil V3, vraie question repondue, offres 4,90 EUR et 20 EUR. Retour arriere : Instant Rollback Vercel."
   },
   {
     "date": "2026-11-07",
