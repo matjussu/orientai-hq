@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-11-07",
+    "titre": "Nouveau front en prod a l'ordinateur seulement, telephone plus tard",
+    "statut": "en_cours",
+    "qui": "Matteo (14575), Claudette 2, ordre 2026-11-07-1603",
+    "pourquoi": "Accueil V3, vague 1 et vague 2 valides. Branche propre feat/front-v3-ordinateur : V3 par defaut a l'ordinateur, telephone inchange. PR, controles, preversion, puis fusion sur go de Matteo et vraie question posee en prod juste apres."
+  },
+  {
+    "date": "2026-11-07",
+    "titre": "Prix provisoires en prod : Premium 4,90 EUR par mois, Pack Parcoursup 20 EUR",
+    "statut": "acte",
+    "qui": "Matteo (14570, 14579, 14581), Claudette 1, PR #149",
+    "pourquoi": "Prix poses par Matteo dans Stripe avec de nouvelles cles (clairiere_mois2, clairiere_pack_parcoursup2), transfert refuse par Stripe. Le code cherchait les anciennes : paiement casse de 15h24 a 15h49. Correctif fusionne par Matteo (beed21e), temoin /api/v1/offres : null avant, 4,90 EUR et 20 EUR apres. Plafond Premium inchange (40 par jour), zero utilisateur."
+  },
+  {
     "date": "2026-11-06",
     "titre": "Accueil retenu : V3 (vallon vif) avec le fond 11 vert, chemins et oiseaux",
     "statut": "acte",
