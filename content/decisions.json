@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-11-08",
+    "titre": "Nouveau front en prod au telephone",
+    "statut": "acte",
+    "qui": "Matteo (14614, 14619, 14631, 14642), Claudette 2 (nuit), PR #151",
+    "pourquoi": "Tous les ecrans du telephone au style V3 (23 sur 24, Accessibilite restee ancienne), scene de l'accueil composee pour le portrait avec soleil et oiseaux, accueil visiteur sans carte, suggestions qui defilent au doigt, 2 controles telephone ajoutes a la CI. Fusionnee par Matteo le 08/11 a 10h24 (3ecfc67). Ordinateur verifie inchange ; telephone a recetter sur l'iPhone de Matteo."
+  },
+  {
     "date": "2026-11-07",
     "titre": "Nouveau front en prod a l'ordinateur seulement, telephone plus tard",
     "statut": "acte",
