@@ -1,6 +1,20 @@
 [
   {
     "date": "2026-11-08",
+    "titre": "Chantier e-mails : gabarit V3 « Vallon » pour tous les mails, puis relecture des textes avec Matteo",
+    "statut": "en cours",
+    "qui": "Matteo (14711 go, 14723 choix B), Claudette 2",
+    "pourquoi": "18 mails par un gabarit commun, aujourd'hui un bloc gris sans identite. Version B choisie sur 3 (en-tete paysage de l'accueil, code en grand). Mesure sur un vrai mail du 05/11 : Brevo ajoute d'office l'en-tete List-Unsubscribe et un pixel de suivi d'ouverture. Risque deduit de la doc Brevo, en cours de mesure par un test : un eleve qui appuie sur Se desabonner ne recevrait plus ses codes. Le controle anti-robots du site (actif depuis le 11/05) pourrait bloquer les images des mails : temoin dans le mail de test."
+  },
+  {
+    "date": "2026-11-08",
+    "titre": "Console d'administration en prod (clairiere-console.vercel.app), protegee par Vercel sur toutes ses adresses",
+    "statut": "acte",
+    "qui": "Matteo (14653 demande, go a chaque geste, fusions #152, #322, #1, #153), Claudette 1, Jarvis",
+    "pourquoi": "Comptes, actifs, codes, journal et base des formations, branches en direct par les routes du site (la console ne detient ni la base ni la cle maitresse). Connexion par code envoye au Gmail de Matteo, valide le 08/11 13h51 (journaux de requetes). Protection : Vercel Authentication sur All Deployments (gratuit sur Pro, regle par Jarvis, temoin 302 vers le SSO), plus une limite par adresse IP et un code lie a l'appareil (#1 et #153, 4 tests qui rougissent sur l'ancien code). Menu Offre sans valeur par defaut apres un code pack cree en Premium par megarde."
+  },
+  {
+    "date": "2026-11-08",
     "titre": "Nouveau front en prod au telephone",
     "statut": "acte",
     "qui": "Matteo (14614, 14619, 14631, 14642), Claudette 2 (nuit), PR #151",
