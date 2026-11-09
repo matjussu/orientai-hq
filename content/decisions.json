@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-08",
+    "titre": "E-mails V3 en prod : style Vallon sur tous les mails, textes relus avec Matteo, merci d'achat ; risque Brevo repousse",
+    "statut": "acte",
+    "qui": "Matteo (14723 style B, 14744 Brevo repousse, 14755 a 14776 textes, fusions #154 et #155), Claudette 2, Jarvis",
+    "pourquoi": "#154 (573e78f) : habit V3 sur 31 mails, textes identiques a main prouves par test ; temoin reel : code recu dans l'onglet Principale. #155 (8b0dc4c) : textes de la passe, signature L'equipe Clairiere, nom reel de l'offre, bouton Demander a Claire dans les 8 rappels, nouveau merci d'achat (un seul par paiement, levier vu rouge). Mesure Brevo (offre gratuite) : un appui sur Se desabonner bloque definitivement les codes de l'eleve, l'API repond 201 sans trace, et l'aide Brevo interdit le deblocage ; repousse par Matteo, a regler avant la communication (alerte ou autre prestataire)."
+  },
+  {
+    "date": "2026-11-08",
     "titre": "Chantier e-mails : gabarit V3 « Vallon » pour tous les mails, puis relecture des textes avec Matteo",
     "statut": "en cours",
     "qui": "Matteo (14711 go, 14723 choix B), Claudette 2",
