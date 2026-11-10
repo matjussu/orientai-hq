@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-11-09T11:43:31Z",
+ "genere_le": "2026-11-10T12:48:07Z",
  "prs": [
   {
    "mergedAt": null,
@@ -16,6 +16,102 @@
    "title": "feat(un-coup): prototype A, un appel décide, le code cherche, un appel rédige (éclaireur, rien en prod)",
    "url": "https://github.com/matjussu/OrientAI/pull/306",
    "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-11-10T12:46:27Z",
+   "number": 162,
+   "state": "MERGED",
+   "title": "Pages légales en ligne et liens branchés (pièce D, dépend de #161)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/162",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-11-10T08:06:27Z",
+   "number": 166,
+   "state": "MERGED",
+   "title": "Carte de l'offre à sa place au téléphone pour un lycéen (recette iPhone de Matteo)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/166",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-11-10T08:03:56Z",
+   "number": 165,
+   "state": "MERGED",
+   "title": "Conditions de vente publiables dans la pièce jointe, erreur de panne à 500 caractères",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/165",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-11-09T22:47:41Z",
+   "number": 163,
+   "state": "MERGED",
+   "title": "Adresse du parent sans achat effacée à 30 jours ; résiliation sans compte testée (pièce E)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/163",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-11-09T22:23:36Z",
+   "number": 164,
+   "state": "MERGED",
+   "title": "BACKLOG : ce que la mise en vente laisse ouvert (pièce F)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/164",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-11-09T22:05:20Z",
+   "number": 161,
+   "state": "MERGED",
+   "title": "Confirmation du contrat : conditions de vente et formulaire joints au mail (pièce C, dépend de #160)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/161",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-11-09T21:29:31Z",
+   "number": 160,
+   "state": "MERGED",
+   "title": "Case au paiement : « J'accepte les conditions de vente... » (pièce B, dépend de #159)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/160",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-11-09T20:18:31Z",
+   "number": 159,
+   "state": "MERGED",
+   "title": "Annuler, avec la rétractation : un bouton, deux choix, accusé et remboursement (pièce A)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/159",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-11-09T15:52:43Z",
+   "number": 158,
+   "state": "MERGED",
+   "title": "fix(a11y): bouton de paiement inactif annoncé, « Se connecter » lisible sur la carte jaune",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/158",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-11-09T15:24:46Z",
+   "number": 323,
+   "state": "MERGED",
+   "title": "fix(api): fiches et signalements comptés par élève (B368)",
+   "url": "https://github.com/matjussu/OrientAI/pull/323",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-11-09T13:48:57Z",
+   "number": 157,
+   "state": "MERGED",
+   "title": "ci(a11y): gate axe réel sur la V3, rouge quand il ne mesure rien",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/157",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-11-09T13:15:10Z",
+   "number": 156,
+   "state": "MERGED",
+   "title": "fix(relais): limite de débit par élève sur les fiches et les signalements, état au 09/11",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/156",
+   "repo": "OrientAI_Platform"
   },
   {
    "mergedAt": "2026-11-08T21:25:40Z",
@@ -178,52 +274,12 @@
    "repo": "OrientAI_Platform"
   },
   {
-   "mergedAt": "2026-11-05T06:35:11Z",
-   "number": 141,
-   "state": "MERGED",
-   "title": "fix(compte): plus aucune marque de l'atelier à l'écran",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/141",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-11-05T06:14:22Z",
-   "number": 140,
-   "state": "MERGED",
-   "title": "feat(comptes): e-mails de paiement, file d'effacements par compte, Réglages testé",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/140",
-   "repo": "OrientAI_Platform"
-  },
-  {
    "mergedAt": "2026-11-05T06:14:17Z",
    "number": 318,
    "state": "MERGED",
    "title": "docs(comptes): contrat aligné sur le site",
    "url": "https://github.com/matjussu/OrientAI/pull/318",
    "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-11-05T05:55:58Z",
-   "number": 139,
-   "state": "MERGED",
-   "title": "Backlog du chantier écran, origine des erreurs de page dans la chaîne",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/139",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-11-05T05:28:29Z",
-   "number": 138,
-   "state": "MERGED",
-   "title": "Offres : pas de carte Mon Master tant que sa date manque",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/138",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-11-05T05:10:10Z",
-   "number": 137,
-   "state": "MERGED",
-   "title": "feat(comptes): tâche quotidienne, rétention, effacements à la restauration, route des codes fermée",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/137",
-   "repo": "OrientAI_Platform"
   },
   {
    "mergedAt": "2026-11-05T05:04:21Z",
@@ -234,44 +290,12 @@
    "repo": "OrientAI"
   },
   {
-   "mergedAt": "2026-11-05T05:03:59Z",
-   "number": 136,
-   "state": "MERGED",
-   "title": "Oracle à l'oeil et films : décalage de la conversation corrigé, planches, transitions",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/136",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-11-05T04:39:53Z",
-   "number": 132,
-   "state": "MERGED",
-   "title": "LB, LC, LD et L5 : parcours complet, mur, Mon compte, Stripe en test, parent",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/132",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-11-05T04:28:47Z",
-   "number": 135,
-   "state": "MERGED",
-   "title": "test(verify): chaîne réelle des comptes",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/135",
-   "repo": "OrientAI_Platform"
-  },
-  {
    "mergedAt": "2026-11-05T04:28:42Z",
    "number": 316,
    "state": "MERGED",
    "title": "docs(comptes): relevés de la chaîne réelle",
    "url": "https://github.com/matjussu/OrientAI/pull/316",
    "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-11-05T03:43:57Z",
-   "number": 134,
-   "state": "MERGED",
-   "title": "fix(comptes): revue à froid du serveur",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/134",
-   "repo": "OrientAI_Platform"
   },
   {
    "mergedAt": "2026-11-05T03:43:49Z",
@@ -290,28 +314,12 @@
    "repo": "OrientAI"
   },
   {
-   "mergedAt": "2026-11-05T03:07:46Z",
-   "number": 133,
-   "state": "MERGED",
-   "title": "Comptes : e-mails indispensables, alertes à Matteo, fin d'accès, outil de Matteo",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/133",
-   "repo": "OrientAI_Platform"
-  },
-  {
    "mergedAt": "2026-11-05T03:02:45Z",
    "number": 313,
    "state": "MERGED",
    "title": "Comptes : alertes de budget transmises au site, pour l'e-mail à Matteo",
    "url": "https://github.com/matjussu/OrientAI/pull/313",
    "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-11-05T03:01:52Z",
-   "number": 131,
-   "state": "MERGED",
-   "title": "L4 comptes : conversations chiffrées, synchronisation, effacement, détresse hors stockage",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/131",
-   "repo": "OrientAI_Platform"
   },
   {
    "mergedAt": "2026-11-05T02:21:15Z",
@@ -391,14 +399,6 @@
    "state": "MERGED",
    "title": "docs(reprise): pause après P1, aucun ordre actif, prochain chantier probable",
    "url": "https://github.com/matjussu/OrientAI/pull/299",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-28T07:14:35Z",
-   "number": 298,
-   "state": "MERGED",
-   "title": "docs(prod): témoins de la v2r en prod, procédure exécutée, BACKLOG et REPRISE",
-   "url": "https://github.com/matjussu/OrientAI/pull/298",
    "repo": "OrientAI"
   }
  ]
