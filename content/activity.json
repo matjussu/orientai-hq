@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-11-10T12:48:07Z",
+ "genere_le": "2026-11-10T15:56:43Z",
  "prs": [
   {
    "mergedAt": null,
@@ -16,6 +16,22 @@
    "title": "feat(un-coup): prototype A, un appel décide, le code cherche, un appel rédige (éclaireur, rien en prod)",
    "url": "https://github.com/matjussu/OrientAI/pull/306",
    "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-11-10T15:55:18Z",
+   "number": 168,
+   "state": "MERGED",
+   "title": "feat(apercus): balises Open Graph et image d'aperçu des liens partagés",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/168",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-11-10T14:16:11Z",
+   "number": 167,
+   "state": "MERGED",
+   "title": "ci: CI du site allégée (e2e hors main et hors brouillons, annulation par PR, markdown de docs ignoré)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/167",
+   "repo": "OrientAI_Platform"
   },
   {
    "mergedAt": "2026-11-10T12:46:27Z",
@@ -242,14 +258,6 @@
    "repo": "OrientAI_Platform"
   },
   {
-   "mergedAt": "2026-11-05T10:30:37Z",
-   "number": 143,
-   "state": "MERGED",
-   "title": "feat(comptes): décisions de Matteo du 05/11 (quittée comptée, appareil effacé, interrupteur fermé)",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/143",
-   "repo": "OrientAI_Platform"
-  },
-  {
    "mergedAt": "2026-11-05T10:23:38Z",
    "number": 319,
    "state": "MERGED",
@@ -264,14 +272,6 @@
    "title": "L1 comptes : plafond, billet, budget, pause, verrou, alertes (Matteo passe en prod, ne pas fusionner sans lui)",
    "url": "https://github.com/matjussu/OrientAI/pull/311",
    "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-11-05T08:28:54Z",
-   "number": 142,
-   "state": "MERGED",
-   "title": "fix(comptes): un compte ne voit plus ce que le précédent a laissé sur l'appareil",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/142",
-   "repo": "OrientAI_Platform"
   },
   {
    "mergedAt": "2026-11-05T06:14:17Z",
