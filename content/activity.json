@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-11-10T15:56:43Z",
+ "genere_le": "2026-11-10T22:33:15Z",
  "prs": [
   {
    "mergedAt": null,
@@ -16,6 +16,22 @@
    "title": "feat(un-coup): prototype A, un appel décide, le code cherche, un appel rédige (éclaireur, rien en prod)",
    "url": "https://github.com/matjussu/OrientAI/pull/306",
    "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-11-10T22:30:51Z",
+   "number": 170,
+   "state": "MERGED",
+   "title": "feat(accueil): frise « Vos dates » au dessin Échelle (ordre 2026-11-10-2210)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/170",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-11-10T17:02:41Z",
+   "number": 169,
+   "state": "MERGED",
+   "title": "docs(backlog): aperçus de liens et logo Apple Pay",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/169",
+   "repo": "OrientAI_Platform"
   },
   {
    "mergedAt": "2026-11-10T15:55:18Z",
@@ -240,22 +256,6 @@
    "title": "Fusion de main (L1, 91dbbfc) dans chantier/comptes, contrat aligné",
    "url": "https://github.com/matjussu/OrientAI/pull/320",
    "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-11-05T11:20:50Z",
-   "number": 145,
-   "state": "MERGED",
-   "title": "Mise en service : fusion de main, base Railway, Brevo, fiche et gestes",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/145",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-11-05T11:06:39Z",
-   "number": 144,
-   "state": "MERGED",
-   "title": "fix(parcours): plus aucun défilement sur un écran d'ordinateur, retours de recette",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/144",
-   "repo": "OrientAI_Platform"
   },
   {
    "mergedAt": "2026-11-05T10:23:38Z",

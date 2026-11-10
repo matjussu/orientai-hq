@@ -1,5 +1,11 @@
 [
   {
+    "nom": "Retouches d'écrans du front V3 (11/2026)",
+    "statut": "en_cours",
+    "horizon": "avant la communication, lancement le 18/01/2027",
+    "resume": "10/11 soir : Matteo liste 4 écrans à reprendre (15015) : barre latérale, frise « Vos dates » de l'accueil, page Échéances, Réglages et Compte. Méthode : 3 variantes par morceau derrière un sélecteur (skill prototype d'Emil Kowalski), même structure, choix sur captures puis essai en local, puis passage dans le vrai code. Frise : dessin Échelle choisi (le trait représente le temps, repère « aujourd'hui », textes placés sans chevauchement de 1024 à 1920 px), EN PROD (#170, fab77837, CI complète verte, e2e 14 min). Barre latérale : variante Calme, couleur vert, avatar Paysage retenus (15028, 15054), passage dans le vrai code en cours (ordre 2026-11-10-2320, Claudette 1). Restent à cadrer avec Matteo : Échéances (usage et pas seulement style), Réglages et Compte. Reportés : tests break-ui et mobile-native."
+  },
+  {
     "nom": "Comptes, abonnements et paiement (11/2026)",
     "statut": "en_cours",
     "horizon": "avant les vœux Parcoursup, le 18/01/2027",

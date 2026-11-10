@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-11-10",
+    "titre": "Retouches d'écrans : frise Échelle en prod, barre latérale Calme vert avec avatar Paysage retenue",
+    "statut": "acte",
+    "qui": "Matteo (15015 retours, 15028 Calme, 15040 Échelle, 15054 Calme vert, Paysage et go 170), Claudette 1, Claudette 2, Jarvis",
+    "pourquoi": "Frise « Vos dates » jugée « pas géométrique » : 3 dessins proposés (Échelle, Agenda, Horizon), Échelle choisie contre la reco Agenda de Jarvis parce qu'elle montre le vrai temps entre les dates ; #170 fusionnée (fab77837) après CI complète verte sur 3dbf33b. Barre latérale : profil et réglages confondus sur la même carte ; 3 variantes (Calme, Relief, Affirmée), Calme retenue, puis 3 essais de couleur (vert retenu contre la reco blanc) et 6 pistes d'avatar (Paysage retenu contre la reco feuille), choisis par Matteo après essai en local. Constat sur les skills d'Emil Kowalski : prototype utile pour choisir, les autres surtout pour le mouvement ; break-ui et mobile-native reportés."
+  },
+  {
     "date": "2026-11-08",
     "titre": "E-mails V3 en prod : style Vallon sur tous les mails, textes relus avec Matteo, merci d'achat ; risque Brevo repousse",
     "statut": "acte",
