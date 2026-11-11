@@ -1,5 +1,11 @@
 [
   {
+    "nom": "Tests du front : break-ui et mobile-native (11/2026)",
+    "statut": "en_cours",
+    "horizon": "avant la communication, lancement le 18/01/2027",
+    "resume": "11/11 21h00 : correctifs téléphone EN PROD (#175, ca29295a, fusionnée par Matteo) : champs de Mon compte et de la rétractation à 16 px (plus de zoom d'iOS), voile gris du toucher retiré sur les pages courantes, retour d'appui ajouté à 6 familles de boutons ; 565 touchables et 84 champs contrôlés sur 75 écrans, 0 rouge (prod d'avant : 134). Validation en cours sur l'iPhone de Matteo (13 gestes). | 11/11 soir : deux tests demandés par Matteo (15114). mobile-native (lecture du code) : 2 défauts nets, corrigés ci-dessus ; restent les survols collés (6 endroits) et le voile sur l'inscription. break-ui (212 cas, 5 écrans, 4 largeurs) : 14 casses atteignables en prod, dont deux en tête : bandeau du mineur en attente de son parent (adresse écrite en dur, trois liens sans action, annulation qui ne révoque pas le lien) et historique local vidé au-delà de 50 questions sur deux appareils ; 12 défauts de mise en page ; 7 décisions d'usage. Aucun correctif break-ui appliqué : choix de Matteo attendu (lot mise en page, lot mineur et historique)."
+  },
+  {
     "nom": "Retouches d'écrans du front V3 (11/2026)",
     "statut": "termine",
     "horizon": "avant la communication, lancement le 18/01/2027",

@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-11-11T15:12:55Z",
+ "genere_le": "2026-11-11T20:02:01Z",
  "prs": [
   {
    "mergedAt": null,
@@ -16,6 +16,14 @@
    "title": "feat(un-coup): prototype A, un appel décide, le code cherche, un appel rédige (éclaireur, rien en prod)",
    "url": "https://github.com/matjussu/OrientAI/pull/306",
    "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-11-11T20:00:17Z",
+   "number": 175,
+   "state": "MERGED",
+   "title": "fix(telephone): champs à 16 px, voile du toucher retiré, retours d'appui (mobile-native, défauts 1 et 2)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/175",
+   "repo": "OrientAI_Platform"
   },
   {
    "mergedAt": "2026-11-11T15:11:38Z",
@@ -223,14 +231,6 @@
    "state": "MERGED",
    "title": "V3 au téléphone (brouillon, ordre 2026-11-07-2016)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/151",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-11-07T17:14:22Z",
-   "number": 150,
-   "state": "MERGED",
-   "title": "feat(clairiere): V3 par défaut à l'ordinateur, téléphone inchangé (NE PAS FUSIONNER sans go)",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/150",
    "repo": "OrientAI_Platform"
   },
   {
