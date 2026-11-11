@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-11-11T12:59:33Z",
+ "genere_le": "2026-11-11T14:08:25Z",
  "prs": [
   {
    "mergedAt": null,
@@ -19,8 +19,16 @@
   },
   {
    "mergedAt": null,
-   "number": 172,
+   "number": 174,
    "state": "OPEN",
+   "title": "feat(echeances): finition de la page Échéances (cartes, coche animée, calendrier sur grille)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/174",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-11-11T14:05:29Z",
+   "number": 172,
+   "state": "MERGED",
    "title": "style(reglages-compte): Panneaux, la surface d'un groupe dit son rôle (ordre 2026-11-11-1245)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/172",
    "repo": "OrientAI_Platform"
@@ -223,14 +231,6 @@
    "state": "MERGED",
    "title": "feat(clairiere): V3 par défaut à l'ordinateur, téléphone inchangé (NE PAS FUSIONNER sans go)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/150",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-11-07T15:49:23Z",
-   "number": 149,
-   "state": "MERGED",
-   "title": "fix(comptes): clés de prix Stripe v2",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/149",
    "repo": "OrientAI_Platform"
   },
   {
