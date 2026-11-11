@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-11-11T14:08:25Z",
+ "genere_le": "2026-11-11T15:12:55Z",
  "prs": [
   {
    "mergedAt": null,
@@ -18,9 +18,9 @@
    "repo": "OrientAI"
   },
   {
-   "mergedAt": null,
+   "mergedAt": "2026-11-11T15:11:38Z",
    "number": 174,
-   "state": "OPEN",
+   "state": "MERGED",
    "title": "feat(echeances): finition de la page Échéances (cartes, coche animée, calendrier sur grille)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/174",
    "repo": "OrientAI_Platform"
