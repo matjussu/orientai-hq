@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-11-10T23:28:46Z",
+ "genere_le": "2026-11-11T12:59:33Z",
  "prs": [
   {
    "mergedAt": null,
@@ -16,6 +16,22 @@
    "title": "feat(un-coup): prototype A, un appel décide, le code cherche, un appel rédige (éclaireur, rien en prod)",
    "url": "https://github.com/matjussu/OrientAI/pull/306",
    "repo": "OrientAI"
+  },
+  {
+   "mergedAt": null,
+   "number": 172,
+   "state": "OPEN",
+   "title": "style(reglages-compte): Panneaux, la surface d'un groupe dit son rôle (ordre 2026-11-11-1245)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/172",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-11-11T12:56:38Z",
+   "number": 173,
+   "state": "MERGED",
+   "title": "fix(accueil): frise Échelle, hampe arrêtée au soleil et soleil plein au survol",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/173",
+   "repo": "OrientAI_Platform"
   },
   {
    "mergedAt": "2026-11-10T23:27:27Z",
@@ -224,22 +240,6 @@
    "title": "Chantier comptes et abonnements (intégration, ne pas fusionner)",
    "url": "https://github.com/matjussu/OrientAI/pull/310",
    "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-11-05T14:19:11Z",
-   "number": 148,
-   "state": "MERGED",
-   "title": "fix(reglages): la page reprend son aspect de main, la logique du compte reste derrière",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/148",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-11-05T13:26:43Z",
-   "number": 147,
-   "state": "MERGED",
-   "title": "feat(comptes): rappels de dates par e-mail, éteints par défaut",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/147",
-   "repo": "OrientAI_Platform"
   },
   {
    "mergedAt": "2026-11-05T13:25:58Z",
