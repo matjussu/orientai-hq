@@ -1,5 +1,11 @@
 [
   {
+    "nom": "Récupération des questions et réponses de Claire (11/2026)",
+    "statut": "en_cours",
+    "horizon": "dès que prêt, avant le lancement du 18/01/2027",
+    "resume": "12/11 13h25 : conçu avec Matteo (Telegram 15185-15211). Deux étages : comptage sans texte pour tous (thème parmi 16, outils, fiches, échecs, version) et conversations gardées caviardées (majeurs cochés d'avance dans Mon compte, 15-17 ans s'ils cochent, santé et détresse jamais, 12 mois). Consultation : deux pages de la console + bilan hebdo de Jarvis. Texte en service dès prêt sans attendre l'avis juridique (Matteo 15211), préalables : politique publiée, bancs verts, analyse d'impact, e-mail aux comptes. Ordres : Claudette 2 moteur (2026-11-12-1319), Claudette 1 site et console (2026-11-12-1325), contrat d'abord. Conception : _orientai-ref/recuperation-conversations-2026-11-12/."
+  },
+  {
     "nom": "Tests du front : break-ui et mobile-native (11/2026)",
     "statut": "termine",
     "horizon": "avant la communication, lancement le 18/01/2027",
