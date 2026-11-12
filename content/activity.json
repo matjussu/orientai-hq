@@ -1,6 +1,14 @@
 {
- "genere_le": "2026-11-12T14:36:14Z",
+ "genere_le": "2026-11-12T15:45:57Z",
  "prs": [
+  {
+   "mergedAt": null,
+   "number": 326,
+   "state": "OPEN",
+   "title": "docs(relecture): diagnostic du caviardage avec modèle, procédure de prod corrigée et jouée (déploiement 919ced9b)",
+   "url": "https://github.com/matjussu/OrientAI/pull/326",
+   "repo": "OrientAI"
+  },
   {
    "mergedAt": null,
    "number": 309,
@@ -19,11 +27,35 @@
   },
   {
    "mergedAt": null,
-   "number": 179,
+   "number": 181,
    "state": "OPEN",
+   "title": "Comptage des tours et des signalements, sans lien vers personne, derrière CLAIRIERE_COMPTAGE (ordre 2026-11-12-1325, lot 1)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/181",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-11-12T15:42:02Z",
+   "number": 179,
+   "state": "MERGED",
    "title": "Case « Aider à améliorer Claire » : libellé seul et « En savoir plus » vers la politique (décision de Matteo 15229)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/179",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-11-12T15:18:49Z",
+   "number": 325,
+   "state": "MERGED",
+   "title": "fix(tests): l'état du budget des tests hors du dépôt (B386)",
+   "url": "https://github.com/matjussu/OrientAI/pull/325",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-11-12T15:16:47Z",
+   "number": 324,
+   "state": "MERGED",
+   "title": "feat(relecture): comptage et conversations gardées côté moteur, inertes tant que ORIENTIA_RELECTURE est éteinte",
+   "url": "https://github.com/matjussu/OrientAI/pull/324",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-11-12T14:33:56Z",
@@ -218,14 +250,6 @@
    "repo": "OrientAI_Platform"
   },
   {
-   "mergedAt": "2026-11-09T13:15:10Z",
-   "number": 156,
-   "state": "MERGED",
-   "title": "fix(relais): limite de débit par élève sur les fiches et les signalements, état au 09/11",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/156",
-   "repo": "OrientAI_Platform"
-  },
-  {
    "mergedAt": "2026-11-08T13:35:59Z",
    "number": 322,
    "state": "MERGED",
@@ -375,30 +399,6 @@
    "state": "MERGED",
    "title": "fix(prod): alerte sur les refus de paiement de Mistral (402)",
    "url": "https://github.com/matjussu/OrientAI/pull/302",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-30T07:47:37Z",
-   "number": 301,
-   "state": "MERGED",
-   "title": "chore(tests): tmp_path_retention_policy = \"failed\" (cause probable des crashs du 28 et 29/10)",
-   "url": "https://github.com/matjussu/OrientAI/pull/301",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-29T17:05:54Z",
-   "number": 300,
-   "state": "MERGED",
-   "title": "docs(prod-v2s): témoins de la mise en prod de la v2s (29/10)",
-   "url": "https://github.com/matjussu/OrientAI/pull/300",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-28T07:19:25Z",
-   "number": 299,
-   "state": "MERGED",
-   "title": "docs(reprise): pause après P1, aucun ordre actif, prochain chantier probable",
-   "url": "https://github.com/matjussu/OrientAI/pull/299",
    "repo": "OrientAI"
   }
  ]

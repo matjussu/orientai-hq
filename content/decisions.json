@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-12",
+    "titre": "Conversations gardées : caviardage par règles au lancement, amélioration des noms plus tard ; comptage sans limite ; case sans texte",
+    "statut": "acte",
+    "qui": "Matteo (15229 case sans texte, 18 ans phrase politique seule, comptage sans limite ; 15253 allumer avec les règles), Jarvis, Claudette 2 (mesures)",
+    "pourquoi": "Mesures du 12/11 (Claudette 2, banc jamais lu) : les règles retirent e-mails, téléphones, numéros et liens sans fuite ; elles laissent passer une partie des prénoms (4/51), noms (3/22), établissements (9/19) ; le modèle Mistral small n'y ajoute rien (il répond « rien à retirer » 145 fois sur 150). Matteo choisit d'allumer avec les règles (risque faible et borné : chiffré, lu par l'éditeur seul, 12 mois) et d'améliorer plus tard ; la politique dira « nous retirons ce que nous repérons ». Le classement par thème et le filtre santé passent par un appel séparé après la réponse (intégré au routeur, il changeait 2 cas d'aide). Moteur en prod éteint (Railway 919ced9b), #178, #179, #180 en prod."
+  },
+  {
+    "date": "2026-11-12",
     "titre": "Récupération des questions et réponses de Claire : on garde les conversations, case cochée d'avance pour tous (conception en cours)",
     "statut": "acte",
     "qui": "Matteo (15185 reprise du chantier ; 15190 « c'est nous qui avons fixé les restrictions » ; 15193 case cochée d'avance ; 15196 case dans Mon compte seulement, tout garder hors identifiants ; 15200 mineurs case vide, 12 mois) ; 15202 santé écartée ; 15204 thèmes ; 15206 console + bilan ; 15211 tout validé, texte en service sans attendre l'avis juridique), Jarvis",
