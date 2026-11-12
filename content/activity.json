@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-11-12T08:51:27Z",
+ "genere_le": "2026-11-12T14:36:14Z",
  "prs": [
   {
    "mergedAt": null,
@@ -16,6 +16,30 @@
    "title": "feat(un-coup): prototype A, un appel décide, le code cherche, un appel rédige (éclaireur, rien en prod)",
    "url": "https://github.com/matjussu/OrientAI/pull/306",
    "repo": "OrientAI"
+  },
+  {
+   "mergedAt": null,
+   "number": 179,
+   "state": "OPEN",
+   "title": "Case « Aider à améliorer Claire » : libellé seul et « En savoir plus » vers la politique (décision de Matteo 15229)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/179",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-11-12T14:33:56Z",
+   "number": 180,
+   "state": "MERGED",
+   "title": "Avis v2 accepté et soldé comme un v1, contrat v2 reporté et vecteurs rejoués (ordre 2026-11-12-1325)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/180",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-11-12T13:35:07Z",
+   "number": 178,
+   "state": "MERGED",
+   "title": "Case « Aider à améliorer Claire » écrite en base, majeur coché d'avance, 15-17 ans vide (ordre 2026-11-12-1325, lot 0)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/178",
+   "repo": "OrientAI_Platform"
   },
   {
    "mergedAt": "2026-11-12T08:50:02Z",
@@ -199,30 +223,6 @@
    "state": "MERGED",
    "title": "fix(relais): limite de débit par élève sur les fiches et les signalements, état au 09/11",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/156",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-11-08T21:25:40Z",
-   "number": 155,
-   "state": "MERGED",
-   "title": "feat(courriels): passe des textes du 08/11, remerciement d'achat et nom réel de l'offre",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/155",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-11-08T16:29:37Z",
-   "number": 154,
-   "state": "MERGED",
-   "title": "feat(courriels): habit V3 « Vallon » pour les 31 e-mails, textes inchangés",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/154",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-11-08T14:27:16Z",
-   "number": 153,
-   "state": "MERGED",
-   "title": "fix(console): code de connexion lié à l'adresse du visiteur, limites par adresse",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/153",
    "repo": "OrientAI_Platform"
   },
   {
