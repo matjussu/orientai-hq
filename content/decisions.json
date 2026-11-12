@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-11-12",
+    "titre": "Tests break-ui et mobile-native : tout corrigé et en prod, dont le bandeau du mineur en attente de son parent",
+    "statut": "acte",
+    "qui": "Matteo (15114 lancer les tests ; 15120 go correctifs téléphone ; 15136 13 gestes sur 13 sur son iPhone ; 15138 go lot 1, lot 2, décisions, « Bravo ! » ; 15142 go migration, nouveau lien, laisser payer ; 15153 masquage A, écran du parent A ; phrase d'autorisation de la migration tapée dans le terminal ; fusions #175, #177, #176), Claudette 1, Claudette 2, Jarvis",
+    "pourquoi": "mobile-native : champs sous 16 px (zoom d'iOS) et voile gris au toucher, corrigés par #175 (ca29295a) et validés sur l'iPhone de Matteo ; aperçu de lien à l'appui long gardé ; survols collés non corrigés car invisibles sur son iPhone. break-ui : 14 casses atteignables. Mise en page et 7 décisions d'usage par #177 (7cb66539). Bandeau du mineur : l'adresse du parent était écrite en dur (parent@exemple.fr) et trois liens n'avaient aucune action ; corrigé par #176 (ac61880b) avec la migration 0011 (état « annulé » d'un lien de parent). Choix : adresse masquée avec domaine lisible (une faute de frappe se voit) ; « Renvoyer » crée un nouveau lien, le jeton n'étant gardé que haché ; un parent déjà sur la page de paiement peut encore payer ; écran du parent inchangé (« Ce lien a expiré »). La table des liens de parents était vide en prod : personne n'avait été touché."
+  },
+  {
     "date": "2026-11-11",
     "titre": "Retouches d'écrans : les 4 points en prod (barre, frise, Échéances, Réglages et Mon compte)",
     "statut": "acte",

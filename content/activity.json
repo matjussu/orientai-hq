@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-11-12T06:42:45Z",
+ "genere_le": "2026-11-12T08:51:27Z",
  "prs": [
   {
    "mergedAt": null,
@@ -18,9 +18,9 @@
    "repo": "OrientAI"
   },
   {
-   "mergedAt": null,
+   "mergedAt": "2026-11-12T08:50:02Z",
    "number": 176,
-   "state": "OPEN",
+   "state": "MERGED",
    "title": "fix(compte, historique): adresse du parent masquée, annuler/renvoyer/changer, historique au-delà de 50 (ordre 2026-11-11-2130)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/176",
    "repo": "OrientAI_Platform"
