@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-11-12T15:45:57Z",
+ "genere_le": "2026-11-12T16:05:35Z",
  "prs": [
   {
    "mergedAt": null,
@@ -26,9 +26,9 @@
    "repo": "OrientAI"
   },
   {
-   "mergedAt": null,
+   "mergedAt": "2026-11-12T16:03:35Z",
    "number": 181,
-   "state": "OPEN",
+   "state": "MERGED",
    "title": "Comptage des tours et des signalements, sans lien vers personne, derrière CLAIRIERE_COMPTAGE (ordre 2026-11-12-1325, lot 1)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/181",
    "repo": "OrientAI_Platform"
