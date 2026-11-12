@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-12",
+    "titre": "Comptage des questions allumé en prod ; promesse « jamais pour entraîner un modèle » gardée ; pas de course aux bancs",
+    "statut": "acte",
+    "qui": "Matteo (15272 pas de montage de tests ; 15278 promesse gardée ; phrases d'autorisation migration 0012 et déploiement moteur ; variable Vercel), Claudette 1, Claudette 2, Jarvis",
+    "pourquoi": "Comptage allumé le 12/11 au soir après publication de la politique ; témoin réel en base. Pour le retrait des identifiants : 4 bancs suffisent (zéro utilisateur), la règle « dans le doute, pas de copie » remplace la course aux règles, les améliorations viendront des fuites réelles marquées en console."
+  },
+  {
+    "date": "2026-11-12",
     "titre": "Conversations gardées : caviardage par règles au lancement, amélioration des noms plus tard ; comptage sans limite ; case sans texte",
     "statut": "acte",
     "qui": "Matteo (15229 case sans texte, 18 ans phrase politique seule, comptage sans limite ; 15253 allumer avec les règles), Jarvis, Claudette 2 (mesures)",
