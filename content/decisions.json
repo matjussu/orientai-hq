@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-12",
+    "titre": "Récupération des questions et réponses de Claire : on garde les conversations, case cochée d'avance pour tous (conception en cours)",
+    "statut": "acte",
+    "qui": "Matteo (15185 reprise du chantier ; 15190 « c'est nous qui avons fixé les restrictions » ; 15193 choix B), Jarvis",
+    "pourquoi": "But : des analyses poussées pour améliorer Claire. Le cadrage du 10/11 (relecture pseudonymisée, _orientai-ref/relecture-2026-11-10) ne gardait que les majeurs, un échantillon, 6 mois : choix internes, rouverts. Décidé : case cochée d'avance pour tous dès l'inscription, décochable (contre la reco de Jarvis, case à cocher). Conséquences dites (droit supposé, à confirmer) : messages sur la santé de l'élève filtrés, avis juridique et sans doute analyse d'impact obligatoires avant la première copie, politique de confidentialité changée avant, décocher efface. Un comptage par thèmes sans texte pour tout le monde est proposé en plus. Suite de la conception en séance."
+  },
+  {
+    "date": "2026-11-12",
     "titre": "Tests break-ui et mobile-native : tout corrigé et en prod, dont le bandeau du mineur en attente de son parent",
     "statut": "acte",
     "qui": "Matteo (15114 lancer les tests ; 15120 go correctifs téléphone ; 15136 13 gestes sur 13 sur son iPhone ; 15138 go lot 1, lot 2, décisions, « Bravo ! » ; 15142 go migration, nouveau lien, laisser payer ; 15153 masquage A, écran du parent A ; phrase d'autorisation de la migration tapée dans le terminal ; fusions #175, #177, #176), Claudette 1, Claudette 2, Jarvis",
