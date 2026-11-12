@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-11-11T20:02:01Z",
+ "genere_le": "2026-11-12T06:42:45Z",
  "prs": [
   {
    "mergedAt": null,
@@ -16,6 +16,22 @@
    "title": "feat(un-coup): prototype A, un appel décide, le code cherche, un appel rédige (éclaireur, rien en prod)",
    "url": "https://github.com/matjussu/OrientAI/pull/306",
    "repo": "OrientAI"
+  },
+  {
+   "mergedAt": null,
+   "number": 176,
+   "state": "OPEN",
+   "title": "fix(compte, historique): adresse du parent masquée, annuler/renvoyer/changer, historique au-delà de 50 (ordre 2026-11-11-2130)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/176",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-11-12T06:40:43Z",
+   "number": 177,
+   "state": "MERGED",
+   "title": "fix(clairiere): pires cas break-ui, casses 3 à 14 et décisions D1 à D7 (ordre 2026-11-11-2131)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/177",
+   "repo": "OrientAI_Platform"
   },
   {
    "mergedAt": "2026-11-11T20:00:17Z",
@@ -216,22 +232,6 @@
    "title": "feat(api): GET /v2/recherche pour la console d'administration, SQL seul",
    "url": "https://github.com/matjussu/OrientAI/pull/322",
    "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-11-08T13:29:11Z",
-   "number": 152,
-   "state": "MERGED",
-   "title": "feat(console): routes de la console d'administration, codes chiffrés, actifs par jour, journal",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/152",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-11-08T09:24:57Z",
-   "number": 151,
-   "state": "MERGED",
-   "title": "V3 au téléphone (brouillon, ordre 2026-11-07-2016)",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/151",
-   "repo": "OrientAI_Platform"
   },
   {
    "mergedAt": "2026-11-05T14:42:12Z",
