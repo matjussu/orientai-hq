@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-11-13T08:21:47Z",
+ "genere_le": "2026-11-13T13:30:47Z",
  "prs": [
   {
    "mergedAt": null,
@@ -23,6 +23,22 @@
    "state": "OPEN",
    "title": "feat(un-coup): prototype A, un appel décide, le code cherche, un appel rédige (éclaireur, rien en prod)",
    "url": "https://github.com/matjussu/OrientAI/pull/306",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-11-13T13:29:09Z",
+   "number": 329,
+   "state": "MERGED",
+   "title": "fix(tests): garde disque B392, copies de la base effacées même en échec, refus sous 10 Go",
+   "url": "https://github.com/matjussu/OrientAI/pull/329",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-11-13T12:56:41Z",
+   "number": 328,
+   "state": "MERGED",
+   "title": "fix(relecture): la réponse et les étapes suivent l'élève ; communes et liens publics gardés (relecture réelle du 13/11)",
+   "url": "https://github.com/matjussu/OrientAI/pull/328",
    "repo": "OrientAI"
   },
   {
@@ -383,22 +399,6 @@
    "state": "MERGED",
    "title": "docs(reprise): point de reprise du 31/10, B339",
    "url": "https://github.com/matjussu/OrientAI/pull/305",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-30T18:27:39Z",
-   "number": 304,
-   "state": "MERGED",
-   "title": "docs(prod-v2t): v2t en prod, témoins, rouge du front (B336) et correctif",
-   "url": "https://github.com/matjussu/OrientAI/pull/304",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-10-30T18:05:33Z",
-   "number": 303,
-   "state": "MERGED",
-   "title": "v2t en prod : lot Dauphine (fiches du site de l'université) et F1",
-   "url": "https://github.com/matjussu/OrientAI/pull/303",
    "repo": "OrientAI"
   }
  ]
