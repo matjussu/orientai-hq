@@ -1,9 +1,9 @@
 [
   {
     "nom": "Récupération des questions et réponses de Claire (11/2026)",
-    "statut": "en_cours",
+    "statut": "termine",
     "horizon": "dès que prêt, avant le lancement du 18/01/2027",
-    "resume": "12/11 23h : COMPTAGE EN SERVICE pour tous. Politique publiée (#183), CLAIRIERE_COMPTAGE posée par Matteo, moteur à jour et ORIENTIA_RELECTURE=comptage (Railway 4edf21fd, phrase de Matteo), migration 0012 jouée ; témoin : 2 questions de Matteo = 2 lignes (comparer, parcoursup), sans texte ni lien au compte ; page « Ce qu'ils demandent » dans la console (#182, console #2). Conversations gardées : code prêt et éteint (moteur #327 en prod : « dans le doute, pas de copie » ; site #184 rangement chiffré et effacements, #185 et console #3 page Relecture, ouvertes). Reste : décision du niveau de fuite (banc piégé : 11 identifiants sur 135 copies, 0 sur messages normaux), migration 0013, 3 secrets, e-mail aux comptes, allumage. Incident 16h49 expliqué : compte de Matteo bloqué par la console le 08/11. CI GitHub bloquée par la facturation : déploiements moteur manuels."
+    "resume": "13/11 09h25 : TERMINÉ ET EN SERVICE. Comptage des questions pour tous (allumé 12/11 au soir) ; conversations gardées allumées le 12/11 à 23h40 (majeurs cochés d'avance, 15-17 ans s'ils cochent, santé et détresse jamais, « dans le doute, pas de copie », chiffrées, 12 mois) ; consultation dans la console (pages « Ce qu'ils demandent » et « Relecture »). Témoin : 3 questions de Matteo le 13/11 au matin = 3 copies lisibles dans sa console. Suite : première relecture réelle = 3 retraits à tort (Paris pris pour un prénom, prépa éponyme, lien Parcoursup), correction en cours chez Claudette 2 (ordre 2026-11-13-0921). Prod : site #178-#185, console #2-#3, migrations 0012-0013, moteur Railway 1e44daa2 (déploiements manuels tant que la facturation GitHub bloque la CI)."
   },
   {
     "nom": "Tests du front : break-ui et mobile-native (11/2026)",

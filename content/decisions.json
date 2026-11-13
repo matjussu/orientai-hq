@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-11-13",
+    "titre": "Conversations gardées allumées sans e-mail ni délai (comptes de Matteo seulement), niveau de fuite accepté",
+    "statut": "acte",
+    "qui": "Matteo (15296 : A et « ce n'est que moi » ; phrases migration 0013, secrets, moteur ; fusions #184 #185 console #3 ; 15309 relecture vue), Claudette 1, Claudette 2, Jarvis",
+    "pourquoi": "Les 6 comptes de prod sont à Matteo : pas d'information préalable à envoyer. Niveau de fuite accepté : 0 identifiant fort sur messages normaux, 11 sur 135 copies d'un banc de pièges tordus. Corrections à partir des relectures réelles (bouton fuite, défauts vus), pas de nouveaux bancs."
+  },
+  {
     "date": "2026-11-12",
     "titre": "Comptage des questions allumé en prod ; promesse « jamais pour entraîner un modèle » gardée ; pas de course aux bancs",
     "statut": "acte",

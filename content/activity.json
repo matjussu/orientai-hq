@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-11-12T20:16:15Z",
+ "genere_le": "2026-11-13T08:21:47Z",
  "prs": [
   {
    "mergedAt": null,
@@ -26,17 +26,17 @@
    "repo": "OrientAI"
   },
   {
-   "mergedAt": null,
+   "mergedAt": "2026-11-12T22:31:01Z",
    "number": 185,
-   "state": "OPEN",
+   "state": "MERGED",
    "title": "Console : routes de la page Relecture, conversations gardées déchiffrées côté site (ordre 2026-11-12-1325)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/185",
    "repo": "OrientAI_Platform"
   },
   {
-   "mergedAt": null,
+   "mergedAt": "2026-11-12T22:30:49Z",
    "number": 184,
-   "state": "OPEN",
+   "state": "MERGED",
    "title": "Conversations gardées côté site : réception chiffrée, revérification en base, effacements (ordre 2026-11-12-1325, lot 3)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/184",
    "repo": "OrientAI_Platform"
