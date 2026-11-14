@@ -1,5 +1,11 @@
 [
   {
+    "nom": "Mémoire de l'élève : un agent personnel d'orientation (11/2026)",
+    "statut": "en_cours",
+    "horizon": "en prod avant le 17/12/2026, avant le catalogue 2027",
+    "resume": "14/11 : cadré avec Matteo (8 décisions, voir le journal des décisions). Claire connaît l'élève (profil, faits dits en parlant, résumé des 5 dernières conversations), reprend où il en était, relance à l'approche des échéances ; l'élève voit, corrige, efface, peut éteindre. La mémoire de la conversation en cours ne se perd plus (aujourd'hui : 2 h ou un redéploiement). Phase 1 : conception sans code par les deux Claudettes (contrat site-moteur, plan de chaque côté, proposition de relance), validée par Matteo avant toute ligne de code. Claudette 1 côté site, Claudette 2 côté moteur."
+  },
+  {
     "nom": "Récupération des questions et réponses de Claire (11/2026)",
     "statut": "termine",
     "horizon": "dès que prêt, avant le lancement du 18/01/2027",

@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-11-14",
+    "titre": "Chantier mémoire de l'élève lancé : Claire connaît l'élève et reprend où il en était",
+    "statut": "acte",
+    "qui": "Matteo (15345 chantier A seul, deux Claudettes ; 15355 : 1C 2C 3C 4A + relances, 5A 6A 7A 8B), Jarvis",
+    "pourquoi": "Le moteur ne reçoit que la question et les 6 derniers messages (V2Request, OrientIA f33b71b8 src/api/schemas.py) ; sa mémoire de conversation vit en mémoire vive, perdue après 2 h d'inactivité ou à chaque redéploiement (src/v2/conversations.py). Or la mémoire de trajectoire est le coeur de la vision. Choix : Claire retient le profil, les faits dits en parlant et un court résumé des 5 dernières conversations ; elle remplit la fiche, l'élève corrige et ajoute ; elle le dit quand ça change la réponse ; pas de phrase d'accueil, mais relance d'elle-même à l'approche d'une échéance (forme à proposer) ; allumée par défaut, visible, modifiable, effaçable, interrupteur ; 15-17 ans comme les majeurs (avis d'avocat) ; pour tous les comptes ; fin = scénario de Matteo + tests + 20 questions rejouées avec et sans mémoire (~5 USD, un passage). Posé par Jarvis : santé personnelle et détresse jamais retenues, pas de mémoire sans compte, politique de confidentialité mise à jour. Mémoire de la conversation en cours rendue durable de A à Z. Cible : en prod avant le 17/12."
+  },
+  {
     "date": "2026-11-13",
     "titre": "Conversations gardées allumées sans e-mail ni délai (comptes de Matteo seulement), niveau de fuite accepté",
     "statut": "acte",
