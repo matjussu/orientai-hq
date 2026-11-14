@@ -3,7 +3,7 @@
     "nom": "Mémoire de l'élève : un agent personnel d'orientation (11/2026)",
     "statut": "en_cours",
     "horizon": "en prod avant le 17/12/2026, avant le catalogue 2027",
-    "resume": "14/11 : cadré avec Matteo, conception faite et contrat site-moteur FIGÉ (v1.3, 14/11 18h47, deux relectures croisées). Claire connaît l'élève (profil, faits dits en parlant, résumé des 5 dernières conversations, Ma liste sur le compte qu'elle lit et complète), reprend où il en était ; quand l'élève dit autre chose que ce qu'elle sait, elle demande avant de corriger (Oui / Non). Relances : l'e-mail existant + une phrase de Claire. L'élève voit, corrige, efface, peut éteindre. La conversation en cours ne se perd plus. Phase 2 : implémentation en parallèle, site vers 8,5 j (Claudette 1), moteur vers 6 j (Claudette 2), estimations."
+    "resume": "14/11 : cadré avec Matteo, conception faite et contrat site-moteur FIGÉ (v1.3, 14/11 18h47, deux relectures croisées). Claire connaît l'élève (profil, faits dits en parlant, résumé des 5 dernières conversations, Ma liste sur le compte qu'elle lit et complète), reprend où il en était ; quand l'élève dit autre chose que ce qu'elle sait, elle demande avant de corriger (Oui / Non). Relances : l'e-mail existant + une phrase de Claire. L'élève voit, corrige, efface, peut éteindre. La conversation en cours ne se perd plus. Phase 2 lancée le 14/11 à 19h (go Matteo 15395) : implémentation en parallèle, site vers 8,5 j (Claudette 1), moteur vers 6 j (Claudette 2), estimations. Fusions des PR du chantier confiées à Jarvis (15397) ; migration 0014, allumage et dépense de la mesure de fin restent à Matteo."
   },
   {
     "nom": "Récupération des questions et réponses de Claire (11/2026)",
