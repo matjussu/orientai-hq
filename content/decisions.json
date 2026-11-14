@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-14",
+    "titre": "Migration 0014 (mémoire de l'élève) jouée en prod",
+    "statut": "acte",
+    "qui": "Matteo (phrase « go migration 0014 en prod »), Claudette 1",
+    "pourquoi": "Lot 0 du chantier mémoire : 4 tables chiffrées par compte (memoires, listes, reprises, conversations_sante) et 5 colonnes (profils.memoire, classe_le, oubli_le ; tours.memoire, avis_sur), additive, en transaction. Relevé d'après : 14 migrations, 6 profils et 50 tours inchangés. Aucun code ne s'en sert encore ; CLAIRIERE_MEMOIRE absent en prod."
+  },
+  {
+    "date": "2026-11-14",
     "titre": "Mémoire de l'élève : Claire demande avant de corriger ce qu'elle sait",
     "statut": "arbitré (phrase de la consigne en attente de validation)",
     "qui": "Matteo",
