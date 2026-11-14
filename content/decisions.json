@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-14",
+    "titre": "Mémoire de l'élève : santé contrôlée par un second appel (option A) et fiche « Comment je fonctionne » v2 validées",
+    "statut": "acte",
+    "qui": "Matteo (15410, 15414), Jarvis",
+    "pourquoi": "Santé (contrat v1.6) : lexique puis appel Mistral Small séparé sur les nouvelles valeurs ; panne = refus ; témoin 20/20 retenu, 0/20 exclu à tort, vers 0,000034 USD par appel. Fiche v1 jugée « trop détaillée et honnête, ça fait un peu peur » : v2 plus courte et carrée, sans phrase non confirmée sur l'entraînement chez Mistral (réglage console non vérifié). Claudette 2 l'applique au corpus avec la correction B405 (calendrier Parcoursup 2027 dit « pas publié » alors qu'il l'est, remplacé par la source officielle). Reste à valider : le scénario d'Inès (15415)."
+  },
+  {
+    "date": "2026-11-14",
     "titre": "Migration 0014 (mémoire de l'élève) jouée en prod",
     "statut": "acte",
     "qui": "Matteo (phrase « go migration 0014 en prod »), Claudette 1",
