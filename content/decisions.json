@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-15",
+    "titre": "Mémoire de l'élève : décisions du matin tranchées, feuille « Ce que Claire sait de vous » à refaire",
+    "statut": "tranche",
+    "qui": "Matteo (15443), Jarvis, Claudette 1, Claudette 2",
+    "pourquoi": "D1 A : mesure de fin validée avec la lecture de Jarvis (coût +25 % accepté). D2 A : le nouveau moteur propose au lieu d'écrire partout, mémoire éteinte comprise. D3 A : correctif B415 du secours des taux d'emploi validé (phrase 11372), PR vers main à ouvrir par Claudette 2, fusion sur lien de Matteo (hors chantier). D4 A : dossier de référence du chantier rangé dans le dépôt du site (docs/memoire/reference/), lien symbolique à l'ancien chemin. Recette : la feuille « Ce que Claire sait de vous » n'est pas claire (Modifier et Retirer prennent trop de place) ; ordre 2026-11-15-1137 à Claudette 1, deux versions rendues, Matteo choisit sur le rendu."
+  },
+  {
+    "date": "2026-11-15",
     "titre": "Mémoire de l'élève : nuit en autonomie, site et moteur prêts, deux essais de bout en bout et mesure de fin jouées",
     "statut": "acte",
     "qui": "Matteo (15430, délégation de nuit), Jarvis, Claudette 1, Claudette 2",
