@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-15",
+    "titre": "Mémoire de l'élève EN PROD, éteinte : moteur v2w et site déployés, témoins verts",
+    "statut": "acte",
+    "qui": "Matteo (15481 go, 15487 levée de pause), Jarvis, Claudette 1, Claudette 2",
+    "pourquoi": "Moteur : #330 fusionnée par Jarvis (f3048a50), déployée par railway up sur la phrase de Matteo (491e578e) : v2w cfd4c9b6fc26, consigne v11, corpus 0638f3ff19b4, mémoire off ; emporte B415 (#331). 4 tours réels de témoin 0,30 USD, /v2/court mémoire 403, canary local vert. Site : #186 fusionnée par Jarvis (f57c3d13), Vercel dpl_ACNzUH7Q : T1 à T8 verts, rien de la mémoire visible (2 défauts bloquants trouvés et corrigés avant : boutons sous la réponse, export), 0 ligne de mémoire en base. Compte de Matteo en pause blocage depuis le 08/11, levée par lui. Ancre de retour moteur : railway up 8798745c. Reste avant l'allumage : avis de l'avocat et textes légaux (lot 8), puis phrase d'allumage de Matteo."
+  },
+  {
+    "date": "2026-11-15",
     "titre": "Mémoire de l'élève : recette, textes du site au ton d'entreprise",
     "statut": "tranche",
     "qui": "Matteo (15467, 15470), Jarvis, Claudette 1, Claudette 2",
