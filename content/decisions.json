@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-15",
+    "titre": "Mémoire de l'élève : feuille « Ce que Claire sait de vous » en version A, PR #331 du correctif des taux d'emploi",
+    "statut": "tranche",
+    "qui": "Matteo (15452), Jarvis, Claudette 1, Claudette 2",
+    "pourquoi": "Feuille : deux versions rendues (A liste à lire, B étiquettes), Matteo choisit A contre la reco B de Jarvis ; implémentation en cours par Claudette 1 (croix sur les résumés, champ pleine largeur sur ordi). B415 : PR OrientAI #331 vers main (c580d78c, src_v2_sha 9cf685c8525a), 5 662 tests réussis 0 échec en local ; CI GitHub non démarrée (plafond de paiement) ; fusion par Matteo via le lien, qui la met en prod. Celle de #330 ou #331 qui fusionne en second remesure son empreinte."
+  },
+  {
+    "date": "2026-11-15",
     "titre": "Mémoire de l'élève : décisions du matin tranchées, feuille « Ce que Claire sait de vous » à refaire",
     "statut": "tranche",
     "qui": "Matteo (15443), Jarvis, Claudette 1, Claudette 2",
