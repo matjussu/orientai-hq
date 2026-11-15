@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-15",
+    "titre": "Mémoire de l'élève ALLUMÉE en prod, chaîne réelle verte",
+    "statut": "acte",
+    "qui": "Matteo (15495, 15497, phrases d'allumage, Redeploy Railway), Jarvis, Claudette 1, Claudette 2",
+    "pourquoi": "Matteo : pas d'avis d'avocat aujourd'hui, « go texte puis on allume », pas de bandeau (aucun utilisateur), « le but est que tout fonctionne en prod ». Lot 8 : politique et conditions mises à jour (#187, 0196d66b), base « contrat » en attente de l'avocat (avis à prendre avant le 18/01). Secret partagé posé des deux côtés sans affichage (empreinte e3f98a57, fichier détruit). Site : CLAIRIERE_MEMOIRE=on, dpl_EJcpxyi7. Moteur : ORIENTIA_MEMOIRE=on ; railway up SKIPPED (watch paths), Redeploy par Matteo au tableau de bord : 897839e5, /health memoire on, effective, secret. Chaîne réelle sur le compte de Matteo (0,40 USD) : retenue, pas de redemande, proposition Lyon vers Bordeaux confirmée, résumés sans il ni elle, Effacer la mémoire ; compte remis à vide. Suites : fiche « Comment je fonctionne » à aligner (2 h), résumé qui ajoute une préférence non dite, avocat, contrat v1.9."
+  },
+  {
+    "date": "2026-11-15",
     "titre": "Mémoire de l'élève EN PROD, éteinte : moteur v2w et site déployés, témoins verts",
     "statut": "acte",
     "qui": "Matteo (15481 go, 15487 levée de pause), Jarvis, Claudette 1, Claudette 2",
