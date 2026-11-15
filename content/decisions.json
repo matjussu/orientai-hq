@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-15",
+    "titre": "Mémoire de l'élève : nuit en autonomie, site et moteur prêts, deux essais de bout en bout et mesure de fin jouées",
+    "statut": "acte",
+    "qui": "Matteo (15430, délégation de nuit), Jarvis, Claudette 1, Claudette 2",
+    "pourquoi": "Site : lots 3 à 7 livrés (réception, envoi et résumés, écran « Ce que Claire sait de vous », boutons Oui et Non, lien de l'e-mail), feat/memoire-eleve 5dbc39a puis d35f4d7, suite 1325 tests 0 échec, 23 captures de recette. Moteur : textes 15426 et consigne du résumé sans « il » (e32f3efa, src_v2_sha 2c3495cddeab), procédure de prod écrite. Deux essais de bout en bout en réel (0,30 et 0,41 USD) : tous les témoins verts, dont Oui par la route, reprise après redémarrage et résumé sans genre. Mesure de fin 43 tours, 1,05 USD : tenue à la relecture sauf le coût (+25 %, environ 0,003 USD par question). Décisions prises par Jarvis sous délégation, à présenter : en-tête unique x-clairiere-copie (contrat v1.8), secours du résumé sans titre (santé), lecture de la mesure. Rien en prod, aucune fusion, aucune migration. Hors chantier : correctif du secours des taux d'emploi préparé (B415, branche sans PR)."
+  },
+  {
+    "date": "2026-11-15",
     "titre": "Mémoire de l'élève : scénario réel joué, deux textes du moteur corrigés",
     "statut": "acte",
     "qui": "Matteo (15416, 15421, 15426), Jarvis",
