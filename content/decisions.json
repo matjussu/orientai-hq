@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-11-15",
+    "titre": "Mémoire de l'élève : scénario réel joué, deux textes du moteur corrigés",
+    "statut": "acte",
+    "qui": "Matteo (15416, 15421, 15426), Jarvis",
+    "pourquoi": "Scénario d'Inès validé (15416) puis joué en réel sur le moteur, site simulé (15421) : 0,253911 USD, 10 attendus sur 10 lisibles (results/memoire/2026-11-14_scenario_reel). Deux défauts tranchés A (15426) : le résumé genrait l'élève (« Il cherchait ») et passe à « l'utilisateur » ou le prénom, avec un contrôle qui retombe sur la ligne simple ; la date des vœux était redite dans la même réponse, une phrase l'empêche. Côté site, lots 1 et 2 livrés (Ma liste sur le compte, 1242 tests, 0 échec). Restent : lot 3 (réception), essai de bout en bout, mesure de fin (go de dépense à demander, vers 4,9 USD)."
+  },
+  {
     "date": "2026-11-14",
     "titre": "Mémoire de l'élève : santé contrôlée par un second appel (option A) et fiche « Comment je fonctionne » v2 validées",
     "statut": "acte",
