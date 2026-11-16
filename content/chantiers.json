@@ -1,5 +1,17 @@
 [
   {
+    "nom": "Une réponse qui ne se perd plus (11/2026)",
+    "statut": "en_cours",
+    "horizon": "conception d'ici le 18/11, test iPhone de Matteo en fin de semaine",
+    "resume": "16/11 : lancé sur go Matteo (15518) : « ultra fluide », l'élève doit pouvoir poser une question à Claire et naviguer sur la plateforme ou ailleurs. Aujourd'hui quitter la page pendant un tour perd la réponse (question marquée « sauvegardée, Réessayer ») alors que la question est décomptée (backlog du site, lot 1c). Cible : le tour continue côté serveur, la réponse est enregistrée et retrouvée au retour, ordi et iPhone. Ordre 2026-11-16-1105 à Claudette 1 : mesure de tous les cas à sec (0 USD), conception soumise à Matteo, lots site et moteur, test iPhone."
+  },
+  {
+    "nom": "Données : ce que Claire sait (11/2026)",
+    "statut": "propose",
+    "horizon": "vague 0 cette semaine si go ; vague 1 avant le catalogue Parcoursup 2027 (17/12)",
+    "resume": "16/11 : analyse Jarvis sur la base du 30/10 (33 677 fiches dont 14 898 BTS, 8 167 masters, 3 043 licences, 981 prépas) : Parcoursup et MonMaster ne donnent que les portes d'entrée (Dauphine : 163 formations sur le site, 8 en base) ; insertion ou poursuite sur 45 % des fiches (prépas, écoles de commerce, PASS, LAS à 0 %) ; métiers reliés au diplôme, jamais à la formation ; poursuites d'une formation à l'autre seulement à Dauphine. Plan proposé en vagues : 0 carte complète (sources ouvertes vs base, banc étudiant du supérieur), 1 catalogue 2027 et import annuel, 2 cursus universitaires complets et poursuites, 3 grandes écoles et privés reconnus, 4 métiers et insertion par formation. Questions à Matteo : public du 18/01, écoles privées, reconversion."
+  },
+  {
     "nom": "Mémoire de l'élève : un agent personnel d'orientation (11/2026)",
     "statut": "en_cours",
     "horizon": "en prod avant le 17/12/2026, avant le catalogue 2027",
