@@ -7,9 +7,9 @@
   },
   {
     "nom": "Données : ce que Claire sait (11/2026)",
-    "statut": "propose",
-    "horizon": "vague 0 cette semaine si go ; vague 1 avant le catalogue Parcoursup 2027 (17/12)",
-    "resume": "16/11 : analyse Jarvis sur la base du 30/10 (33 677 fiches dont 14 898 BTS, 8 167 masters, 3 043 licences, 981 prépas) : Parcoursup et MonMaster ne donnent que les portes d'entrée (Dauphine : 163 formations sur le site, 8 en base) ; insertion ou poursuite sur 45 % des fiches (prépas, écoles de commerce, PASS, LAS à 0 %) ; métiers reliés au diplôme, jamais à la formation ; poursuites d'une formation à l'autre seulement à Dauphine. Plan proposé en vagues : 0 carte complète (sources ouvertes vs base, banc étudiant du supérieur), 1 catalogue 2027 et import annuel, 2 cursus universitaires complets et poursuites, 3 grandes écoles et privés reconnus, 4 métiers et insertion par formation. Questions à Matteo : public du 18/01, écoles privées, reconversion."
+    "statut": "en_cours",
+    "horizon": "page de revue le 21/11, arbitrage de Matteo le week-end ; vague 1 avant le catalogue Parcoursup 2027 (17/12)",
+    "resume": "16/11 11h35 : vague 0 lancée (ordre 2026-11-16-1135, Claudette 2) : carte complète formations du supérieur (sources ouvertes) contre la base, par public, métiers dans les deux sens, banc de 30 questions à sec, règle de collecte des sites, plan chiffré des vagues. Décisions Matteo 15527 : viser tout le supérieur (date à trancher sur le plan chiffré), écoles privées seulement reconnues avec niveau affiché, reconversion après le lancement, métiers en axe à part entière. | 16/11 : analyse Jarvis sur la base du 30/10 (33 677 fiches dont 14 898 BTS, 8 167 masters, 3 043 licences, 981 prépas) : Parcoursup et MonMaster ne donnent que les portes d'entrée (Dauphine : 163 formations sur le site, 8 en base) ; insertion ou poursuite sur 45 % des fiches (prépas, écoles de commerce, PASS, LAS à 0 %) ; métiers reliés au diplôme, jamais à la formation ; poursuites d'une formation à l'autre seulement à Dauphine. Plan proposé en vagues : 0 carte complète (sources ouvertes vs base, banc étudiant du supérieur), 1 catalogue 2027 et import annuel, 2 cursus universitaires complets et poursuites, 3 grandes écoles et privés reconnus, 4 métiers et insertion par formation. Questions à Matteo : public du 18/01, écoles privées, reconversion."
   },
   {
     "nom": "Mémoire de l'élève : un agent personnel d'orientation (11/2026)",
