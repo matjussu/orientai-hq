@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-11-18",
+    "titre": "Relecture de l'affichage de toute la prod : moteur corrigé EN PROD",
+    "statut": "acte",
+    "qui": "Matteo (15656, 15675, 15720, go prod 15724), Jarvis, Claudette 1",
+    "pourquoi": "Première relecture indépendante de ce que Claire affiche sur les 34 895 fiches servies (30 familles, 8 relecteurs, témoin de l'instrument trouvé) : 20 mécanismes de défaut, 12 bloquants. Moteur corrigé et mis en prod le 18/11 à 11h06 (PR #341, src_v2 1764dbaf231a, base et consigne inchangées) : « alternance : non » remplacé par son critère (17 357 fiches), comparaison de prix sans « sans objet » (24 127), poursuites Onisep dans l'outil des suites (11 004), LAS distinguées des licences (388), recherche des communes en « œ », métiers. Contre-relecture puis contrôle ciblé : aucun chiffre modifié. Corrections de base en cours (sélectivité par défaut, prix « du cycle », certificats de spécialisation, chiffres 2025 masqués : repli sur les données ouvertes décidé par Matteo), servies avec le prochain train. Aucun bloquant au backlog."
+  },
+  {
+    "date": "2026-11-18",
+    "titre": "Écoles privées reconnues : cadrage de la couche 1 arrêté avec Matteo",
+    "statut": "acte",
+    "qui": "Matteo (15662 à 15724), Jarvis, Claudette 2",
+    "pourquoi": "Principe : répondre à la question de l'élève devant une école (ce que vaut le diplôme, le prix, par où on entre), pas « avoir les écoles privées ». Par couches : couche 1 = diplômes visés et à grade, écoles de commerce comprises (338 actions retenues sur 467 : 173 fiches Parcoursup à enrichir, 169 à créer) ; écoles d'ingénieurs avec le lot « après prépa » ; titres RNCP en couche 2. La reconnaissance se lit au RNCP et aux textes officiels, jamais à l'Onisep seul. Claire dit d'abord ce que l'élève peut faire avec le diplôme, le mot officiel sur demande, jamais « école reconnue par l'État ». Aucune alerte de fin de reconnaissance (date sur demande). Visé sans grade : phrase complète avec la validation des études. Emploi en trois parts qui font 100 % des diplômés, « tous campus confondus » quand le chiffre est celui de l'école. Places 2026 par porte d'entrée (document du ministère du 20/02/2026). Bachelors à valeur de licence montrés sous les licences dans un bloc séparé avec le prix (« donner toutes les informations, pas diriger »). Banc de 10 questions de lycéen avant et après, plafond 3,50 USD ; passage avant le 18/11 : 2 échecs, 7 partiels, 1 conforme."
+  },
+  {
     "date": "2026-11-15",
     "titre": "Mémoire de l'élève ALLUMÉE en prod, chaîne réelle verte",
     "statut": "acte",
