@@ -1,6 +1,14 @@
 {
- "genere_le": "2026-11-18T10:11:45Z",
+ "genere_le": "2026-11-20T20:53:01Z",
  "prs": [
+  {
+   "mergedAt": null,
+   "number": 342,
+   "state": "OPEN",
+   "title": "docs(prod): témoins du moteur de la relecture en prod (7ef728e7)",
+   "url": "https://github.com/matjussu/OrientAI/pull/342",
+   "repo": "OrientAI"
+  },
   {
    "mergedAt": null,
    "number": 326,
@@ -8,6 +16,30 @@
    "title": "docs(relecture): diagnostic du caviardage avec modèle, procédure de prod corrigée et jouée (déploiement 919ced9b)",
    "url": "https://github.com/matjussu/OrientAI/pull/326",
    "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-11-20T20:46:02Z",
+   "number": 343,
+   "state": "MERGED",
+   "title": "fix(base): relecture de la prod, PR B (base + moteur), base de contrôle 614aab176ff7",
+   "url": "https://github.com/matjussu/OrientAI/pull/343",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-11-20T20:46:00Z",
+   "number": 344,
+   "state": "MERGED",
+   "title": "feat(v3b): écoles privées (diplômes visés et à grade) et concours communs, couche 1, avec la PR B (#343)",
+   "url": "https://github.com/matjussu/OrientAI/pull/344",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-11-20T20:22:04Z",
+   "number": 191,
+   "state": "MERGED",
+   "title": "feat(ecoles): fiches d'école privée, plateforme « ecole » et section « L'école et son diplôme » (V3b, B536)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/191",
+   "repo": "OrientAI_Platform"
   },
   {
    "mergedAt": "2026-11-18T10:06:17Z",
@@ -338,14 +370,6 @@
    "repo": "OrientAI_Platform"
   },
   {
-   "mergedAt": "2026-11-10T08:06:27Z",
-   "number": 166,
-   "state": "MERGED",
-   "title": "Carte de l'offre à sa place au téléphone pour un lycéen (recette iPhone de Matteo)",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/166",
-   "repo": "OrientAI_Platform"
-  },
-  {
    "mergedAt": "2026-11-09T15:24:46Z",
    "number": 323,
    "state": "MERGED",
@@ -375,30 +399,6 @@
    "state": "MERGED",
    "title": "Fusion de main (L1, 91dbbfc) dans chantier/comptes, contrat aligné",
    "url": "https://github.com/matjussu/OrientAI/pull/320",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-11-05T10:23:38Z",
-   "number": 319,
-   "state": "MERGED",
-   "title": "feat(comptes): l'avis de fin de tour dit si le texte de la réponse est parti",
-   "url": "https://github.com/matjussu/OrientAI/pull/319",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-11-05T06:14:17Z",
-   "number": 318,
-   "state": "MERGED",
-   "title": "docs(comptes): contrat aligné sur le site",
-   "url": "https://github.com/matjussu/OrientAI/pull/318",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-11-05T05:04:21Z",
-   "number": 317,
-   "state": "MERGED",
-   "title": "docs(comptes): contrat aligné sur le site",
-   "url": "https://github.com/matjussu/OrientAI/pull/317",
    "repo": "OrientAI"
   }
  ]

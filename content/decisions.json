@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-11-20",
+    "titre": "Train V3b EN PROD : écoles privées (couche 1) et corrections de base de la relecture",
+    "statut": "acte",
+    "qui": "Matteo (phrase du 20/11, go A 15820, 15822, 15825), Jarvis, Claudette 2, Claudette 1",
+    "pourquoi": "Une seule base pour deux lots : les corrections de base de la relecture de la prod (PR #343, Claudette 1) et les écoles privées à diplôme visé ou à grade avec 8 fiches de concours (couche 1, Claudette 2). En prod le 20/11 à 21h47 : site d'abord (OrientAI_Platform #191, fusion 960cdac5), puis moteur et base (OrientAI #344, fusion f343ce3e, déploiement Railway 0688b624, src_v2 d496e341b0b5, base 6c6761484548 / 32ea3ed05ef4, 35 049 formations, corpus 1c66a8112920). Preuves : quatre reconstructions le 19/11 avec comparaison à la base de contrôle sans écart inexpliqué, trois relectures indépendantes de l'affichage (la dernière sans bloquant), banc de 10 questions avant et après (deux échecs levés, aucune régression, 0,51 USD), suite complète 6 628 tests verts sur la tête fusionnée, témoins de prod verts (3 tours réels, 0,22 USD). Non établi : rendu sur un vrai iPhone (recette demandée à Matteo), régression visuelle automatique du site non concluante. Décisions de Matteo prises en route : emploi en trois parts partout, aucune alerte de fin de reconnaissance, informer avant de protéger, texte « Je connais 35 000 formations ». Backlog du train classé par gravité (docs/catalogue/v3b/BACKLOG-train-v3b.md), en tête : Claire n'utilise pas encore les fiches d'école sur une question générale (B589) ; rien ne bloque selon Matteo (15812), à traiter dans les prochains lots. Retour arrière : variable ORIENTIA_BASE_C_PATH sur base_c_20261117_train1 et Redeploy de l'ancre 7ef728e7."
+  },
+  {
     "date": "2026-11-18",
     "titre": "Relecture de l'affichage de toute la prod : moteur corrigé EN PROD",
     "statut": "acte",
