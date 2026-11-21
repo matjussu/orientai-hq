@@ -1,6 +1,14 @@
 {
- "genere_le": "2026-11-20T20:53:01Z",
+ "genere_le": "2026-11-21T10:56:39Z",
  "prs": [
+  {
+   "mergedAt": null,
+   "number": 345,
+   "state": "OPEN",
+   "title": "docs(v3b): témoins de la mise en prod du 20/11 (déploiement 0688b624)",
+   "url": "https://github.com/matjussu/OrientAI/pull/345",
+   "repo": "OrientAI"
+  },
   {
    "mergedAt": null,
    "number": 342,
@@ -391,14 +399,6 @@
    "state": "MERGED",
    "title": "docs(comptes): contrat, rappels de dates",
    "url": "https://github.com/matjussu/OrientAI/pull/321",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-11-05T11:20:56Z",
-   "number": 320,
-   "state": "MERGED",
-   "title": "Fusion de main (L1, 91dbbfc) dans chantier/comptes, contrat aligné",
-   "url": "https://github.com/matjussu/OrientAI/pull/320",
    "repo": "OrientAI"
   }
  ]

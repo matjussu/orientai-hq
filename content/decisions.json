@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-11-21",
+    "titre": "Après le train V3b : correction de la fiche d'école sur le site, puis cadrage du lot suivant",
+    "statut": "acte",
+    "qui": "Matteo (15842), Jarvis, Claudette 2",
+    "pourquoi": "Recette de Matteo sur son iPhone le 20/11 au soir (fiche du bachelor de l'ESSEC) : le rendu est correct, quatre défauts relevés. Le premier est corrigé tout de suite (ordre 2026-11-21-1155, Claudette 2) : le bloc « Après la formation » affiche « Pas encore de chiffres d'insertion » sous une section d'école qui donne le devenir des 596 diplômés. Les trois autres (titre de la fiche, identifiant RNCP lu par l'élève, section en bloc dense) vont au backlog à partir de B592 et dans un lot « fiche d'école sur le site » à cadrer. Bilan du train envoyé à Matteo : banc avant/après 2 questions d'échec à conforme, 0 régression, 0,73 USD de tours payants. Rapport de prod : OrientAI #345 (brouillon). Décision en attente : cadrer d'abord le lot « après prépa » (Claudette 1) ou la fiche d'école (question 15844)."
+  },
+  {
     "date": "2026-11-20",
     "titre": "Train V3b EN PROD : écoles privées (couche 1) et corrections de base de la relecture",
     "statut": "acte",
