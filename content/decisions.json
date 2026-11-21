@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-21",
+    "titre": "Lot « après prépa » : périmètre A (prépas scientifiques et de commerce), et correction de la fiche d'école en ligne",
+    "statut": "acte",
+    "qui": "Matteo (15853), Jarvis, Claudette 1, Claudette 2",
+    "pourquoi": "Sur 977 fiches de prépa, Claire ne sait dire où l'on entre ensuite que pour 166 (MPSI, MP2I). Périmètre retenu par Matteo : les 321 fiches scientifiques restantes (PCSI, PTSI, TSI, BCPST, TB, TPC, par les statistiques SCEI) et les 318 fiches ECG et ECT (par les places 2026 déjà en base : BCE 4 880 places sur 18 programmes, Ecricome 1 970 sur 5). Littéraires, D1, D2 et entrée en école d'ingénieurs après un bac+2 : lots suivants. Conception de Claudette 1 validée par Jarvis (branche docs/apres-prepa-lot-a 91dcba16) : aucune reconstruction de base, mise en prod par le code seul, statistiques 2026 pour les 9 filières, jamais de somme de places entre concours. L'autorisation SCEI est suivie par Ella et ne conditionne pas le lot (Matteo 15853). Le même jour : correction de la fiche d'école en ligne à 12h36 (OrientAI_Platform #192, fusion 1ccd3a2d), 186 fiches d'école n'affichent plus « Pas encore de chiffres d'insertion » sous le devenir de leurs diplômés."
+  },
+  {
+    "date": "2026-11-21",
     "titre": "Après le train V3b : correction de la fiche d'école sur le site, puis cadrage du lot suivant",
     "statut": "acte",
     "qui": "Matteo (15842), Jarvis, Claudette 2",

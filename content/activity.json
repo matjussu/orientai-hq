@@ -1,6 +1,14 @@
 {
- "genere_le": "2026-11-21T10:56:39Z",
+ "genere_le": "2026-11-21T11:45:21Z",
  "prs": [
+  {
+   "mergedAt": null,
+   "number": 346,
+   "state": "OPEN",
+   "title": "docs(backlog): recette de la fiche d'école du 20/11, B592 à B596, B590 complété",
+   "url": "https://github.com/matjussu/OrientAI/pull/346",
+   "repo": "OrientAI"
+  },
   {
    "mergedAt": null,
    "number": 345,
@@ -24,6 +32,14 @@
    "title": "docs(relecture): diagnostic du caviardage avec modèle, procédure de prod corrigée et jouée (déploiement 919ced9b)",
    "url": "https://github.com/matjussu/OrientAI/pull/326",
    "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-11-21T11:35:55Z",
+   "number": 192,
+   "state": "MERGED",
+   "title": "fix(fiche): plus de « Pas encore de chiffres d'insertion » sous le devenir d'une école (B592)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/192",
+   "repo": "OrientAI_Platform"
   },
   {
    "mergedAt": "2026-11-20T20:46:02Z",
@@ -370,14 +386,6 @@
    "repo": "OrientAI_Platform"
   },
   {
-   "mergedAt": "2026-11-10T14:16:11Z",
-   "number": 167,
-   "state": "MERGED",
-   "title": "ci: CI du site allégée (e2e hors main et hors brouillons, annulation par PR, markdown de docs ignoré)",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/167",
-   "repo": "OrientAI_Platform"
-  },
-  {
    "mergedAt": "2026-11-09T15:24:46Z",
    "number": 323,
    "state": "MERGED",
@@ -391,14 +399,6 @@
    "state": "MERGED",
    "title": "feat(api): GET /v2/recherche pour la console d'administration, SQL seul",
    "url": "https://github.com/matjussu/OrientAI/pull/322",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-11-05T13:25:58Z",
-   "number": 321,
-   "state": "MERGED",
-   "title": "docs(comptes): contrat, rappels de dates",
-   "url": "https://github.com/matjussu/OrientAI/pull/321",
    "repo": "OrientAI"
   }
  ]
