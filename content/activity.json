@@ -1,38 +1,6 @@
 {
- "genere_le": "2026-11-22T16:10:15Z",
+ "genere_le": "2026-11-22T16:39:16Z",
  "prs": [
-  {
-   "mergedAt": null,
-   "number": 349,
-   "state": "OPEN",
-   "title": "docs(apres-prepa): témoins de prod du lot A et enquête du rouge B/L (B654, B655)",
-   "url": "https://github.com/matjussu/OrientAI/pull/349",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": null,
-   "number": 346,
-   "state": "OPEN",
-   "title": "docs(backlog): recette de la fiche d'école du 20/11, B592 à B597, B590 complété",
-   "url": "https://github.com/matjussu/OrientAI/pull/346",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": null,
-   "number": 345,
-   "state": "OPEN",
-   "title": "docs(v3b): témoins de la mise en prod du 20/11 (déploiement 0688b624)",
-   "url": "https://github.com/matjussu/OrientAI/pull/345",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": null,
-   "number": 342,
-   "state": "OPEN",
-   "title": "docs(prod): témoins du moteur de la relecture en prod (7ef728e7)",
-   "url": "https://github.com/matjussu/OrientAI/pull/342",
-   "repo": "OrientAI"
-  },
   {
    "mergedAt": null,
    "number": 326,
@@ -42,12 +10,44 @@
    "repo": "OrientAI"
   },
   {
-   "mergedAt": null,
+   "mergedAt": "2026-11-22T16:37:50Z",
    "number": 193,
-   "state": "OPEN",
+   "state": "MERGED",
    "title": "test(fiche): témoin de prod de B592 sur clairiere.eu, captures",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/193",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-11-22T16:36:13Z",
+   "number": 349,
+   "state": "MERGED",
+   "title": "docs(apres-prepa): témoins de prod du lot A et enquête du rouge B/L (B654, B655)",
+   "url": "https://github.com/matjussu/OrientAI/pull/349",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-11-22T16:35:08Z",
+   "number": 342,
+   "state": "MERGED",
+   "title": "docs(prod): témoins du moteur de la relecture en prod (7ef728e7)",
+   "url": "https://github.com/matjussu/OrientAI/pull/342",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-11-22T16:31:17Z",
+   "number": 345,
+   "state": "MERGED",
+   "title": "docs(v3b): témoins de la mise en prod du 20/11 (déploiement 0688b624)",
+   "url": "https://github.com/matjussu/OrientAI/pull/345",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-11-22T16:30:13Z",
+   "number": 346,
+   "state": "MERGED",
+   "title": "docs(backlog): recette de la fiche d'école du 20/11, B592 à B597, B590 complété",
+   "url": "https://github.com/matjussu/OrientAI/pull/346",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-11-22T16:06:10Z",
