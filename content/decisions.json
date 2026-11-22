@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-21",
+    "titre": "Fiche d'école sur le site : variante B « chiffres d'abord », sans reconstruction de base",
+    "statut": "acte",
+    "qui": "Matteo (15887, 15892), Jarvis, Claudette 2",
+    "pourquoi": "Matteo a choisi sur captures la variante B : titre « type de diplôme, école », bandeau de quatre chiffres (niveau, prix par an, places, devenir), une section par sujet, identifiant RNCP seulement dans les sources. Seuil tranché par Matteo : au-dessus de 50 % de diplômés en situation non détaillée, le devenir n'est pas mis en avant (20 fiches). Arbitrages de Jarvis : pas de reconstruction de base pour trois champs d'affichage (fichier de référence livré avec le code, champs à rentrer en base au train du 17/12) ; repli du titre « Diplôme d'école visé par l'État » pour les 162 fiches sans type lisible ; la tuile des places ne somme jamais deux portes et nomme la voie (« après une prépa ») ; la part non détaillée reste dans la tuile dès 10 %. Trois tours de relecture indépendante (5 bloquants au premier, 1 au deuxième, 0 au troisième). Mise en prod après celle du lot « après prépa », sur go de Matteo."
+  },
+  {
+    "date": "2026-11-21",
     "titre": "Lot « après prépa » : périmètre A (prépas scientifiques et de commerce), et correction de la fiche d'école en ligne",
     "statut": "acte",
     "qui": "Matteo (15853), Jarvis, Claudette 1, Claudette 2",

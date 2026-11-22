@@ -1,11 +1,27 @@
 {
- "genere_le": "2026-11-21T11:45:21Z",
+ "genere_le": "2026-11-22T00:30:53Z",
  "prs": [
+  {
+   "mergedAt": null,
+   "number": 348,
+   "state": "OPEN",
+   "title": "feat(fiches): bloc ecole de /v2/fiches, fiche d'école variante B (ordre 2026-11-21-1625)",
+   "url": "https://github.com/matjussu/OrientAI/pull/348",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": null,
+   "number": 347,
+   "state": "OPEN",
+   "title": "Lot A après prépa : voies scientifiques par SCEI 2026 et prépas de commerce vers les places 2026 (brouillon)",
+   "url": "https://github.com/matjussu/OrientAI/pull/347",
+   "repo": "OrientAI"
+  },
   {
    "mergedAt": null,
    "number": 346,
    "state": "OPEN",
-   "title": "docs(backlog): recette de la fiche d'école du 20/11, B592 à B596, B590 complété",
+   "title": "docs(backlog): recette de la fiche d'école du 20/11, B592 à B597, B590 complété",
    "url": "https://github.com/matjussu/OrientAI/pull/346",
    "repo": "OrientAI"
   },
@@ -32,6 +48,22 @@
    "title": "docs(relecture): diagnostic du caviardage avec modèle, procédure de prod corrigée et jouée (déploiement 919ced9b)",
    "url": "https://github.com/matjussu/OrientAI/pull/326",
    "repo": "OrientAI"
+  },
+  {
+   "mergedAt": null,
+   "number": 194,
+   "state": "OPEN",
+   "title": "feat(fiche): fiche d'école en variante B, chiffres d'abord (ordre 2026-11-21-1625)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/194",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": null,
+   "number": 193,
+   "state": "OPEN",
+   "title": "test(fiche): témoin de prod de B592 sur clairiere.eu, captures",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/193",
+   "repo": "OrientAI_Platform"
   },
   {
    "mergedAt": "2026-11-21T11:35:55Z",
@@ -368,38 +400,6 @@
    "title": "feat(accueil): frise « Vos dates » au dessin Échelle (ordre 2026-11-10-2210)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/170",
    "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-11-10T17:02:41Z",
-   "number": 169,
-   "state": "MERGED",
-   "title": "docs(backlog): aperçus de liens et logo Apple Pay",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/169",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-11-10T15:55:18Z",
-   "number": 168,
-   "state": "MERGED",
-   "title": "feat(apercus): balises Open Graph et image d'aperçu des liens partagés",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/168",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-11-09T15:24:46Z",
-   "number": 323,
-   "state": "MERGED",
-   "title": "fix(api): fiches et signalements comptés par élève (B368)",
-   "url": "https://github.com/matjussu/OrientAI/pull/323",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-11-08T13:35:59Z",
-   "number": 322,
-   "state": "MERGED",
-   "title": "feat(api): GET /v2/recherche pour la console d'administration, SQL seul",
-   "url": "https://github.com/matjussu/OrientAI/pull/322",
-   "repo": "OrientAI"
   }
  ]
 }
