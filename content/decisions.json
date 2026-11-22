@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-11-22",
+    "titre": "Lot « après prépa » EN PROD (prépas scientifiques et de commerce)",
+    "statut": "acte",
+    "qui": "Matteo (phrase du 22/11, 15919), Jarvis, Claudette 1",
+    "pourquoi": "En prod le 22/11 à 14h36 par le code seul (OrientAI #347, fusion c5ddba51, déploiement Railway bc1b1774, src_v2 48e853905c25, base 6c6761484548 et consigne inchangées). Claire dit où l'on entre et avec combien de places pour 639 fiches de prépa de plus (PCSI, PTSI, TSI, TPC, BCPST, TB par les statistiques SCEI 2026 ; ECG et ECT par les places 2026 de la BCE et d'Ecricome), et une phrase ambiguë servie sur 165 fiches est corrigée. Preuves : deux relectures indépendantes et un contrôle (429 lignes et 287 totaux sans écart), suite complète 6 695 verts, banc de 12 questions puis rejeu (0,60 USD). Témoins de prod : PCSI et ECG verts ; le témoin hors périmètre (hypokhâgne B/L) rouge, sur un critère qui ne distinguait pas l'avant de l'après : les chiffres donnés (4 880 places à la BCE) viennent de la base du 20/11 et l'ancien moteur les rendait déjà. Décision de Matteo : garder. Le défaut réel que ce témoin montre (places des prépas de commerce données à un élève de B/L, sans source dans le tour) est au backlog en gravité élevée (B654), enquête en cours."
+  },
+  {
     "date": "2026-11-21",
     "titre": "Fiche d'école sur le site : variante B « chiffres d'abord », sans reconstruction de base",
     "statut": "acte",

@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-11-22T00:30:53Z",
+ "genere_le": "2026-11-22T13:46:23Z",
  "prs": [
   {
    "mergedAt": null,
@@ -7,14 +7,6 @@
    "state": "OPEN",
    "title": "feat(fiches): bloc ecole de /v2/fiches, fiche d'école variante B (ordre 2026-11-21-1625)",
    "url": "https://github.com/matjussu/OrientAI/pull/348",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": null,
-   "number": 347,
-   "state": "OPEN",
-   "title": "Lot A après prépa : voies scientifiques par SCEI 2026 et prépas de commerce vers les places 2026 (brouillon)",
-   "url": "https://github.com/matjussu/OrientAI/pull/347",
    "repo": "OrientAI"
   },
   {
@@ -64,6 +56,14 @@
    "title": "test(fiche): témoin de prod de B592 sur clairiere.eu, captures",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/193",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-11-22T13:36:28Z",
+   "number": 347,
+   "state": "MERGED",
+   "title": "Lot A après prépa : voies scientifiques par SCEI 2026 et prépas de commerce vers les places 2026 (brouillon)",
+   "url": "https://github.com/matjussu/OrientAI/pull/347",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-11-21T11:35:55Z",
