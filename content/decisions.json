@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-22",
+    "titre": "Fiche d'école variante B EN LIGNE (site et moteur)",
+    "statut": "acte",
+    "qui": "Matteo (rendu accepté 15914, phrase du 22/11 17h03), Jarvis, Claudette 2",
+    "pourquoi": "En ligne le 22/11 à 17h07 : site d'abord (OrientAI_Platform #194, fusion 023360c6, Vercel dpl_DDzx2hSr3DM9wPJqPW56zbkHyKHk), puis moteur (OrientAI #348, fusion aab8f6b2, Railway d8f208f8). Les 379 fiches d'école affichent un titre « type de diplôme, école », un bandeau de quatre chiffres (niveau et entrée, prix par an, places de la porte d'entrée, devenir avec la part non détaillée) et une section par sujet. Aucune base, aucune variable, aucune consigne ; l'empreinte du moteur mesuré (48e853905c25) ne change pas, Claire répond comme avant. Preuves : trois tours de relecture indépendante, suite complète du moteur 6 744 verts sur la branche fusionnée avec le lot « après prépa », suite du site 1 446 verts, témoins de prod prouvés discriminants (12 sur 12 côté moteur, 6 sur 6 côté site), sans tour payant. Restent au backlog pour un prochain run, à la demande de Matteo (15916) : titre de repli sur 162 fiches (B635), 107 fiches sans nombre de places en tête (B666), écart de prix entre le site et Claire (B644). Alerte hors lot : le contrôle automatique de la prod sur GitHub ne tourne plus depuis le 11/11 (facturation), à régler par Matteo."
+  },
+  {
+    "date": "2026-11-22",
     "titre": "Lot « après prépa » EN PROD (prépas scientifiques et de commerce)",
     "statut": "acte",
     "qui": "Matteo (phrase du 22/11, 15919), Jarvis, Claudette 1",
