@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-11-24T08:33:37Z",
+ "genere_le": "2026-11-24T11:13:01Z",
  "prs": [
   {
    "mergedAt": null,
@@ -7,22 +7,6 @@
    "state": "OPEN",
    "title": "fix(ecoles): fiches justes, concours avec portée et valeurs, délivrance, même diplôme, prix des écoles privées (B654, B589, B570 à B572)",
    "url": "https://github.com/matjussu/OrientAI/pull/352",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": null,
-   "number": 351,
-   "state": "OPEN",
-   "title": "feat(cerveau): Mistral principal, Scaleway en secours appel par appel (ORIENTIA_CERVEAU_SECOURS)",
-   "url": "https://github.com/matjussu/OrientAI/pull/351",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": null,
-   "number": 350,
-   "state": "OPEN",
-   "title": "fix(cerveau): basculer chez Mistral sur 402, 404 et 410 de Scaleway",
-   "url": "https://github.com/matjussu/OrientAI/pull/350",
    "repo": "OrientAI"
   },
   {
@@ -40,6 +24,22 @@
    "title": "fix(legal): Mistral rédige les réponses de Claire, Scaleway en secours",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/195",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-11-24T11:03:13Z",
+   "number": 351,
+   "state": "MERGED",
+   "title": "feat(cerveau): Mistral principal, Scaleway en secours appel par appel (ORIENTIA_CERVEAU_SECOURS)",
+   "url": "https://github.com/matjussu/OrientAI/pull/351",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-11-24T11:02:45Z",
+   "number": 350,
+   "state": "MERGED",
+   "title": "fix(cerveau): basculer chez Mistral sur 402, 404 et 410 de Scaleway",
+   "url": "https://github.com/matjussu/OrientAI/pull/350",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-11-22T16:37:50Z",
