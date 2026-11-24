@@ -1,6 +1,14 @@
 {
- "genere_le": "2026-11-24T11:13:01Z",
+ "genere_le": "2026-11-24T11:59:03Z",
  "prs": [
+  {
+   "mergedAt": null,
+   "number": 353,
+   "state": "OPEN",
+   "title": "docs(prod-cerveau): Mistral principal en prod le 24/11, témoins, surveillance ouverte",
+   "url": "https://github.com/matjussu/OrientAI/pull/353",
+   "repo": "OrientAI"
+  },
   {
    "mergedAt": null,
    "number": 352,
@@ -18,9 +26,9 @@
    "repo": "OrientAI_Platform"
   },
   {
-   "mergedAt": null,
+   "mergedAt": "2026-11-24T11:13:34Z",
    "number": 195,
-   "state": "OPEN",
+   "state": "MERGED",
    "title": "fix(legal): Mistral rédige les réponses de Claire, Scaleway en secours",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/195",
    "repo": "OrientAI_Platform"
@@ -279,14 +287,6 @@
    "state": "MERGED",
    "title": "fix(tests): garde disque B392, copies de la base effacées même en échec, refus sous 10 Go",
    "url": "https://github.com/matjussu/OrientAI/pull/329",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-11-13T12:56:41Z",
-   "number": 328,
-   "state": "MERGED",
-   "title": "fix(relecture): la réponse et les étapes suivent l'élève ; communes et liens publics gardés (relecture réelle du 13/11)",
-   "url": "https://github.com/matjussu/OrientAI/pull/328",
    "repo": "OrientAI"
   },
   {

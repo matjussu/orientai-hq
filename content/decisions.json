@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-24",
+    "titre": "Mistral gardé comme cerveau principal après les 4 témoins",
+    "statut": "acte",
+    "qui": "Matteo (15986), sur la reco de Jarvis (15981, 15984)",
+    "pourquoi": "Témoins : 199,7 s (Mistral lent à midi), 71 s, 6,6 s, puis 132,6 s (GLM a raisonné 23 000 jetons à vitesse normale). Le seuil de 120 s par tour posé par Jarvis était mal calibré (p90 Scaleway en prod : 130 s). Prix réel à faible trafic : environ 0,074 USD par question chez Mistral (cache froid, durée de vie de quelques minutes) contre 0,106 chez Scaleway, soit environ 30 % de moins et non 2,5 fois. Jugé sur les seuils d'une semaine (B688) avec le suivi du coût réel."
+  },
+  {
+    "date": "2026-11-24",
     "titre": "Confidentialité changée le jour même de l'inversion, sans annonce préalable ; banc ciblé du lot fiches justes autorisé (1,20 USD)",
     "statut": "acte",
     "qui": "Matteo (15969), sur les recos de Jarvis (15965, 15968)",
