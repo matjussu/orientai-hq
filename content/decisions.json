@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-24",
+    "titre": "Lot fiches justes en prod (site #196, moteur #352)",
+    "statut": "acte",
+    "qui": "Matteo (phrase du 24/11 au soir, 15997), Jarvis, Claudette 1",
+    "pourquoi": "Suite complète verte sur la tête finale, banc ciblé conforme sur B654 et B571 (rejeu), témoins gratuits verts en prod ; aucun tour payant supplémentaire (même code et même cerveau que le rejeu)."
+  },
+  {
+    "date": "2026-11-24",
     "titre": "Mistral gardé comme cerveau principal après les 4 témoins",
     "statut": "acte",
     "qui": "Matteo (15986), sur la reco de Jarvis (15981, 15984)",

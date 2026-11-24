@@ -1,29 +1,29 @@
 {
- "genere_le": "2026-11-24T11:59:03Z",
+ "genere_le": "2026-11-24T16:52:27Z",
  "prs": [
   {
-   "mergedAt": null,
-   "number": 353,
-   "state": "OPEN",
-   "title": "docs(prod-cerveau): Mistral principal en prod le 24/11, témoins, surveillance ouverte",
-   "url": "https://github.com/matjussu/OrientAI/pull/353",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": null,
+   "mergedAt": "2026-11-24T16:47:18Z",
    "number": 352,
-   "state": "OPEN",
+   "state": "MERGED",
    "title": "fix(ecoles): fiches justes, concours avec portée et valeurs, délivrance, même diplôme, prix des écoles privées (B654, B589, B570 à B572)",
    "url": "https://github.com/matjussu/OrientAI/pull/352",
    "repo": "OrientAI"
   },
   {
-   "mergedAt": null,
+   "mergedAt": "2026-11-24T16:45:11Z",
    "number": 196,
-   "state": "OPEN",
+   "state": "MERGED",
    "title": "feat(fiche): diplôme délivré par une autre école, ligne « Lieu de la formation » (B571, affichage v4)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/196",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-11-24T12:00:05Z",
+   "number": 353,
+   "state": "MERGED",
+   "title": "docs(prod-cerveau): Mistral principal en prod le 24/11, témoins, surveillance ouverte",
+   "url": "https://github.com/matjussu/OrientAI/pull/353",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-11-24T11:13:34Z",
