@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-24",
+    "titre": "Soirée du 24/11 : B589 option A en prod, B685 demain matin, ménage du disque",
+    "statut": "acte",
+    "qui": "Matteo (16006, 16015, 16018, 16023), sur les recos de Jarvis",
+    "pourquoi": "Matteo veut finir B589, faire B685 et un ménage du disque le soir même. Ménage : 28 worktrees retirés, +4,5 Go sur C:. B589 : la relecture indépendante a montré que le bloc par mots-clés sous chercher_connaissance donnait des faux résultats (masters HEC, école de cinéma sur une question de bachelor) ; seule la part réservée de chercher_formations est livrée (option A). B685 : deux relectures ont trouvé une bascule à tort sur pause et une brèche en rafales, corrigées ; prod le 25/11 au matin après une suite combinée avec B589."
+  },
+  {
+    "date": "2026-11-24",
     "titre": "Lot fiches justes en prod (site #196, moteur #352)",
     "statut": "acte",
     "qui": "Matteo (phrase du 24/11 au soir, 15997), Jarvis, Claudette 1",

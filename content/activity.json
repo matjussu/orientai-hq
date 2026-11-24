@@ -1,6 +1,38 @@
 {
- "genere_le": "2026-11-24T16:52:27Z",
+ "genere_le": "2026-11-24T23:02:59Z",
  "prs": [
+  {
+   "mergedAt": null,
+   "number": 357,
+   "state": "OPEN",
+   "title": "docs(b589): rapport de prod du 25/11, témoins verts",
+   "url": "https://github.com/matjussu/OrientAI/pull/357",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": null,
+   "number": 356,
+   "state": "OPEN",
+   "title": "fix(cerveau): B685, un Mistral principal muet ou lent bascule chez Scaleway",
+   "url": "https://github.com/matjussu/OrientAI/pull/356",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-11-24T22:58:34Z",
+   "number": 355,
+   "state": "MERGED",
+   "title": "feat(b589): part réservée aux fiches d'école sous une recherche tronquée",
+   "url": "https://github.com/matjussu/OrientAI/pull/355",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-11-24T16:53:59Z",
+   "number": 354,
+   "state": "MERGED",
+   "title": "docs(fiches-justes): rapport de prod du 24/11 et backlog",
+   "url": "https://github.com/matjussu/OrientAI/pull/354",
+   "repo": "OrientAI"
+  },
   {
    "mergedAt": "2026-11-24T16:47:18Z",
    "number": 352,
@@ -250,44 +282,12 @@
    "repo": "OrientAI_Platform"
   },
   {
-   "mergedAt": "2026-11-15T15:09:30Z",
-   "number": 332,
-   "state": "MERGED",
-   "title": "docs(memoire): témoins de la mise en prod de la v2w en off (491e578e), B416 et B417",
-   "url": "https://github.com/matjussu/OrientAI/pull/332",
-   "repo": "OrientAI"
-  },
-  {
    "mergedAt": "2026-11-15T15:01:53Z",
    "number": 186,
    "state": "MERGED",
    "title": "Mémoire de l'élève (intégration, brouillon)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/186",
    "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-11-15T14:51:24Z",
-   "number": 330,
-   "state": "MERGED",
-   "title": "feat(memoire): mémoire de l'élève, côté moteur (v2w, lots M0 à M6)",
-   "url": "https://github.com/matjussu/OrientAI/pull/330",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-11-15T12:18:48Z",
-   "number": 331,
-   "state": "MERGED",
-   "title": "fix(v2): B415, le secours « fiches » dit la population du taux d'emploi par la phrase validée (11372)",
-   "url": "https://github.com/matjussu/OrientAI/pull/331",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-11-13T13:29:09Z",
-   "number": 329,
-   "state": "MERGED",
-   "title": "fix(tests): garde disque B392, copies de la base effacées même en échec, refus sous 10 Go",
-   "url": "https://github.com/matjussu/OrientAI/pull/329",
-   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-11-12T22:31:01Z",
