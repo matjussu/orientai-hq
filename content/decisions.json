@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-24",
+    "titre": "Fournisseur inversé : GLM chez Mistral par défaut, Scaleway en secours (sans banc)",
+    "statut": "acte",
+    "qui": "Matteo (15950, 15952), sur l'avis de Jarvis (15951)",
+    "pourquoi": "Coût établi sans banc sur 161 tours v2w : 0,106 USD par question chez Scaleway (facture d'octobre, cache non remisé) contre 0,042 chez Mistral (grille, cache remisé). Banc annulé. Réserves : vitesse (Mistral plus lent au banc du 20/10, 48,7 s contre 27,2 s), donc surveillance d'une semaine avec un seuil de rebascule ; page Confidentialité changée le même jour ; mode sans conservation demandé à Mistral par Matteo, en attente ; prix confirmé par la première facture. Geste : variable ORIENTIA_CERVEAU posée avec --skip-deploys, puis Redeploy par Matteo. Facture Scaleway d'octobre payée (Matteo)."
+  },
+  {
+    "date": "2026-11-24",
     "titre": "Run du 24/11 : qualité et préparation du lancement en parallèle (plan C)",
     "statut": "acte",
     "qui": "Matteo (15942), sur le recul et la reco de Jarvis (15940, 15941)",

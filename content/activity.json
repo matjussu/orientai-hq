@@ -1,6 +1,14 @@
 {
- "genere_le": "2026-11-24T07:22:27Z",
+ "genere_le": "2026-11-24T07:37:16Z",
  "prs": [
+  {
+   "mergedAt": null,
+   "number": 350,
+   "state": "OPEN",
+   "title": "fix(cerveau): basculer chez Mistral sur 402, 404 et 410 de Scaleway",
+   "url": "https://github.com/matjussu/OrientAI/pull/350",
+   "repo": "OrientAI"
+  },
   {
    "mergedAt": null,
    "number": 326,
@@ -312,14 +320,6 @@
    "title": "Case « Aider à améliorer Claire » : libellé seul et « En savoir plus » vers la politique (décision de Matteo 15229)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/179",
    "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-11-12T15:18:49Z",
-   "number": 325,
-   "state": "MERGED",
-   "title": "fix(tests): l'état du budget des tests hors du dépôt (B386)",
-   "url": "https://github.com/matjussu/OrientAI/pull/325",
-   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-11-12T14:33:56Z",
