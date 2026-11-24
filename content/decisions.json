@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-11-24",
+    "titre": "Confidentialité changée le jour même de l'inversion, sans annonce préalable ; banc ciblé du lot fiches justes autorisé (1,20 USD)",
+    "statut": "acte",
+    "qui": "Matteo (15969), sur les recos de Jarvis (15965, 15968)",
+    "pourquoi": "La section 10 de la page promet de prévenir avant un changement important ; Matteo tranche A : aucun utilisateur, mêmes fournisseurs déjà listés. Lot fiches justes (#352, #196) relu par trois relecteurs indépendants : 2 bloquants corrigés (portée de prépa recopiée sur Ecricome Tremplin ; 80 fiches qui affichaient le prix d'une autre formation du même lieu, déjà en prod), contre-relecture verte."
+  },
+  {
+    "date": "2026-11-24",
     "titre": "Fournisseur inversé : GLM chez Mistral par défaut, Scaleway en secours (sans banc)",
     "statut": "acte",
     "qui": "Matteo (15950, 15952), sur l'avis de Jarvis (15951)",
