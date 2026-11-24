@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-11-24",
+    "titre": "Run du 24/11 : qualité et préparation du lancement en parallèle (plan C)",
+    "statut": "acte",
+    "qui": "Matteo (15942), sur le recul et la reco de Jarvis (15940, 15941)",
+    "pourquoi": "À 55 jours du lancement du 18/01, trois inconnues n'avaient pas bougé : aucun vrai lycéen n'a utilisé Claire (séance prévue le 07/10), fournisseur non tranché (prod Scaleway environ 0,113 USD par question au plein tarif, mesure du 26/10 ; Large 4 candidat depuis le 03/11, banc de 191 tours jamais lancé), CI GitHub à l'arrêt depuis le 09/11. Plan C : Claudette 1, lot « fiches justes » (B654, B570, B571, B572 puis B589), mesure à 0 USD d'abord ; Claudette 2, banc fournisseur Large 4 contre la prod, devis avant toute dépense ; Matteo et Ella, une séance avec 5 à 10 vrais lycéens avant mi-décembre, protocole préparé par Jarvis ; Matteo, facturation GitHub. Ordres 2026-11-24-0720-claudette-fiches-justes et 2026-11-24-0720-claudette-banc-fournisseur."
+  },
+  {
     "date": "2026-11-22",
     "titre": "Fiche d'école variante B EN LIGNE (site et moteur)",
     "statut": "acte",
