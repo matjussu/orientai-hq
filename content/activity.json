@@ -1,20 +1,28 @@
 {
- "genere_le": "2026-11-24T23:02:59Z",
+ "genere_le": "2026-11-25T07:41:41Z",
  "prs": [
   {
    "mergedAt": null,
-   "number": 357,
+   "number": 358,
    "state": "OPEN",
-   "title": "docs(b589): rapport de prod du 25/11, témoins verts",
-   "url": "https://github.com/matjussu/OrientAI/pull/357",
+   "title": "docs(prod-cerveau): B685 en prod le 25/11, témoins verts",
+   "url": "https://github.com/matjussu/OrientAI/pull/358",
    "repo": "OrientAI"
   },
   {
-   "mergedAt": null,
+   "mergedAt": "2026-11-25T07:36:40Z",
    "number": 356,
-   "state": "OPEN",
+   "state": "MERGED",
    "title": "fix(cerveau): B685, un Mistral principal muet ou lent bascule chez Scaleway",
    "url": "https://github.com/matjussu/OrientAI/pull/356",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-11-24T23:03:34Z",
+   "number": 357,
+   "state": "MERGED",
+   "title": "docs(b589): rapport de prod du 25/11, témoins verts",
+   "url": "https://github.com/matjussu/OrientAI/pull/357",
    "repo": "OrientAI"
   },
   {
@@ -263,14 +271,6 @@
    "state": "MERGED",
    "title": "docs(couverture): B418 validé (15506), B419 clos sans objet",
    "url": "https://github.com/matjussu/OrientAI/pull/334",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-11-15T19:05:52Z",
-   "number": 333,
-   "state": "MERGED",
-   "title": "docs(memoire): allumage de la mémoire côté moteur (897839e5), témoins, B418 et B419",
-   "url": "https://github.com/matjussu/OrientAI/pull/333",
    "repo": "OrientAI"
   },
   {

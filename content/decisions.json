@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-11-25",
+    "titre": "B685 en prod : bascule sur Mistral lent ou muet ; run du 24-25/11 clos",
+    "statut": "acte",
+    "qui": "Matteo (phrase du 25/11 à 08h21, puis « Fusionner » sur la CI aveugle), Claudette 2, Jarvis",
+    "pourquoi": "Suite complète verte sur la combinaison B589 + B685 (64554de8), éclaireur vert (0,066 USD), deux relectures indépendantes (bascule à tort sur une pause, brèche des rafales) corrigées. Run clos : 4 graves du plan C, fournisseur Mistral, B589, B685, ménage du disque, protocole lycéens."
+  },
+  {
     "date": "2026-11-24",
     "titre": "Soirée du 24/11 : B589 option A en prod, B685 demain matin, ménage du disque",
     "statut": "acte",
