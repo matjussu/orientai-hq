@@ -1,10 +1,26 @@
 {
- "genere_le": "2026-11-25T07:41:41Z",
+ "genere_le": "2026-11-25T08:23:19Z",
  "prs": [
   {
-   "mergedAt": null,
+   "mergedAt": "2026-11-25T08:22:41Z",
+   "number": 360,
+   "state": "MERGED",
+   "title": "docs(backlog): état réel de B570 à B572, B720 ajouté",
+   "url": "https://github.com/matjussu/OrientAI/pull/360",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-11-25T08:21:03Z",
+   "number": 359,
+   "state": "MERGED",
+   "title": "docs(backlog): B685, B688 et B683 à l'état réel du 25/11",
+   "url": "https://github.com/matjussu/OrientAI/pull/359",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-11-25T07:41:49Z",
    "number": 358,
-   "state": "OPEN",
+   "state": "MERGED",
    "title": "docs(prod-cerveau): B685 en prod le 25/11, témoins verts",
    "url": "https://github.com/matjussu/OrientAI/pull/358",
    "repo": "OrientAI"
@@ -255,22 +271,6 @@
    "state": "MERGED",
    "title": "chore(banc): banc réel « supérieur, avant », la mesure de départ de la v2w sur 30 questions d'étudiants du supérieur",
    "url": "https://github.com/matjussu/OrientAI/pull/336",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-11-16T12:34:06Z",
-   "number": 335,
-   "state": "MERGED",
-   "title": "docs(couverture): carte de couverture v0, ce que Claire sait contre ce qui existe, et plan chiffré",
-   "url": "https://github.com/matjussu/OrientAI/pull/335",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-11-15T19:09:38Z",
-   "number": 334,
-   "state": "MERGED",
-   "title": "docs(couverture): B418 validé (15506), B419 clos sans objet",
-   "url": "https://github.com/matjussu/OrientAI/pull/334",
    "repo": "OrientAI"
   },
   {
