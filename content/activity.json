@@ -1,6 +1,14 @@
 {
- "genere_le": "2026-11-25T08:23:19Z",
+ "genere_le": "2026-11-28T22:42:31Z",
  "prs": [
+  {
+   "mergedAt": "2026-11-28T22:40:09Z",
+   "number": 361,
+   "state": "MERGED",
+   "title": "fix: chemins rangés du 28/11, référence absente jamais muette, garde de version au démarrage local",
+   "url": "https://github.com/matjussu/OrientAI/pull/361",
+   "repo": "OrientAI"
+  },
   {
    "mergedAt": "2026-11-25T08:22:41Z",
    "number": 360,
@@ -263,14 +271,6 @@
    "state": "MERGED",
    "title": "feat(collect): répétition générale sur le catalogue Parcoursup 2026 (vague 1, V1a)",
    "url": "https://github.com/matjussu/OrientAI/pull/337",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-11-16T14:40:09Z",
-   "number": 336,
-   "state": "MERGED",
-   "title": "chore(banc): banc réel « supérieur, avant », la mesure de départ de la v2w sur 30 questions d'étudiants du supérieur",
-   "url": "https://github.com/matjussu/OrientAI/pull/336",
    "repo": "OrientAI"
   },
   {
