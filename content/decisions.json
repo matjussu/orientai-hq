@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-11-28",
+    "titre": "Dossiers rangés dans ~/projets/clairiere et règle « moteur = prod »",
+    "statut": "acte",
+    "qui": "Matteo (Telegram 16047 et 16059), Jarvis",
+    "pourquoi": "Les dossiers du projet vivaient sous trois noms. Le dry-run du 27/11 (9 personas, 56 questions) a tourné par erreur sur la v2g du 04/10 parce que le dossier principal du moteur était resté sur une vieille branche : ses conclusions ne valent pas pour la prod (v2w) et le test sera refait. Désormais le dossier moteur est remis au commit et à la base de la prod à chaque mise en prod ; les worktrees portent le travail en cours. Vérifié le 28/11 : cinq empreintes du /health identiques entre local et prod."
+  },
+  {
     "date": "2026-11-25",
     "titre": "B685 en prod : bascule sur Mistral lent ou muet ; run du 24-25/11 clos",
     "statut": "acte",
