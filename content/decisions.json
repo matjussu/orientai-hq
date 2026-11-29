@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-11-29",
+    "titre": "Reprise du backlog : B722 (listes rangées par pertinence) et B733 (programmes d'école homonymes) lancés en parallèle",
+    "statut": "acte",
+    "qui": "Matteo (Telegram 16071), Jarvis",
+    "pourquoi": "Deux Claudettes en parallèle sur deux sujets qui ne partagent pas de fichier. B722, priorité très haute de Matteo (16023) : la liste de chercher_formations sort dans l'ordre des identifiants, la bonne fiche tombe après la coupure (mesure du 28/11 : licence LLCER anglais de Paris au rang 23 sur 29, sa version LAS au rang 2) ; une conception de la règle de rangement sera validée par Matteo avant le code. B733 : environ 180 groupes de programmes d'une même école sous le même nom, le nom du programme est dans le titre de la page Parcoursup ; mesure et proposition avant le code. Rien en prod avant le retour de la CI le 01/12 : un seul train à ce moment-là."
+  },
+  {
     "date": "2026-11-28",
     "titre": "Dossiers rangés dans ~/projets/clairiere et règle « moteur = prod »",
     "statut": "acte",
