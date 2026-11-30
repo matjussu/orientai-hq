@@ -1,12 +1,28 @@
 {
- "genere_le": "2026-11-30T12:49:50Z",
+ "genere_le": "2026-11-30T18:27:49Z",
  "prs": [
   {
    "mergedAt": null,
-   "number": 365,
+   "number": 369,
    "state": "OPEN",
-   "title": "docs(prod): témoins du train du 01/12 en prod, statut, B748",
-   "url": "https://github.com/matjussu/OrientAI/pull/365",
+   "title": "docs(prod): témoins du correctif métiers en prod (B749)",
+   "url": "https://github.com/matjussu/OrientAI/pull/369",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": null,
+   "number": 367,
+   "state": "OPEN",
+   "title": "docs(couverture): carte de couverture v1 (remesure du 30/11)",
+   "url": "https://github.com/matjussu/OrientAI/pull/367",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": null,
+   "number": 366,
+   "state": "OPEN",
+   "title": "docs(backlog): famille et statut sur chaque item (F1 à F4), sommaire en tête",
+   "url": "https://github.com/matjussu/OrientAI/pull/366",
    "repo": "OrientAI"
   },
   {
@@ -23,6 +39,22 @@
    "state": "CLOSED",
    "title": "feat(b733): nom Parcoursup des programmes d'une même école (base neuve 9956b97769a3)",
    "url": "https://github.com/matjussu/OrientAI/pull/362",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-11-30T18:22:53Z",
+   "number": 368,
+   "state": "MERGED",
+   "title": "fix(metiers): metiers plantait en prod sur une fiche (inclusion.csv absent de l'image) + contrôle fichiers lus vs image",
+   "url": "https://github.com/matjussu/OrientAI/pull/368",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-11-30T12:50:04Z",
+   "number": 365,
+   "state": "MERGED",
+   "title": "docs(prod): témoins du train du 01/12 en prod, statut, B748",
+   "url": "https://github.com/matjussu/OrientAI/pull/365",
    "repo": "OrientAI"
   },
   {
@@ -162,14 +194,6 @@
    "repo": "OrientAI"
   },
   {
-   "mergedAt": "2026-11-22T16:35:08Z",
-   "number": 342,
-   "state": "MERGED",
-   "title": "docs(prod): témoins du moteur de la relecture en prod (7ef728e7)",
-   "url": "https://github.com/matjussu/OrientAI/pull/342",
-   "repo": "OrientAI"
-  },
-  {
    "mergedAt": "2026-11-22T16:31:17Z",
    "number": 345,
    "state": "MERGED",
@@ -218,36 +242,12 @@
    "repo": "OrientAI_Platform"
   },
   {
-   "mergedAt": "2026-11-20T20:46:02Z",
-   "number": 343,
-   "state": "MERGED",
-   "title": "fix(base): relecture de la prod, PR B (base + moteur), base de contrôle 614aab176ff7",
-   "url": "https://github.com/matjussu/OrientAI/pull/343",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-11-20T20:46:00Z",
-   "number": 344,
-   "state": "MERGED",
-   "title": "feat(v3b): écoles privées (diplômes visés et à grade) et concours communs, couche 1, avec la PR B (#343)",
-   "url": "https://github.com/matjussu/OrientAI/pull/344",
-   "repo": "OrientAI"
-  },
-  {
    "mergedAt": "2026-11-20T20:22:04Z",
    "number": 191,
    "state": "MERGED",
    "title": "feat(ecoles): fiches d'école privée, plateforme « ecole » et section « L'école et son diplôme » (V3b, B536)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/191",
    "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-11-18T10:06:17Z",
-   "number": 341,
-   "state": "MERGED",
-   "title": "fix(moteur): relecture de l'affichage de la prod, PR A moteur (ordre 2026-11-17-2011)",
-   "url": "https://github.com/matjussu/OrientAI/pull/341",
-   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-11-17T07:44:32Z",

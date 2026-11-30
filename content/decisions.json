@@ -1,6 +1,20 @@
 [
   {
     "date": "2026-11-30",
+    "titre": "Organisation de la fin de phase : backlog complet, corrections de vérité, pause propre, puis le test avec de vrais élèves comme chantier neuf",
+    "statut": "acte",
+    "qui": "Matteo (Telegram 16143, 16149), Jarvis",
+    "pourquoi": "La phase en cours va jusqu'au test avec de vrais élèves exclu. Elle se termine par un backlog complet en quatre familles (vérité, donnée manquante, confort, interne) et par les corrections de vérité connues ; puis une pause propre (journal, fichiers à jour) ; puis le test comme chantier neuf, qui confirme ou complète le backlog et donne la vue de ce qui reste avant le grand public. Mesures du 30/11 : carte de couverture refaite (manquent : catalogue 2027 le 17/12, salaire après BTS, alternance, masters de la nouvelle session, écoles privées à titre reconnu, admissions parallèles) ; essai sur le texte du modèle (19 conversations : aucun chiffre mal attribué sur 40 occasions, quelques généralisations sur les prépas, une absence affirmée à tort) ; état des lieux des métiers (aucune description de métier en base alors que la source déjà téléchargée la porte, aucune page métier sur le site). Phrase du taux d'accès validée par Matteo : « Sur tous les candidats qui ont postulé à cette formation, N % ont reçu une proposition d'admission, ou en auraient reçu une s'ils n'étaient pas déjà partis ailleurs. Certains l'ont acceptée, d'autres l'ont refusée. » Chantiers nommés pour la suite : fiches métiers, collecte des sites d'établissements."
+  },
+  {
+    "date": "2026-11-30",
+    "titre": "Panne de l'outil des métiers trouvée par un essai sur la prod, corrigée le soir même",
+    "statut": "acte",
+    "qui": "Claudette 2 (trouvée), Claudette 1 (corrigée), Jarvis ; go de Matteo (Telegram 16141)",
+    "pourquoi": "Le premier essai de questions joué directement sur la prod (25 questions, 30/11) a montré que l'outil des métiers plantait dès qu'il partait d'une fiche de formation précise : il lisait un fichier de référence présent sur nos machines mais absent de la version envoyée au serveur. Les appels par nom de métier ou par mention répondaient. Défaut antérieur au train du jour (code et recette de l'image identiques avant et après), date d'apparition non mesurée. Corrigé en prod le 30/11 à 19h24 (PR moteur #368, commit 71c8bdff, déploiement 3d937b1a) ; la même question, en erreur avant, répond après. Un contrôle neuf vérifie que tout ce que les 12 outils de Claire lisent est bien dans la version serveur. Leçon : les essais locaux ne voient pas ce défaut, il faut des essais sur la prod."
+  },
+  {
+    "date": "2026-11-30",
     "titre": "Train du 01/12 en prod : programmes distingués, listes par taille, recherche par nom Parcoursup, trois correctifs de chiffres",
     "statut": "acte",
     "qui": "Matteo (go Telegram 16121), Claudette 1 et 2, Jarvis",
