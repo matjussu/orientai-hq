@@ -1,8 +1,22 @@
 [
   {
     "date": "2026-11-30",
-    "titre": "B722 et B733 livrés : deux PR ouvertes, rien en prod, train à décider",
-    "statut": "en attente",
+    "titre": "Train du 01/12 en prod : programmes distingués, listes par taille, recherche par nom Parcoursup, trois correctifs de chiffres",
+    "statut": "acte",
+    "qui": "Matteo (go Telegram 16121), Claudette 1 et 2, Jarvis",
+    "pourquoi": "En prod le 30/11 à 13h37 (PR moteur #364, commit ca577030, déploiement Railway 64c51df1, base neuve 9956b97769a3, ancienne base gardée sur le volume). Contenu : nom Parcoursup des programmes d'une même école (217 groupes indistincts ramenés à 23), listes de formations rangées par nombre de places avec une ligne qui invite à affiner, recherche par nom de programme (« emlyon Global BBA » trouvé), résumé des coûts complet, prix d'école déclarés, prix de première année avec sa suite. Preuves : suite complète 6 940 tests verts sur le train ; témoins joués sur la prod avant et après la bascule (faux avant, vrais après) ; trois vraies questions vertes pour 0,19 USD. Méthode du jour (Matteo 16102) : tests ciblés par lot, une seule suite complète sur le train assemblé. Non vérifié : le passage par le site."
+  },
+  {
+    "date": "2026-11-30",
+    "titre": "Backlog trié par famille (vérité, confort, interne) et passe de vérité",
+    "statut": "acte",
+    "qui": "Matteo (Telegram 16114 à 16121), Jarvis, Claudette 2",
+    "pourquoi": "Le backlog du moteur grossit à chaque chantier (621 items) et Matteo craint d'ouvrir un produit qui fait n'importe quoi. Décision : chaque item porte sa famille, et c'est son statut par défaut. Vérité (Claire peut dire du faux) : à corriger avant tout utilisateur. Confort et étendue : selon l'usage. Interne : outillage. Premier tri : 372 ouverts, dont 81 de vérité en 23 défauts distincts. Passe de vérification sur la version du train : 14 lignes déjà corrigées (définition du taux d'accès en base, « non sélective » par défaut), 21 encore vraies de gravité inégale (petits effectifs sans effectif, année des places de Lille, prix partiels, lignes d'insertion jumelles, une ligne de la consigne), environ 30 non tranchées qui tiennent au texte du modèle (banc de 25 questions en cours sur la prod). Le vérificateur de chiffres reste écarté : la vérité se garantit à la source. La ligne d'arrivée n'est pas un backlog vide mais « prêt pour le test avec de vrais élèves »."
+  },
+  {
+    "date": "2026-11-30",
+    "titre": "B722 et B733 livrés le 29/11, repris dans le train du 01/12",
+    "statut": "acte",
     "qui": "Claudette 1 et 2, Jarvis ; règle de rangement validée par Matteo (Telegram 16077)",
     "pourquoi": "B722 (PR moteur #363) : sans tri demandé, la liste de chercher_formations sort des formations aux places les plus nombreuses aux plus petites, avec une ligne d'en-tête qui dit la règle et invite à affiner avec l'élève. Rejeu gratuit sur les recherches des bancs de novembre : fiche attendue visible 18 fois sur 18 contre 10 ; limite mesurée : sur 11 petites formations attendues, 3 visibles contre 5 avant. Suite complète 6 899 verts, 0 échec ; banc éclaireur 0,11 USD. B733 (PR moteur #362) : nom Parcoursup du programme porté en base (base neuve 9956b97769a3) et affiché ; groupes de programmes indistincts hors masters de 217 à 23 ; suite complète 6 896 verts, 0 échec. Les deux PR épinglent les empreintes : fusionner vaut mise en prod, la seconde se rebase. Reste : B763 (chercher par le nom Parcoursup), puis un seul train sur go de Matteo."
   },
