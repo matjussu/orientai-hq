@@ -1,6 +1,22 @@
 {
- "genere_le": "2026-11-29T15:19:46Z",
+ "genere_le": "2026-11-30T00:51:07Z",
  "prs": [
+  {
+   "mergedAt": null,
+   "number": 363,
+   "state": "OPEN",
+   "title": "B722 : liste de chercher_formations rangée par places (R1)",
+   "url": "https://github.com/matjussu/OrientAI/pull/363",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": null,
+   "number": 362,
+   "state": "OPEN",
+   "title": "feat(b733): nom Parcoursup des programmes d'une même école (base neuve 9956b97769a3)",
+   "url": "https://github.com/matjussu/OrientAI/pull/362",
+   "repo": "OrientAI"
+  },
   {
    "mergedAt": "2026-11-28T22:40:09Z",
    "number": 361,
@@ -256,22 +272,6 @@
    "title": "feat(reprise): la réponse ne se perd plus (ordre 2026-11-16-1105)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/188",
    "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-11-16T17:06:30Z",
-   "number": 338,
-   "state": "MERGED",
-   "title": "feat(reprise): le tour vit dans le moteur, une reprise rouvre son flux (ordre 2026-11-16-1105)",
-   "url": "https://github.com/matjussu/OrientAI/pull/338",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-11-16T15:14:13Z",
-   "number": 337,
-   "state": "MERGED",
-   "title": "feat(collect): répétition générale sur le catalogue Parcoursup 2026 (vague 1, V1a)",
-   "url": "https://github.com/matjussu/OrientAI/pull/337",
-   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-11-15T16:25:47Z",

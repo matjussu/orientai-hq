@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-11-30",
+    "titre": "B722 et B733 livrés : deux PR ouvertes, rien en prod, train à décider",
+    "statut": "en attente",
+    "qui": "Claudette 1 et 2, Jarvis ; règle de rangement validée par Matteo (Telegram 16077)",
+    "pourquoi": "B722 (PR moteur #363) : sans tri demandé, la liste de chercher_formations sort des formations aux places les plus nombreuses aux plus petites, avec une ligne d'en-tête qui dit la règle et invite à affiner avec l'élève. Rejeu gratuit sur les recherches des bancs de novembre : fiche attendue visible 18 fois sur 18 contre 10 ; limite mesurée : sur 11 petites formations attendues, 3 visibles contre 5 avant. Suite complète 6 899 verts, 0 échec ; banc éclaireur 0,11 USD. B733 (PR moteur #362) : nom Parcoursup du programme porté en base (base neuve 9956b97769a3) et affiché ; groupes de programmes indistincts hors masters de 217 à 23 ; suite complète 6 896 verts, 0 échec. Les deux PR épinglent les empreintes : fusionner vaut mise en prod, la seconde se rebase. Reste : B763 (chercher par le nom Parcoursup), puis un seul train sur go de Matteo."
+  },
+  {
     "date": "2026-11-29",
     "titre": "Reprise du backlog : B722 (listes rangées par pertinence) et B733 (programmes d'école homonymes) lancés en parallèle",
     "statut": "acte",
