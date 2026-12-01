@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-01",
+    "titre": "La ligne des 54 fiches sans effectif est en prod, et une fusion de code vaut désormais mise en prod",
+    "statut": "acte",
+    "qui": "Matteo (go 16191, fusion 16200, accord 16203), Claudette 1, Jarvis",
+    "pourquoi": "B784 : sur les 54 fiches à 0 admis en 2025 qui portent des parts de 2023 et 2024, Claire dit que ces parts sont données sans leur nombre d'admis. B714 fermé par la mesure (déjà corrigé, 0 fiche). En prod le 01/12 à 11h47 : PR moteur #374, commit 169226ec, déploiement Railway 5d4650bb, src_v2_sha 1df4e873b122 ; version v2x, consigne, base et corpus inchangés (/health relu à 11h52). Fait nouveau mesuré : la fusion a déclenché seule le déploiement, alors que celle du matin (#371) avait été sautée ; cause non établie. Règle qui en découle : un lien de fusion de code n'est donné à Matteo qu'une fois son go de prod acquis, et base et variables passent avant la fusion."
+  },
+  {
+    "date": "2026-12-01",
     "titre": "Le site affiche la phrase du taux d'accès écrite par Matteo",
     "statut": "acte",
     "qui": "Matteo (go du lot site Telegram 16191, rendu validé et fusion faite par lui 16198), Claudette 2, Jarvis",
