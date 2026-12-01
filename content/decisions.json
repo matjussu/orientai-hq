@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-01",
+    "titre": "Le site affiche la phrase du taux d'accès écrite par Matteo",
+    "statut": "acte",
+    "qui": "Matteo (go du lot site Telegram 16191, rendu validé et fusion faite par lui 16198), Claudette 2, Jarvis",
+    "pourquoi": "PR site #197 fusionnée le 01/12 à 11h38 (commit 87107fd, déploiement Vercel de ce commit marqué réussi). La fiche, les cartes et les possibilités portent la même phrase que le moteur : « Sur tous les candidats qui ont postulé à cette formation, N % ont reçu une proposition d'admission, ou en auraient reçu une s'ils n'étaient pas déjà partis ailleurs. Certains l'ont acceptée, d'autres l'ont refusée. », et sa variante pour les masters. Non relu sur une fiche en ligne par Jarvis. Restent au backlog : B802 (le nom lu par les lecteurs d'écran dit encore « Taux de proposition ») et B803 (outils de comparaison au pixel du site)."
+  },
+  {
+    "date": "2026-12-01",
     "titre": "Train « vérité » en prod : les défauts de vérité connus corrigés à l'affichage, dans les outils et dans la consigne",
     "statut": "acte",
     "qui": "Matteo (six décisions du 01/12 au matin, Telegram 16166 à 16181 ; go de prod 16179), Claudette 1 et 2, Jarvis",
