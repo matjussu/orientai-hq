@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-01",
+    "titre": "Test simulé : 9 élèves joués par Mistral Large 4 sur le vrai site, 69 questions",
+    "statut": "acte",
+    "qui": "Matteo (demande 16219, écran d'ordinateur 16223, comptes de test 16227, accès offert par sa console 16230), Jarvis, Claudette 2",
+    "pourquoi": "Le 01/12 de 19h27 à 21h27, 9 élèves (5 lycéens, 4 étudiants) joués par Mistral Large 4 dans Vibe, sans connaissance du projet, ont déroulé nos deux procédures de séance sur clairiere.eu avec un compte de test chacun (version servie lue à chaque séance : moteur v2x 1df4e873b122, site 87107fd). Coût côté Claire : 6,58 USD au compteur du moteur. Mesures : attente médiane 78,5 s, 23 questions sur 69 au-delà de deux minutes, 9 réponses perdues sur « Je n'ai pas pu terminer ma réponse à temps ». Rejouées une à une à 21h39, 4 questions perdues aboutissent toutes (74 à 148 s) : les pertes viennent de la charge de 2 à 3 séances en parallèle, donc la capacité du moteur est à mesurer avant le 18 janvier. Autres constats : le site parle en lycéen aux 4 étudiants (accueil, suggestions) pendant que leur page Échéances ne parle que de Mon Master ; personne ne paie de sa poche et personne ne repère une erreur de Claire ; Claire se contredit d'une réponse à l'autre sur plusieurs formations (non vérifié contre les sources) ; écran des offres avec « [Prix] » et « [date] » en clair ; carte d'exemple de Mes possibilités prise pour une vraie recommandation par 4 élèves. Limites dites : élèves joués par une IA, aucun chiffre vérifié, texte d'écran coupé dans 7 séances sur 9 par un défaut du dispositif de Jarvis. Pièces : clairiere/ref/seance-simulee-2026-12-01/livrables/ (synthese.md, 9 grilles, echanges-complets.html). Outil de pont : PR site #198 en brouillon. Suite à décider par Matteo."
+  },
+  {
+    "date": "2026-12-01",
     "titre": "Phase « vérité » close : prod vérifiée, backlog et procédures à jour, disque rangé",
     "statut": "acte",
     "qui": "Matteo (organisation 16143, fusions 16206 et 16213, accord de rangement 16210), Claudette 1 et 2, Jarvis",
