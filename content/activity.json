@@ -1,28 +1,20 @@
 {
- "genere_le": "2026-11-30T18:27:49Z",
+ "genere_le": "2026-12-01T08:06:49Z",
  "prs": [
   {
    "mergedAt": null,
-   "number": 369,
+   "number": 372,
    "state": "OPEN",
-   "title": "docs(prod): témoins du correctif métiers en prod (B749)",
-   "url": "https://github.com/matjussu/OrientAI/pull/369",
+   "title": "docs(prod): traces de la mise en prod du train vérité (01/12) et statut",
+   "url": "https://github.com/matjussu/OrientAI/pull/372",
    "repo": "OrientAI"
   },
   {
    "mergedAt": null,
-   "number": 367,
+   "number": 370,
    "state": "OPEN",
-   "title": "docs(couverture): carte de couverture v1 (remesure du 30/11)",
-   "url": "https://github.com/matjussu/OrientAI/pull/367",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": null,
-   "number": 366,
-   "state": "OPEN",
-   "title": "docs(backlog): famille et statut sur chaque item (F1 à F4), sommaire en tête",
-   "url": "https://github.com/matjussu/OrientAI/pull/366",
+   "title": "feat(consigne): consigne v12 et résumé B418, version v2x (PROPOSITION, ne pas fusionner)",
+   "url": "https://github.com/matjussu/OrientAI/pull/370",
    "repo": "OrientAI"
   },
   {
@@ -39,6 +31,38 @@
    "state": "CLOSED",
    "title": "feat(b733): nom Parcoursup des programmes d'une même école (base neuve 9956b97769a3)",
    "url": "https://github.com/matjussu/OrientAI/pull/362",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-12-01T08:01:18Z",
+   "number": 371,
+   "state": "MERGED",
+   "title": "Train « vérité » en prod : variante b, consigne v12 validée, définition simple de « formation sélective » (v2x)",
+   "url": "https://github.com/matjussu/OrientAI/pull/371",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-12-01T07:55:36Z",
+   "number": 367,
+   "state": "MERGED",
+   "title": "docs(couverture): carte de couverture v1 (remesure du 30/11)",
+   "url": "https://github.com/matjussu/OrientAI/pull/367",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-12-01T07:55:20Z",
+   "number": 369,
+   "state": "MERGED",
+   "title": "docs(prod): témoins du correctif métiers en prod (B749)",
+   "url": "https://github.com/matjussu/OrientAI/pull/369",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-12-01T07:55:08Z",
+   "number": 366,
+   "state": "MERGED",
+   "title": "docs(backlog): famille et statut sur chaque item (F1 à F4), sommaire en tête",
+   "url": "https://github.com/matjussu/OrientAI/pull/366",
    "repo": "OrientAI"
   },
   {
@@ -194,22 +218,6 @@
    "repo": "OrientAI"
   },
   {
-   "mergedAt": "2026-11-22T16:31:17Z",
-   "number": 345,
-   "state": "MERGED",
-   "title": "docs(v3b): témoins de la mise en prod du 20/11 (déploiement 0688b624)",
-   "url": "https://github.com/matjussu/OrientAI/pull/345",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-11-22T16:30:13Z",
-   "number": 346,
-   "state": "MERGED",
-   "title": "docs(backlog): recette de la fiche d'école du 20/11, B592 à B597, B590 complété",
-   "url": "https://github.com/matjussu/OrientAI/pull/346",
-   "repo": "OrientAI"
-  },
-  {
    "mergedAt": "2026-11-22T16:06:10Z",
    "number": 348,
    "state": "MERGED",
@@ -224,14 +232,6 @@
    "title": "feat(fiche): fiche d'école en variante B, chiffres d'abord (ordre 2026-11-21-1625)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/194",
    "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-11-22T13:36:28Z",
-   "number": 347,
-   "state": "MERGED",
-   "title": "Lot A après prépa : voies scientifiques par SCEI 2026 et prépas de commerce vers les places 2026 (brouillon)",
-   "url": "https://github.com/matjussu/OrientAI/pull/347",
-   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-11-21T11:35:55Z",

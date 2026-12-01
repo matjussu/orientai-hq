@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-01",
+    "titre": "Train « vérité » en prod : les défauts de vérité connus corrigés à l'affichage, dans les outils et dans la consigne",
+    "statut": "acte",
+    "qui": "Matteo (six décisions du 01/12 au matin, Telegram 16166 à 16181 ; go de prod 16179), Claudette 1 et 2, Jarvis",
+    "pourquoi": "En prod le 01/12 à 9h03 (PR moteur #371, commit c9ede76b, déploiement Railway fedc95b9, base neuve 06178b961537, ancienne base gardée sur le volume ; version v2x, consigne v12). Contenu : la phrase du taux d'accès écrite par Matteo, dans les fiches, pour les masters et dans la consigne (« Sur tous les candidats qui ont postulé à cette formation, N % ont reçu une proposition d'admission, ou en auraient reçu une s'ils n'étaient pas déjà partis ailleurs. Certains l'ont acceptée, d'autres l'ont refusée. ») ; une mise en garde devant les parts d'une formation à moins de 10 admis ; les places de Clermont en double, « Public » dit à tort, un prix « par an » partiel (8 fiches), des statistiques retrouvées (5 fiches), les BTS à deux lignes d'insertion ; six corrections de ce que les outils donnent à lire (ligne d'école qui n'est pas son total, condition de passage en 2e année de prépa, « non disponible » qui ne veut pas dire « non publié », définition de « formation sélective ») ; trois lignes de consigne. Preuves : suite complète 6 972 tests verts sur l'assemblage de la nuit, puis seulement des retouches de texte validées par Matteo (contrôles ciblés, 777 verts) ; essais sur de vraies questions avant et après. Restent au backlog : les faits que le modèle ajoute de lui-même (rares, mesurés), un petit lot côté site pour le taux d'accès."
+  },
+  {
     "date": "2026-11-30",
     "titre": "Organisation de la fin de phase : backlog complet, corrections de vérité, pause propre, puis le test avec de vrais élèves comme chantier neuf",
     "statut": "acte",
