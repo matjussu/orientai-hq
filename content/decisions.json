@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-01",
+    "titre": "Phase « vérité » close : prod vérifiée, backlog et procédures à jour, disque rangé",
+    "statut": "acte",
+    "qui": "Matteo (organisation 16143, fusions 16206 et 16213, accord de rangement 16210), Claudette 1 et 2, Jarvis",
+    "pourquoi": "Clôture le 01/12 à 12h50. Prod moteur : déploiement Railway e152fad3 (12h08, commit 78986780), version v2x, src_v2_sha 1df4e873b122, consigne 4e8134864012, base 06178b961537 ; main du moteur ff3f0451. Site : 87107fd. Backlog (PR #373 puis #376) : 667 lignes en quatre familles, comptes tenus par un script rangé au dépôt (docs/couverture/comptes_backlog.py) ; vérité 33 ouverts, 35 à confirmer, 31 fermés. Les preuves citées par le backlog sont sur main. Procédures corrigées sur ce qui est mesuré : avec le contrôle GitHub vert, une fusion dont un commit touche aux fichiers surveillés déploie seule (#371, #374, #373) ; règle exacte de Railway non lue. Donc base et variables avant la fusion, et pas de fusion de main dans une branche de docs. Rangement : 9 dossiers de travail et 5 exports retirés, C: de 14 à 19 Go libres ; les exports du retour arrière sont gardés jusqu'au 02/12 au soir. Prochain chantier, neuf : le test avec de vrais élèves, à construire avec Matteo ; les 11 défauts de vérité lisibles par un élève y seront regardés."
+  },
+  {
+    "date": "2026-12-01",
     "titre": "La ligne des 54 fiches sans effectif est en prod, et une fusion de code vaut désormais mise en prod",
     "statut": "acte",
     "qui": "Matteo (go 16191, fusion 16200, accord 16203), Claudette 1, Jarvis",
