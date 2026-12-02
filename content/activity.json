@@ -1,18 +1,10 @@
 {
- "genere_le": "2026-12-01T08:06:49Z",
+ "genere_le": "2026-12-02T11:29:26Z",
  "prs": [
   {
    "mergedAt": null,
-   "number": 372,
-   "state": "OPEN",
-   "title": "docs(prod): traces de la mise en prod du train vérité (01/12) et statut",
-   "url": "https://github.com/matjussu/OrientAI/pull/372",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": null,
    "number": 370,
-   "state": "OPEN",
+   "state": "CLOSED",
    "title": "feat(consigne): consigne v12 et résumé B418, version v2x (PROPOSITION, ne pas fusionner)",
    "url": "https://github.com/matjussu/OrientAI/pull/370",
    "repo": "OrientAI"
@@ -32,6 +24,78 @@
    "title": "feat(b733): nom Parcoursup des programmes d'une même école (base neuve 9956b97769a3)",
    "url": "https://github.com/matjussu/OrientAI/pull/362",
    "repo": "OrientAI"
+  },
+  {
+   "mergedAt": null,
+   "number": 198,
+   "state": "OPEN",
+   "title": "feat(pont-seance): outil de séance simulée sur le vrai chemin du site",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/198",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-12-02T11:14:43Z",
+   "number": 199,
+   "state": "MERGED",
+   "title": "Lot 1, les écrans : accueil et Échéances selon la classe, écran de limite, fiche, Pack Mon Master prêt à la vente",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/199",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-12-02T11:14:30Z",
+   "number": 377,
+   "state": "MERGED",
+   "title": "docs(backlog) : B808 et B809, lot 1 « les écrans » du site",
+   "url": "https://github.com/matjussu/OrientAI/pull/377",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-12-01T11:49:59Z",
+   "number": 376,
+   "state": "MERGED",
+   "title": "docs: clôture de la phase vérité (preuves sur main, comptes, procédures mesurées, B806, B807)",
+   "url": "https://github.com/matjussu/OrientAI/pull/376",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-12-01T11:03:00Z",
+   "number": 375,
+   "state": "MERGED",
+   "title": "docs(prod): B784 en prod, rapport et statut (fusion qui déploie seule)",
+   "url": "https://github.com/matjussu/OrientAI/pull/375",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-12-01T11:02:47Z",
+   "number": 373,
+   "state": "MERGED",
+   "title": "docs(backlog): train vérité en prod (#371), items fermés, B800, ce qui reste en F1",
+   "url": "https://github.com/matjussu/OrientAI/pull/373",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-12-01T10:48:05Z",
+   "number": 372,
+   "state": "MERGED",
+   "title": "docs(prod): traces de la mise en prod du train vérité (01/12) et statut",
+   "url": "https://github.com/matjussu/OrientAI/pull/372",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-12-01T10:47:56Z",
+   "number": 374,
+   "state": "MERGED",
+   "title": "fix(v2): B784, effectif inconnu des parts de 2023 et 2024 à 0 admis en 2025",
+   "url": "https://github.com/matjussu/OrientAI/pull/374",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-12-01T10:38:30Z",
+   "number": 197,
+   "state": "MERGED",
+   "title": "fix(clairiere): le taux d'accès sans le raccourci « ont reçu une proposition »",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/197",
+   "repo": "OrientAI_Platform"
   },
   {
    "mergedAt": "2026-12-01T08:01:18Z",
@@ -154,14 +218,6 @@
    "repo": "OrientAI"
   },
   {
-   "mergedAt": "2026-11-24T16:47:18Z",
-   "number": 352,
-   "state": "MERGED",
-   "title": "fix(ecoles): fiches justes, concours avec portée et valeurs, délivrance, même diplôme, prix des écoles privées (B654, B589, B570 à B572)",
-   "url": "https://github.com/matjussu/OrientAI/pull/352",
-   "repo": "OrientAI"
-  },
-  {
    "mergedAt": "2026-11-24T16:45:11Z",
    "number": 196,
    "state": "MERGED",
@@ -186,44 +242,12 @@
    "repo": "OrientAI_Platform"
   },
   {
-   "mergedAt": "2026-11-24T11:03:13Z",
-   "number": 351,
-   "state": "MERGED",
-   "title": "feat(cerveau): Mistral principal, Scaleway en secours appel par appel (ORIENTIA_CERVEAU_SECOURS)",
-   "url": "https://github.com/matjussu/OrientAI/pull/351",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-11-24T11:02:45Z",
-   "number": 350,
-   "state": "MERGED",
-   "title": "fix(cerveau): basculer chez Mistral sur 402, 404 et 410 de Scaleway",
-   "url": "https://github.com/matjussu/OrientAI/pull/350",
-   "repo": "OrientAI"
-  },
-  {
    "mergedAt": "2026-11-22T16:37:50Z",
    "number": 193,
    "state": "MERGED",
    "title": "test(fiche): témoin de prod de B592 sur clairiere.eu, captures",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/193",
    "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-11-22T16:36:13Z",
-   "number": 349,
-   "state": "MERGED",
-   "title": "docs(apres-prepa): témoins de prod du lot A et enquête du rouge B/L (B654, B655)",
-   "url": "https://github.com/matjussu/OrientAI/pull/349",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-11-22T16:06:10Z",
-   "number": 348,
-   "state": "MERGED",
-   "title": "feat(fiches): bloc ecole de /v2/fiches, fiche d'école variante B (ordre 2026-11-21-1625)",
-   "url": "https://github.com/matjussu/OrientAI/pull/348",
-   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-11-22T16:04:09Z",
@@ -375,30 +399,6 @@
    "state": "MERGED",
    "title": "fix(telephone): champs à 16 px, voile du toucher retiré, retours d'appui (mobile-native, défauts 1 et 2)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/175",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-11-11T15:11:38Z",
-   "number": 174,
-   "state": "MERGED",
-   "title": "feat(echeances): finition de la page Échéances (cartes, coche animée, calendrier sur grille)",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/174",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-11-11T14:05:29Z",
-   "number": 172,
-   "state": "MERGED",
-   "title": "style(reglages-compte): Panneaux, la surface d'un groupe dit son rôle (ordre 2026-11-11-1245)",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/172",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-11-11T12:56:38Z",
-   "number": 173,
-   "state": "MERGED",
-   "title": "fix(accueil): frise Échelle, hampe arrêtée au soleil et soleil plein au survol",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/173",
    "repo": "OrientAI_Platform"
   }
  ]

@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-02",
+    "titre": "Lot 1, les écrans : le site est en ligne (#199), le moteur suit",
+    "statut": "acte",
+    "qui": "Matteo (décisions 16250, 16261, 16267, 16271, 16277, 16290, 16294, 16302, 16305, 16308 ; fusions 16316), Claudette 2, Claudette 1, Jarvis",
+    "pourquoi": "Site : PR #199 fusionnée par Matteo le 02/12 à 12h14 (commit 4b46fcff, déploiement Vercel dpl_D7Vmg3b7), relue en ligne par Jarvis à 12h35 avec six comptes de test. En ligne : une règle unique par classe (elle était recopiée à sept endroits) ; questions proposées et phrase grise selon le profil, avec la filière ; frise et page Échéances par classe (Parcoursup au lycée ; Mon Master pour Licence 3 et BUT, dates de 2026 reportées sur 2027 sans mention, décision de Matteo 16271 faute d'utilisateurs, ligne B809 pour les remplacer à la publication officielle et les relire avant toute ouverture au public ; 3 cartes pour les autres classes) ; écran de limite reformulé (« Vos 5 questions gratuites reviennent samedi », « Rester en gratuit ») ; étiquette « sélective / non sélective » retirée de la fiche ; plus aucun texte entre crochets sur les offres. Pack Mon Master prêt à la vente (20 €, jusqu'au 30 août 2027, conditions de vente complétées et validées par Matteo) mais PAS ENCORE OUVERT : il manque le prix dans Stripe (session à rouvrir par Matteo) puis la migration 0016 sur la base de prod, toujours en dernier. Documentation : PR #377 fusionnée (B808 à B814). Moteur : phrases d'attente réécrites dans une table fermée (plus aucun texte libre du modèle, erreurs internes masquées, phrase pendant la rédaction), validées mot pour mot par Matteo ; branche fix/phrases-attente-b, src_v2_sha attendu b7c935009469, suite complète en cours, pas encore en prod. À suivre : PR « fiche » (mots validés 16308) et PR du contrôle CI clavier (B814). Incident de la journée : le disque C: est tombé à 6,7 Go quand une suite de tests d'un seul processus a fait grossir le fichier d'échange de WSL à 6,1 Go ; remonté à 11,7 Go par ménage, le reste ne reviendra qu'au redémarrage de WSL."
+  },
+  {
+    "date": "2026-12-02",
     "titre": "Après les séances simulées : plan A en trois lots, cadrés un par un avec Matteo",
     "statut": "en_cours",
     "qui": "Matteo (16244, 16250), Jarvis",
