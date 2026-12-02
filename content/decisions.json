@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-02",
+    "titre": "Après les séances simulées : plan A en trois lots, cadrés un par un avec Matteo",
+    "statut": "en_cours",
+    "qui": "Matteo (16244, 16250), Jarvis",
+    "pourquoi": "Matteo retient le plan A : lot 1 les écrans, lot 2 capacité, vitesse et prix d'une question, lot 3 vérité des réponses. Chaque lot se cadre avec lui avant tout ordre ; les lots 2 et 3 sont mis de côté dans le vault (01-Projets/Actifs/Clairiere-Plan-A-apres-seances-2026-12-02). Réponses de Matteo sur le lot 1 : Pack Mon Master au prix du Pack Parcoursup (20 €) avec la date de fin de Mon Master de l'an dernier ; accueil avec propositions de questions selon le profil une fois le compte créé, 3 cartes et questions générales sans compte ; frise Mon Master à créer avec le calendrier 2026 ; étiquette « sélective / non sélective » jugée plus embrouillante qu'utile ; phrases d'attente du moteur à nettoyer ; la carte d'exemple de Mes possibilités est une animation, défaut retiré de la synthèse. Mesures du 02/12 au journal du moteur sur les 83 questions du test : prix facturé d'une question de 0,0005 à 0,30 USD, médiane 0,069, moyenne 0,079 (Matteo lit 5 € dans sa console Mistral) ; 22 questions sur 83 ont basculé sur le secours Scaleway, 175 s en médiane contre 56 s avec Mistral seul, et 7 des 10 réponses coupées à 210 s en font partie. Calendrier Mon Master 2026 lu sur le guide officiel (dépôt 17/02 au 16/03, admission 3 au 16/06, phase complémentaire 19/06 au 19/07, désistements jusqu'au 30/08) ; celui de 2027 non trouvé. Quatre décisions du lot 1 posées à Matteo le 02/12 (16257 à 16260) : date du pack, qui voit quelle frise, questions proposées par profil, mots de l'écran de limite. Skill /seance-simulee créé pour rejouer une série."
+  },
+  {
     "date": "2026-12-01",
     "titre": "Test simulé : 9 élèves joués par Mistral Large 4 sur le vrai site, 69 questions",
     "statut": "acte",
