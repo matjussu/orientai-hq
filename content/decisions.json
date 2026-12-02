@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-02",
+    "titre": "Lot 2 : la vitesse se règle techniquement ; quand Mistral cale, Claire lui redemande une fois avant le secours",
+    "statut": "acte",
+    "qui": "Matteo (vocaux 16362 et 16376, décisions 16370 et 16379), Claudette 1, Jarvis",
+    "pourquoi": "Le 02/12 au soir, sur la conception de Claudette 1 (moteur, docs/fiabilite/lot2-secours/CONCEPTION.md, PR #381 en attente de fusion), qui rejoue sur le papier les 22 passages sur le secours et les 10 réponses coupées du 01/12. Constat : le secours ne fait pas perdre les questions ; sur les 7 réponses coupées pendant qu'il écrivait, 4 étaient parties pour être beaucoup trop longues (89 à 195 s d'écriture) et 3 ont manqué de temps. Décision 1 : quand Mistral se tait ou traîne, Claire lui repose la même demande une fois, et ne passe sur le secours que s'il cale une deuxième fois, avec un interrupteur pour revenir en arrière. Gain attendu, sur une estimation indirecte et non mesurée (9 demandes sur 12 reparties dans la minute) : 175 s deviennent 150 s sur les questions concernées, un quart de coût en moins. À coder après le sujet vitesse. La règle plus stricte (secours seulement si Mistral ne répond plus du tout) est rejetée par la mesure : un Mistral lent aurait mis de 5 minutes à plus d'une heure, et 3 élèves n'ont eu leur réponse que grâce au secours. Décision 2 : l'idée de faire rédiger Claire au bout de 2 min 20 avec ce qu'elle a trouvé ne convainc pas Matteo (« ça reste encore très long et on ne sera jamais sûr du résultat ») : c'est un filet, pas une solution, elle est mise de côté. À la place, cadrage du chantier vitesse sans coder (ordre 2026-12-02-2234) : où part le temps des questions longues, et 2 ou 3 façons de faire répondre Claire plus vite avec le gain en secondes. Matteo tranche sur pièces."
+  },
+  {
+    "date": "2026-12-02",
     "titre": "Lot 2 : ce que coûte une question et pourquoi Claire est lente (lecture du test du 01/12, sans test payant)",
     "statut": "acte",
     "qui": "Matteo (go lecture gratuite 16354, fusion du rapport 16364), Claudette 1, Jarvis",
