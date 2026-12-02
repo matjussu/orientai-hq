@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-02",
+    "titre": "Phrases d'attente de Claire en prod (#378) : le lot 1 est en ligne des deux côtés",
+    "statut": "acte",
+    "qui": "Matteo (go et fusion, 16326), Claudette 1, Jarvis",
+    "pourquoi": "PR moteur #378 fusionnée le 02/12 à 14h51 (commit ac6e1b7c) ; Railway 3c860700 SUCCESS ; /health de prod à 14h56 : v2x, src_v2_sha b7c935009469, consigne 4e8134864012 et base 06178b961537 inchangées. Tout ce que l'élève lit pendant l'attente sort désormais d'une table fermée de phrases validées par Matteo (aucun texte libre du modèle, erreurs internes masquées, « Rien de ce côté-là, je regarde autrement » pour une recherche vide, « Je mets tout ça au clair pour toi » pendant la rédaction). Avant la prod : suite complète de 354 fichiers, 7 023 tests verts, jouée en deux temps sur la même tête à cause du disque ; rejeu sur 728 appels d'outils réels ; 3 tours en local. Après la prod : une vraie question posée par Jarvis sur clairiere.eu avec un compte de test, phrases lues à l'écran, flux en 57,6 s. moteur/ remis sur ac6e1b7c. Aussi fusionnée le 02/12 : PR site #200, le contrôle CI de navigation au clavier repasse au vert et sait de nouveau rougir (B814). Reste du lot 1 : PR du mot « fiche » (en cours), ouverture de la vente du Pack Mon Master ce soir (prix Stripe puis migration 0016 en dernier), suppression des 12 comptes de test, redémarrage de WSL à proposer (fichier d'échange à 6 Go)."
+  },
+  {
+    "date": "2026-12-02",
     "titre": "Lot 1, les écrans : le site est en ligne (#199), le moteur suit",
     "statut": "acte",
     "qui": "Matteo (décisions 16250, 16261, 16267, 16271, 16277, 16290, 16294, 16302, 16305, 16308 ; fusions 16316), Claudette 2, Claudette 1, Jarvis",

@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-02T11:29:26Z",
+ "genere_le": "2026-12-02T13:59:36Z",
  "prs": [
   {
    "mergedAt": null,
@@ -31,6 +31,22 @@
    "state": "OPEN",
    "title": "feat(pont-seance): outil de séance simulée sur le vrai chemin du site",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/198",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-12-02T13:51:54Z",
+   "number": 378,
+   "state": "MERGED",
+   "title": "fix(v2): phrases d'attente tirées d'une table fermée (B810)",
+   "url": "https://github.com/matjussu/OrientAI/pull/378",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-12-02T11:49:33Z",
+   "number": 200,
+   "state": "MERGED",
+   "title": "fix(ci) : le job Playwright clavier sur ubuntu-24.04, avec son témoin (B814)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/200",
    "repo": "OrientAI_Platform"
   },
   {
@@ -226,14 +242,6 @@
    "repo": "OrientAI_Platform"
   },
   {
-   "mergedAt": "2026-11-24T12:00:05Z",
-   "number": 353,
-   "state": "MERGED",
-   "title": "docs(prod-cerveau): Mistral principal en prod le 24/11, témoins, surveillance ouverte",
-   "url": "https://github.com/matjussu/OrientAI/pull/353",
-   "repo": "OrientAI"
-  },
-  {
    "mergedAt": "2026-11-24T11:13:34Z",
    "number": 195,
    "state": "MERGED",
@@ -391,14 +399,6 @@
    "state": "MERGED",
    "title": "fix(clairiere): pires cas break-ui, casses 3 à 14 et décisions D1 à D7 (ordre 2026-11-11-2131)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/177",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-11-11T20:00:17Z",
-   "number": 175,
-   "state": "MERGED",
-   "title": "fix(telephone): champs à 16 px, voile du toucher retiré, retours d'appui (mobile-native, défauts 1 et 2)",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/175",
    "repo": "OrientAI_Platform"
   }
  ]
