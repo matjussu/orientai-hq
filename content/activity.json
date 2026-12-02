@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-02T13:59:36Z",
+ "genere_le": "2026-12-02T15:08:24Z",
  "prs": [
   {
    "mergedAt": null,
@@ -31,6 +31,14 @@
    "state": "OPEN",
    "title": "feat(pont-seance): outil de séance simulée sur le vrai chemin du site",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/198",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-12-02T15:05:39Z",
+   "number": 201,
+   "state": "MERGED",
+   "title": "« formation » à la place de « fiche » face à l'élève (go C), et B816",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/201",
    "repo": "OrientAI_Platform"
   },
   {
@@ -383,14 +391,6 @@
    "state": "MERGED",
    "title": "Case « Aider à améliorer Claire » écrite en base, majeur coché d'avance, 15-17 ans vide (ordre 2026-11-12-1325, lot 0)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/178",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-11-12T08:50:02Z",
-   "number": 176,
-   "state": "MERGED",
-   "title": "fix(compte, historique): adresse du parent masquée, annuler/renvoyer/changer, historique au-delà de 50 (ordre 2026-11-11-2130)",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/176",
    "repo": "OrientAI_Platform"
   },
   {

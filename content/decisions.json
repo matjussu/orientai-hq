@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-02",
+    "titre": "Lot 1 terminé côté code : cinq PR en ligne, toutes relues sur le vrai site",
+    "statut": "acte",
+    "qui": "Matteo (fusions du 02/12 : #377, #199, #200, #378, #201), Claudette 1, Claudette 2, Jarvis",
+    "pourquoi": "Dernière PR du lot : #201 fusionnée le 02/12 à 16h05 (site 69214c0f), relue en ligne par Jarvis à 16h10. Le mot « fiche » ne désigne plus notre cuisine interne : « LA FORMATION » pour le panneau, « D'après les données officielles de N formations » sous une réponse, « FORMATIONS CONSULTÉES » dans le panneau de vérification ; les noms de documents officiels (« Fiche Parcoursup ») restent (décision Matteo 16305 et 16308). Un compte premium ne lit plus « 5 nouvelles questions bientôt » (B816). État de la prod le 02/12 à 16h10 : site 69214c0f ; moteur ac6e1b7c, v2x, src_v2_sha b7c935009469, consigne 4e8134864012, base 06178b961537. Bilan du lot 1 : accueil, questions proposées et Échéances selon le profil ; écran de limite reformulé ; étiquette de sélectivité retirée ; plus aucun texte à trou ; phrases d'attente dans une table fermée ; contrôle CI clavier réparé. Reste, hors code : ouverture de la vente du Pack Mon Master (prix Stripe à créer, puis migration 0016 sur la base de prod en dernier, sur go de Matteo), suppression des 12 comptes de test, redémarrage de WSL pour rendre 6 Go de disque. Au backlog : B808 (frise vie étudiante), B809 (dates Mon Master à remplacer à la publication officielle, à relire avant toute ouverture au public), B811, B812, B813, B815, B817, B818. Prochain cadrage : lot 2, capacité, vitesse et prix d'une question."
+  },
+  {
+    "date": "2026-12-02",
     "titre": "Phrases d'attente de Claire en prod (#378) : le lot 1 est en ligne des deux côtés",
     "statut": "acte",
     "qui": "Matteo (go et fusion, 16326), Claudette 1, Jarvis",
