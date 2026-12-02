@@ -1,6 +1,14 @@
 {
- "genere_le": "2026-12-02T19:41:52Z",
+ "genere_le": "2026-12-02T22:19:18Z",
  "prs": [
+  {
+   "mergedAt": null,
+   "number": 383,
+   "state": "OPEN",
+   "title": "docs(vitesse): sonde du chercheur rapide, S1 en échec, option D arrêtée",
+   "url": "https://github.com/matjussu/OrientAI/pull/383",
+   "repo": "OrientAI"
+  },
   {
    "mergedAt": null,
    "number": 370,
@@ -32,6 +40,22 @@
    "title": "feat(pont-seance): outil de séance simulée sur le vrai chemin du site",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/198",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-12-02T22:14:13Z",
+   "number": 382,
+   "state": "MERGED",
+   "title": "docs(vitesse): cadrage du lot 2, faire répondre Claire plus vite (ordre 2026-12-02-2234)",
+   "url": "https://github.com/matjussu/OrientAI/pull/382",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-12-02T21:38:12Z",
+   "number": 381,
+   "state": "MERGED",
+   "title": "docs(fiabilite): lot 2, conception du secours et des questions larges",
+   "url": "https://github.com/matjussu/OrientAI/pull/381",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-12-02T19:38:01Z",
@@ -215,30 +239,6 @@
    "state": "MERGED",
    "title": "docs(backlog): B685, B688 et B683 à l'état réel du 25/11",
    "url": "https://github.com/matjussu/OrientAI/pull/359",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-11-25T07:41:49Z",
-   "number": 358,
-   "state": "MERGED",
-   "title": "docs(prod-cerveau): B685 en prod le 25/11, témoins verts",
-   "url": "https://github.com/matjussu/OrientAI/pull/358",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-11-25T07:36:40Z",
-   "number": 356,
-   "state": "MERGED",
-   "title": "fix(cerveau): B685, un Mistral principal muet ou lent bascule chez Scaleway",
-   "url": "https://github.com/matjussu/OrientAI/pull/356",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-11-24T23:03:34Z",
-   "number": 357,
-   "state": "MERGED",
-   "title": "docs(b589): rapport de prod du 25/11, témoins verts",
-   "url": "https://github.com/matjussu/OrientAI/pull/357",
    "repo": "OrientAI"
   },
   {

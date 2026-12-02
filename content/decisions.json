@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-02",
+    "titre": "Vitesse : le petit modèle rapide ne choisit pas les bonnes recherches, la piste est arrêtée",
+    "statut": "acte",
+    "qui": "Matteo (16386), Claudette 1, Jarvis",
+    "pourquoi": "Le cadrage du chantier vitesse (moteur #382, fusionné le 02/12) recommandait de confier le choix des recherches à un petit modèle rapide, GLM gardant la rédaction. Matteo a accordé un essai à 0,15 dollar au plus, hors du moteur. Résultat le soir même (moteur #383, docs/vitesse/lot4/sonde-chercheur/RAPPORT.md, 0,06 dollar dépensé, règle écrite avant l'essai) : le petit modèle répond en moins d'une seconde contre 13 s pour GLM, mais il ne retrouve que 10 recherches de GLM sur 46 (22 %, le seuil d'échec était 50 %), et 4 fois sur 44 il demande à lire un numéro de fiche qu'aucune recherche ne lui a donné. La piste s'arrête à cette première condition, rien n'a été codé. Les trois essais du 02/11 que Matteo avait retrouvés disaient déjà que retirer la réflexion à la rédaction fait écrire de mémoire. Piste suivante proposée, non décidée : afficher la réponse pendant qu'elle s'écrit."
+  },
+  {
+    "date": "2026-12-02",
     "titre": "Lot 2 : la vitesse se règle techniquement ; quand Mistral cale, Claire lui redemande une fois avant le secours",
     "statut": "acte",
     "qui": "Matteo (vocaux 16362 et 16376, décisions 16370 et 16379), Claudette 1, Jarvis",
