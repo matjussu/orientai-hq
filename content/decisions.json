@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-02",
+    "titre": "Pack Mon Master en vente : 20 €, accès jusqu'au 30 août 2027",
+    "statut": "acte",
+    "qui": "Matteo (prix et date 16250 et 16261, conditions de vente 16277, autorisation Stripe 16313, go d'ouverture 16340), Jarvis, Claudette 2",
+    "pourquoi": "Le 02/12 au soir. Prix créé par Jarvis dans le Stripe réel, sur une session ouverte par Matteo : produit « Pack Mon Master » (prod_Vjm0FGWMmXkAJy), tarif de 20,00 EUR en une fois (price_1UiISC9dCpEoim9qdhJBBdAE), clé de recherche clairiere_pack_monmaster ; les deux produits existants n'ont pas été touchés. Vente ouverte par la migration 0016 jouée sur la base de prod, en dernier comme prévu (avant : 0015 ; après : 0016_campagne_monmaster.sql). Vérifié en ligne sans achat : la carte affiche 20 € et « jusqu'au 30 août 2027 » ; un compte déjà premium lit « Vous avez déjà Premium, aucun nouveau paiement n'a été fait » ; un compte gratuit arrive sur la page de paiement (« À payer aujourd'hui : 20 €. Paiement unique, sans renouvellement »). Non vérifié : le clic « Payer 20 € » vers la page de carte de Stripe (l'outil de test refuse de cliquer sur une page de paiement) ; Stripe affiche « Managed Payments : informations requises » sur le nouveau produit. Les conditions de vente en ligne nomment le pack depuis #199. Clôture du test simulé : 11 comptes de test supprimés (vérifié par l'outil d'administration, « Compte inconnu »), un compte témoin gratuit gardé pour le contrôle du paiement."
+  },
+  {
+    "date": "2026-12-02",
     "titre": "Lot 1 terminé côté code : cinq PR en ligne, toutes relues sur le vrai site",
     "statut": "acte",
     "qui": "Matteo (fusions du 02/12 : #377, #199, #200, #378, #201), Claudette 1, Claudette 2, Jarvis",
