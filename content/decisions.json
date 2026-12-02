@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-02",
+    "titre": "Lot 2 : ce que coûte une question et pourquoi Claire est lente (lecture du test du 01/12, sans test payant)",
+    "statut": "acte",
+    "qui": "Matteo (go lecture gratuite 16354, fusion du rapport 16364), Claudette 1, Jarvis",
+    "pourquoi": "Lecture du journal du moteur du 01/12 (83 questions), sans aucun appel payant. Rapport : moteur, results/capacite/2026-12-02-lecture-journal-01-12/RAPPORT.md (PR #380, fusionnée le 02/12 à 20h38, prod inchangée). Coût : 0,069 USD la question en médiane, 0,145 pour 9 sur 10, 0,30 au plus ; une définition 1 centime, une question pratique 4, une comparaison de deux voies 12. Les réponses coupées sont facturées quand même (console Mistral lue par Jarvis le 02/12 et rapprochée du journal à la requête près, 216 contre 217) : coût moyen réel d'environ 0,091 USD la question au lieu de 0,079. Lenteur : 91 % de ce que le modèle produit est de la réflexion que l'élève ne voit pas ; 3 allers-retours par question en général (deux recherches de 10 s, une rédaction de 27 s), le reste du moteur environ 1 s ; 56 s sans incident, 175 s avec un passage sur le secours. Secours : Mistral n'a jamais refusé une demande, il s'est tu 15 s ou a écrit trop lentement (22 appels sur 231). Limite du compte Mistral : 32 millions de jetons par minute pour le modèle de Claire, 200 fois au-dessus du pic du test : notre trafic n'est pas en cause. Élèves en même temps : pas établi que ça ait gêné (2 séances à la fois, pannes aussi avec une seule question en cours). Les 6 questions larges à plusieurs volets ont toutes dépassé 3 minutes, 4 ont été coupées. Facture Mistral de la soirée : 7,97 EUR, dont environ 4,73 pour le moteur et 3,25 pour les élèves joués. Décision : pas de test payant de charge (11 à 22 USD pour voir un effet, et il mesurerait surtout l'irrégularité de Mistral) ; on suit en prod la part d'appels muets ou lents. À trancher par Matteo : le premier levier (questions larges, moins d'allers-retours, Scaleway en principal, échéance plus longue). À régler par Matteo : Scaleway affiche un paiement échoué sur la facture de novembre (15,73 EUR), or c'est le secours de Claire."
+  },
+  {
+    "date": "2026-12-02",
     "titre": "Pack Mon Master en vente : 20 €, accès jusqu'au 30 août 2027",
     "statut": "acte",
     "qui": "Matteo (prix et date 16250 et 16261, conditions de vente 16277, autorisation Stripe 16313, go d'ouverture 16340), Jarvis, Claudette 2",

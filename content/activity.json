@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-02T15:08:24Z",
+ "genere_le": "2026-12-02T19:41:52Z",
  "prs": [
   {
    "mergedAt": null,
@@ -32,6 +32,22 @@
    "title": "feat(pont-seance): outil de séance simulée sur le vrai chemin du site",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/198",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-12-02T19:38:01Z",
+   "number": 380,
+   "state": "MERGED",
+   "title": "docs(results): lot 2 étape 1, lecture gratuite du journal du 01/12",
+   "url": "https://github.com/matjussu/OrientAI/pull/380",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-12-02T15:27:40Z",
+   "number": 379,
+   "state": "MERGED",
+   "title": "docs(backlog) : fin du lot 1 du site, B810, B814, B816 fermés, B817 et B818 ouverts",
+   "url": "https://github.com/matjussu/OrientAI/pull/379",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-12-02T15:05:39Z",
@@ -223,22 +239,6 @@
    "state": "MERGED",
    "title": "docs(b589): rapport de prod du 25/11, témoins verts",
    "url": "https://github.com/matjussu/OrientAI/pull/357",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-11-24T22:58:34Z",
-   "number": 355,
-   "state": "MERGED",
-   "title": "feat(b589): part réservée aux fiches d'école sous une recherche tronquée",
-   "url": "https://github.com/matjussu/OrientAI/pull/355",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-11-24T16:53:59Z",
-   "number": 354,
-   "state": "MERGED",
-   "title": "docs(fiches-justes): rapport de prod du 24/11 et backlog",
-   "url": "https://github.com/matjussu/OrientAI/pull/354",
    "repo": "OrientAI"
   },
   {
