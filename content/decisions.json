@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-03",
+    "titre": "Quand Mistral cale, Claire lui redemande une fois avant de passer sur le secours : c'est allumé en prod",
+    "statut": "acte",
+    "qui": "Matteo (16379, 16401, 16414), Claudette 2, Jarvis",
+    "pourquoi": "Le 01/12, 22 appels sur 231 ont vu Mistral se taire ou écrire trop lentement ; chaque passage sur le secours Scaleway a coûté environ 20 s et doublé le coût du tour (175 s en médiane avec bascule contre 56 s sans, moteur #380). Matteo a décidé le 02/12 de relancer Mistral une fois avant de basculer (conception moteur #381). Codé le 03/12 par Claudette 2 (moteur #384, 33 tests, fusionné à 08h35), derrière l'interrupteur ORIENTIA_CERVEAU_RELANCE. Matteo a demandé de l'allumer tout de suite : fait à 08h41, la prod affiche relance = 1 sur /health à 08h46, aucune anomalie, même version du code de réponse (src_v2_sha b7c935009469). Ce qui n'est pas établi : que Mistral reparte quand on le relance aussitôt. Le gain attendu (175 s vers 150 s sur les tours à incident) est une estimation sur le papier ; le journal note désormais chaque relance et son issue, la mesure viendra du premier épisode de pannes. Retour arrière : retirer la variable. Le même matin, la recherche de vitesse est close : la version « GLM cherche, Flash écrit » relue sur le banc du 03/11 n'est pas retenue (elle écrit moins juste), et une recherche externe sur les pratiques des autres équipes (ref/recherche-vitesse-2026-12-03/RAPPORT.md) n'a rien donné de convaincant aux yeux de Matteo (16405) : avec GLM, une réponse sûre prend environ une minute."
+  },
+  {
     "date": "2026-12-02",
     "titre": "Vitesse : le petit modèle rapide ne choisit pas les bonnes recherches, la piste est arrêtée",
     "statut": "acte",

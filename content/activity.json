@@ -1,14 +1,6 @@
 {
- "genere_le": "2026-12-02T22:19:18Z",
+ "genere_le": "2026-12-03T07:44:04Z",
  "prs": [
-  {
-   "mergedAt": null,
-   "number": 383,
-   "state": "OPEN",
-   "title": "docs(vitesse): sonde du chercheur rapide, S1 en échec, option D arrêtée",
-   "url": "https://github.com/matjussu/OrientAI/pull/383",
-   "repo": "OrientAI"
-  },
   {
    "mergedAt": null,
    "number": 370,
@@ -40,6 +32,22 @@
    "title": "feat(pont-seance): outil de séance simulée sur le vrai chemin du site",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/198",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-12-03T07:35:57Z",
+   "number": 384,
+   "state": "MERGED",
+   "title": "feat(cerveau): relancer Mistral une fois avant de basculer (lot 2, interrupteur éteint)",
+   "url": "https://github.com/matjussu/OrientAI/pull/384",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-12-03T07:15:26Z",
+   "number": 383,
+   "state": "MERGED",
+   "title": "docs(vitesse): sonde du chercheur rapide, S1 en échec, option D arrêtée",
+   "url": "https://github.com/matjussu/OrientAI/pull/383",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-12-02T22:14:13Z",
@@ -231,14 +239,6 @@
    "state": "MERGED",
    "title": "docs(backlog): état réel de B570 à B572, B720 ajouté",
    "url": "https://github.com/matjussu/OrientAI/pull/360",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-11-25T08:21:03Z",
-   "number": 359,
-   "state": "MERGED",
-   "title": "docs(backlog): B685, B688 et B683 à l'état réel du 25/11",
-   "url": "https://github.com/matjussu/OrientAI/pull/359",
    "repo": "OrientAI"
   },
   {
