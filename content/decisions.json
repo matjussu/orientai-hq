@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-03",
+    "titre": "Vérité des réponses : les chiffres de Claire sont justes, et le taux d'emploi se dira de la même façon partout",
+    "statut": "acte",
+    "qui": "Matteo (16420, 16427), Claudette 2, Jarvis",
+    "pourquoi": "Lot 3 lancé le 03/12 sur les séances d'élèves joués du 01/12 (rapport moteur #385, docs/verite/lot3-seances-01-12/RAPPORT.md, fusionné le 03/12, aucune dépense, aucun code). 20 chiffres sur lesquels un élève a pris une décision, tirés par une règle écrite avant tout contrôle, ont été vérifiés contre la base et la source officielle : 18 justes, 0 faux, 2 invérifiables (des compteurs dits dans les phrases d'attente). Les 9 contradictions relevées par les grilles ont été rejouées sur le moteur servi ce soir-là : aucune ne vient des données, 4 viennent de notre code, 5 du modèle. La plus trompeuse : pour les mêmes diplômés, la fiche du site affiche le taux d'emploi de ceux qui ont arrêté leurs études (59 %) et la conversation la part de tous les diplômés suivis (18 %). Matteo tranche (16427) : les deux chiffres toujours ensemble, la même phrase sur la fiche et dans la conversation (par exemple « 59 % de ceux qui arrêtent leurs études sont en emploi ; 7 sur 10 poursuivent »). Cela complète son choix du 18/11 pour la conversation. Trois corrections sont proposées, par le code et non par des consignes : un seul calcul et une seule définition par chiffre partout ; le contenu de « Ma liste » écrit par le site et plus par le modèle ; un comptage automatique des mots de pari (« vœu sûr », « filet ») et des fautes. Ce qui n'est pas fait : 7 autres remarques des grilles n'ont pas été rejouées, et ce que Claire consulte à chaque question n'est pas encore journalisé. L'ordre des corrections reste à décider."
+  },
+  {
+    "date": "2026-12-03",
     "titre": "Quand Mistral cale, Claire lui redemande une fois avant de passer sur le secours : c'est allumé en prod",
     "statut": "acte",
     "qui": "Matteo (16379, 16401, 16414), Claudette 2, Jarvis",

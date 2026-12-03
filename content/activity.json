@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-03T07:44:04Z",
+ "genere_le": "2026-12-03T08:48:09Z",
  "prs": [
   {
    "mergedAt": null,
@@ -32,6 +32,14 @@
    "title": "feat(pont-seance): outil de séance simulée sur le vrai chemin du site",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/198",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-12-03T08:47:18Z",
+   "number": 385,
+   "state": "MERGED",
+   "title": "docs(verite): lot 3, la vérité des réponses des séances du 01/12",
+   "url": "https://github.com/matjussu/OrientAI/pull/385",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-12-03T07:35:57Z",
@@ -231,14 +239,6 @@
    "state": "MERGED",
    "title": "fix: chemins rangés du 28/11, référence absente jamais muette, garde de version au démarrage local",
    "url": "https://github.com/matjussu/OrientAI/pull/361",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-11-25T08:22:41Z",
-   "number": 360,
-   "state": "MERGED",
-   "title": "docs(backlog): état réel de B570 à B572, B720 ajouté",
-   "url": "https://github.com/matjussu/OrientAI/pull/360",
    "repo": "OrientAI"
   },
   {
