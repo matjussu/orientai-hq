@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-03",
+    "titre": "La relance de Mistral est éteinte après son premier cas réel, et le journal garde désormais ce que Claire consulte",
+    "statut": "acte",
+    "qui": "Matteo (16429, 16441, 16445, 16450), Claudette 1 et 2, Jarvis",
+    "pourquoi": "Depuis le 03/12 à 10h11 (moteur #386), chaque question laisse dans le journal du moteur les outils que Claire a appelés, leurs réglages, les formations rendues et l'état de Ma liste, sans le texte de la question ni le profil. Une question de contrôle posée en prod le même matin (8 centimes, pièces dans ref/controle-trace-2026-12-03/) a montré que la trace se relit en entier (14 appels). Elle a aussi montré deux choses. D'abord la ville restait lisible dans un cas et masquée dans les autres : Matteo décide de la garder dans les recherches, partout pareil, parce qu'elle sert à refaire une recherche à l'identique ; la page de confidentialité du site recevra une précision, à valider par lui. Ensuite la réponse a été coupée à 210 s : Mistral a écrit trop lentement (76 s), la relance allumée le matin même a été trop lente aussi (84 s), et il n'est resté que 5 s au secours. C'est le premier cas réel de relance, un seul, mais il montre qu'une relance ratée sur un Mistral lent coûte bien plus que les 15 s estimées. Matteo décide de l'éteindre tout de suite (fait à 10h43, vérifié sur /health) et de la corriger avant de la rallumer : relancer seulement quand Mistral se tait, et jamais s'il ne reste pas au secours de quoi écrire (ordre en cours chez Claudette 1)."
+  },
+  {
+    "date": "2026-12-03",
     "titre": "Vérité des réponses : les chiffres de Claire sont justes, et le taux d'emploi se dira de la même façon partout",
     "statut": "acte",
     "qui": "Matteo (16420, 16427), Claudette 2, Jarvis",

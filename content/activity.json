@@ -1,6 +1,14 @@
 {
- "genere_le": "2026-12-03T08:48:09Z",
+ "genere_le": "2026-12-03T09:58:19Z",
  "prs": [
+  {
+   "mergedAt": null,
+   "number": 387,
+   "state": "OPEN",
+   "title": "docs(verite): M1, phrases a valider par Matteo avant le code",
+   "url": "https://github.com/matjussu/OrientAI/pull/387",
+   "repo": "OrientAI"
+  },
   {
    "mergedAt": null,
    "number": 370,
@@ -19,19 +27,19 @@
   },
   {
    "mergedAt": null,
-   "number": 362,
-   "state": "CLOSED",
-   "title": "feat(b733): nom Parcoursup des programmes d'une même école (base neuve 9956b97769a3)",
-   "url": "https://github.com/matjussu/OrientAI/pull/362",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": null,
    "number": 198,
    "state": "OPEN",
    "title": "feat(pont-seance): outil de séance simulée sur le vrai chemin du site",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/198",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-12-03T09:11:22Z",
+   "number": 386,
+   "state": "MERGED",
+   "title": "feat(journal): trace des appels d'outils de chaque tour (B844, B846)",
+   "url": "https://github.com/matjussu/OrientAI/pull/386",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-12-03T08:47:18Z",
@@ -231,14 +239,6 @@
    "state": "MERGED",
    "title": "train(2026-12-01): B733, B722, B763, B704, B725, B724, B743 (base 9956b97769a3)",
    "url": "https://github.com/matjussu/OrientAI/pull/364",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-11-28T22:40:09Z",
-   "number": 361,
-   "state": "MERGED",
-   "title": "fix: chemins rangés du 28/11, référence absente jamais muette, garde de version au démarrage local",
-   "url": "https://github.com/matjussu/OrientAI/pull/361",
    "repo": "OrientAI"
   },
   {
