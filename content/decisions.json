@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-05",
+    "titre": "Une seule phrase pour le taux d'emploi partout, et la relance de Mistral corrigée reste éteinte",
+    "statut": "acte",
+    "qui": "Matteo (16456, 16480), Claudette 1 et 2, Jarvis",
+    "pourquoi": "Le 01/12, un élève joué a vu « 59 % en emploi » sur la fiche d'un BUT et lu « 18 % » dans la réponse de Claire. Les deux venaient de la même source et du même groupe de 141 diplômés : 26 en emploi sur les 44 qui ont arrêté leurs études (59 %), ou 26 sur les 141 (18 %). Matteo valide le 03/12 une phrase unique, écrite par le code et identique sur la fiche et dans ce que Claire reçoit : « 59 % de ceux qui arrêtent leurs études sont en emploi ; 7 sur 10 poursuivent », suivie des effectifs et du périmètre. La moyenne nationale de la mention passe à la même forme, et l'apprentissage et les concours ont aussi leur phrase. Le code est prêt (moteur #390, 7 108 tests verts), pas encore en ligne ; le site suivra. Le journal du moteur garde désormais la ville des recherches, partout pareil (#389, en ligne le 05/12). La relance de Mistral a été corrigée (#388) : elle ne retente que sur un silence et seulement s'il reste 89 secondes au secours ; Matteo décide de la fusionner éteinte et de faire mesurer à part, sur les journaux, s'il faut vraiment quitter Mistral quand il est seulement lent."
+  },
+  {
     "date": "2026-12-03",
     "titre": "La relance de Mistral est éteinte après son premier cas réel, et le journal garde désormais ce que Claire consulte",
     "statut": "acte",

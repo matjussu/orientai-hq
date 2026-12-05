@@ -1,12 +1,20 @@
 {
- "genere_le": "2026-12-03T09:58:19Z",
+ "genere_le": "2026-12-05T10:03:00Z",
  "prs": [
   {
    "mergedAt": null,
-   "number": 387,
+   "number": 390,
    "state": "OPEN",
-   "title": "docs(verite): M1, phrases a valider par Matteo avant le code",
-   "url": "https://github.com/matjussu/OrientAI/pull/387",
+   "title": "feat(moteur): M1, phrases d'insertion et d'apprentissage écrites une fois, mêmes mots pour Claire et le site (la fusion met en prod)",
+   "url": "https://github.com/matjussu/OrientAI/pull/390",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": null,
+   "number": 388,
+   "state": "OPEN",
+   "title": "fix(cerveau): relance sur silence seulement, réserve de 89 s au secours",
+   "url": "https://github.com/matjussu/OrientAI/pull/388",
    "repo": "OrientAI"
   },
   {
@@ -19,19 +27,27 @@
   },
   {
    "mergedAt": null,
-   "number": 363,
-   "state": "CLOSED",
-   "title": "B722 : liste de chercher_formations rangée par places (R1)",
-   "url": "https://github.com/matjussu/OrientAI/pull/363",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": null,
    "number": 198,
    "state": "OPEN",
    "title": "feat(pont-seance): outil de séance simulée sur le vrai chemin du site",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/198",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-12-05T09:57:17Z",
+   "number": 389,
+   "state": "MERGED",
+   "title": "fix(trace): les lieux des recherches gardés en clair, pres_de même forme en chaîne ou en objet",
+   "url": "https://github.com/matjussu/OrientAI/pull/389",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-12-03T10:23:16Z",
+   "number": 387,
+   "state": "MERGED",
+   "title": "docs(verite): M1, phrases a valider par Matteo avant le code",
+   "url": "https://github.com/matjussu/OrientAI/pull/387",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-12-03T09:11:22Z",
@@ -223,22 +239,6 @@
    "state": "MERGED",
    "title": "fix(metiers): metiers plantait en prod sur une fiche (inclusion.csv absent de l'image) + contrôle fichiers lus vs image",
    "url": "https://github.com/matjussu/OrientAI/pull/368",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-11-30T12:50:04Z",
-   "number": 365,
-   "state": "MERGED",
-   "title": "docs(prod): témoins du train du 01/12 en prod, statut, B748",
-   "url": "https://github.com/matjussu/OrientAI/pull/365",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-11-30T12:35:47Z",
-   "number": 364,
-   "state": "MERGED",
-   "title": "train(2026-12-01): B733, B722, B763, B704, B725, B724, B743 (base 9956b97769a3)",
-   "url": "https://github.com/matjussu/OrientAI/pull/364",
    "repo": "OrientAI"
   },
   {
