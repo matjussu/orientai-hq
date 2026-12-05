@@ -1,20 +1,20 @@
 {
- "genere_le": "2026-12-05T11:05:09Z",
+ "genere_le": "2026-12-05T13:51:46Z",
  "prs": [
+  {
+   "mergedAt": null,
+   "number": 392,
+   "state": "OPEN",
+   "title": "fix(cerveau): seuil de lenteur de Mistral à 10 jetons/s, réglages du 05/12 (B855) - la fusion redéploie",
+   "url": "https://github.com/matjussu/OrientAI/pull/392",
+   "repo": "OrientAI"
+  },
   {
    "mergedAt": null,
    "number": 391,
    "state": "OPEN",
    "title": "docs(fiabilite): rester chez Mistral quand il est lent, mesure et règles plus douces",
    "url": "https://github.com/matjussu/OrientAI/pull/391",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": null,
-   "number": 390,
-   "state": "OPEN",
-   "title": "feat(moteur): M1, phrases d'insertion et d'apprentissage écrites une fois, mêmes mots pour Claire et le site (la fusion met en prod)",
-   "url": "https://github.com/matjussu/OrientAI/pull/390",
    "repo": "OrientAI"
   },
   {
@@ -32,6 +32,14 @@
    "title": "feat(pont-seance): outil de séance simulée sur le vrai chemin du site",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/198",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-12-05T12:38:52Z",
+   "number": 390,
+   "state": "MERGED",
+   "title": "feat(moteur): M1, phrases d'insertion et d'apprentissage écrites une fois, mêmes mots pour Claire et le site (la fusion met en prod)",
+   "url": "https://github.com/matjussu/OrientAI/pull/390",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-12-05T10:08:20Z",
@@ -215,14 +223,6 @@
    "state": "MERGED",
    "title": "Train « vérité » en prod : variante b, consigne v12 validée, définition simple de « formation sélective » (v2x)",
    "url": "https://github.com/matjussu/OrientAI/pull/371",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-12-01T07:55:36Z",
-   "number": 367,
-   "state": "MERGED",
-   "title": "docs(couverture): carte de couverture v1 (remesure du 30/11)",
-   "url": "https://github.com/matjussu/OrientAI/pull/367",
    "repo": "OrientAI"
   },
   {
