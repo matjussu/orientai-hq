@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-05T13:51:46Z",
+ "genere_le": "2026-12-05T14:30:22Z",
  "prs": [
   {
    "mergedAt": null,
@@ -7,14 +7,6 @@
    "state": "OPEN",
    "title": "fix(cerveau): seuil de lenteur de Mistral à 10 jetons/s, réglages du 05/12 (B855) - la fusion redéploie",
    "url": "https://github.com/matjussu/OrientAI/pull/392",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": null,
-   "number": 391,
-   "state": "OPEN",
-   "title": "docs(fiabilite): rester chez Mistral quand il est lent, mesure et règles plus douces",
-   "url": "https://github.com/matjussu/OrientAI/pull/391",
    "repo": "OrientAI"
   },
   {
@@ -32,6 +24,14 @@
    "title": "feat(pont-seance): outil de séance simulée sur le vrai chemin du site",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/198",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-12-05T14:00:54Z",
+   "number": 391,
+   "state": "MERGED",
+   "title": "docs(fiabilite): rester chez Mistral quand il est lent, mesure et règles plus douces",
+   "url": "https://github.com/matjussu/OrientAI/pull/391",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-12-05T12:38:52Z",
