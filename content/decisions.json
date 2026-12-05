@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-05",
+    "titre": "Mistral reste le chemin normal : relance rallumée sur les silences, et on ne le quittera plus quand il est seulement lent",
+    "statut": "acte",
+    "qui": "Matteo (16476, 16498), Claudette 1, Jarvis",
+    "pourquoi": "Matteo trouvait qu'on passait trop souvent par le secours. La mesure du 05/12, faite gratuitement sur les journaux (94 questions de prod, dont 82 le 01/12), montre que 23 sont passées par le secours : 16 parce que Mistral s'est tu, 7 parce qu'il était lent. Sur les 7 lenteurs, 4 fois Mistral écrivait encore correctement, et le secours n'a répondu que 3 fois sur 7. Deux décisions. La relance corrigée (moteur #388) est rallumée le 05/12 à 12h02 : quand Mistral se tait, on le retente une fois avant le secours, seulement s'il reste ensuite 89 secondes au secours. Et le seuil de lenteur passera de 20 à 10 jetons par seconde (ordre en cours chez Claudette 1), pour ne quitter qu'un Mistral qui se traîne vraiment. Trois réserves dites à Matteo : aucune relance n'a encore été vue repartir, tout repose sur la seule journée du 01/12, et cela ne règle pas la vitesse elle-même."
+  },
+  {
+    "date": "2026-12-05",
     "titre": "Une seule phrase pour le taux d'emploi partout, et la relance de Mistral corrigée reste éteinte",
     "statut": "acte",
     "qui": "Matteo (16456, 16480), Claudette 1 et 2, Jarvis",

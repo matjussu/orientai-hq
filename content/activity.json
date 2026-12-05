@@ -1,20 +1,20 @@
 {
- "genere_le": "2026-12-05T10:03:00Z",
+ "genere_le": "2026-12-05T11:05:09Z",
  "prs": [
+  {
+   "mergedAt": null,
+   "number": 391,
+   "state": "OPEN",
+   "title": "docs(fiabilite): rester chez Mistral quand il est lent, mesure et règles plus douces",
+   "url": "https://github.com/matjussu/OrientAI/pull/391",
+   "repo": "OrientAI"
+  },
   {
    "mergedAt": null,
    "number": 390,
    "state": "OPEN",
    "title": "feat(moteur): M1, phrases d'insertion et d'apprentissage écrites une fois, mêmes mots pour Claire et le site (la fusion met en prod)",
    "url": "https://github.com/matjussu/OrientAI/pull/390",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": null,
-   "number": 388,
-   "state": "OPEN",
-   "title": "fix(cerveau): relance sur silence seulement, réserve de 89 s au secours",
-   "url": "https://github.com/matjussu/OrientAI/pull/388",
    "repo": "OrientAI"
   },
   {
@@ -32,6 +32,14 @@
    "title": "feat(pont-seance): outil de séance simulée sur le vrai chemin du site",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/198",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-12-05T10:08:20Z",
+   "number": 388,
+   "state": "MERGED",
+   "title": "fix(cerveau): relance sur silence seulement, réserve de 89 s au secours",
+   "url": "https://github.com/matjussu/OrientAI/pull/388",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-12-05T09:57:17Z",
@@ -223,14 +231,6 @@
    "state": "MERGED",
    "title": "docs(prod): témoins du correctif métiers en prod (B749)",
    "url": "https://github.com/matjussu/OrientAI/pull/369",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-12-01T07:55:08Z",
-   "number": 366,
-   "state": "MERGED",
-   "title": "docs(backlog): famille et statut sur chaque item (F1 à F4), sommaire en tête",
-   "url": "https://github.com/matjussu/OrientAI/pull/366",
    "repo": "OrientAI"
   },
   {
