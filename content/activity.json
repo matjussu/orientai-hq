@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-05T14:58:33Z",
+ "genere_le": "2026-12-06T09:57:07Z",
  "prs": [
   {
    "mergedAt": null,
@@ -11,11 +11,35 @@
   },
   {
    "mergedAt": null,
+   "number": 202,
+   "state": "OPEN",
+   "title": "feat(clairiere): la fiche affiche les phrases du moteur (M1, insertion, apprentissage, badge)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/202",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": null,
    "number": 198,
    "state": "OPEN",
    "title": "feat(pont-seance): outil de séance simulée sur le vrai chemin du site",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/198",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-12-06T09:53:57Z",
+   "number": 203,
+   "state": "MERGED",
+   "title": "fix(comptes): le parent qui paie est prévenu de la fin d'abonnement (job comptes rouge) - la fusion met en ligne",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/203",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-12-06T09:53:40Z",
+   "number": 393,
+   "state": "MERGED",
+   "title": "docs(backlog): M1 branché sur la fiche du site (B832 à B834), B857 ouvert",
+   "url": "https://github.com/matjussu/OrientAI/pull/393",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-12-05T14:53:17Z",
@@ -234,14 +258,6 @@
    "repo": "OrientAI"
   },
   {
-   "mergedAt": "2026-11-30T18:22:53Z",
-   "number": 368,
-   "state": "MERGED",
-   "title": "fix(metiers): metiers plantait en prod sur une fiche (inclusion.csv absent de l'image) + contrôle fichiers lus vs image",
-   "url": "https://github.com/matjussu/OrientAI/pull/368",
-   "repo": "OrientAI"
-  },
-  {
    "mergedAt": "2026-11-24T16:45:11Z",
    "number": 196,
    "state": "MERGED",
@@ -383,22 +399,6 @@
    "state": "MERGED",
    "title": "Avis v2 accepté et soldé comme un v1, contrat v2 reporté et vecteurs rejoués (ordre 2026-11-12-1325)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/180",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-11-12T13:35:07Z",
-   "number": 178,
-   "state": "MERGED",
-   "title": "Case « Aider à améliorer Claire » écrite en base, majeur coché d'avance, 15-17 ans vide (ordre 2026-11-12-1325, lot 0)",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/178",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-11-12T06:40:43Z",
-   "number": 177,
-   "state": "MERGED",
-   "title": "fix(clairiere): pires cas break-ui, casses 3 à 14 et décisions D1 à D7 (ordre 2026-11-11-2131)",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/177",
    "repo": "OrientAI_Platform"
   }
  ]
