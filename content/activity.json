@@ -1,22 +1,6 @@
 {
- "genere_le": "2026-12-10T16:47:13Z",
+ "genere_le": "2026-12-10T19:44:42Z",
  "prs": [
-  {
-   "mergedAt": null,
-   "number": 394,
-   "state": "OPEN",
-   "title": "docs(m1-bts): phrases d'insertion des BTS, conception à valider (B857, B858, B859)",
-   "url": "https://github.com/matjussu/OrientAI/pull/394",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": null,
-   "number": 370,
-   "state": "CLOSED",
-   "title": "feat(consigne): consigne v12 et résumé B418, version v2x (PROPOSITION, ne pas fusionner)",
-   "url": "https://github.com/matjussu/OrientAI/pull/370",
-   "repo": "OrientAI"
-  },
   {
    "mergedAt": null,
    "number": 198,
@@ -24,6 +8,30 @@
    "title": "feat(pont-seance): outil de séance simulée sur le vrai chemin du site",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/198",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-12-10T19:27:33Z",
+   "number": 204,
+   "state": "MERGED",
+   "title": "feat(fiche): phrases d'insertion des BTS, une ou plusieurs séries (à fusionner après le moteur #394)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/204",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-12-10T19:27:25Z",
+   "number": 395,
+   "state": "MERGED",
+   "title": "docs: BTS à deux séries, lecture des codes, textes proposés ; backlog (B832-B834, B857-B859 fermés, B860) - documents seuls",
+   "url": "https://github.com/matjussu/OrientAI/pull/395",
+   "repo": "OrientAI"
+  },
+  {
+   "mergedAt": "2026-12-10T18:57:49Z",
+   "number": 394,
+   "state": "MERGED",
+   "title": "feat(moteur): M1 pour les BTS, phrases InserJeunes, mêmes lignes pour Claire et le site (B857, B858, B859) - LA FUSION MET EN PROD",
+   "url": "https://github.com/matjussu/OrientAI/pull/394",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-12-06T10:11:58Z",
@@ -383,14 +391,6 @@
    "state": "MERGED",
    "title": "Comptage des tours et des signalements, sans lien vers personne, derrière CLAIRIERE_COMPTAGE (ordre 2026-11-12-1325, lot 1)",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/181",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-11-12T15:42:02Z",
-   "number": 179,
-   "state": "MERGED",
-   "title": "Case « Aider à améliorer Claire » : libellé seul et « En savoir plus » vers la politique (décision de Matteo 15229)",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/179",
    "repo": "OrientAI_Platform"
   },
   {
