@@ -1,6 +1,14 @@
 {
- "genere_le": "2026-12-06T09:57:07Z",
+ "genere_le": "2026-12-10T16:47:13Z",
  "prs": [
+  {
+   "mergedAt": null,
+   "number": 394,
+   "state": "OPEN",
+   "title": "docs(m1-bts): phrases d'insertion des BTS, conception à valider (B857, B858, B859)",
+   "url": "https://github.com/matjussu/OrientAI/pull/394",
+   "repo": "OrientAI"
+  },
   {
    "mergedAt": null,
    "number": 370,
@@ -11,18 +19,18 @@
   },
   {
    "mergedAt": null,
-   "number": 202,
-   "state": "OPEN",
-   "title": "feat(clairiere): la fiche affiche les phrases du moteur (M1, insertion, apprentissage, badge)",
-   "url": "https://github.com/matjussu/OrientAI_Platform/pull/202",
-   "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": null,
    "number": 198,
    "state": "OPEN",
    "title": "feat(pont-seance): outil de séance simulée sur le vrai chemin du site",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/198",
+   "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-12-06T10:11:58Z",
+   "number": 202,
+   "state": "MERGED",
+   "title": "feat(clairiere): la fiche affiche les phrases du moteur (M1, insertion, apprentissage, badge)",
+   "url": "https://github.com/matjussu/OrientAI_Platform/pull/202",
    "repo": "OrientAI_Platform"
   },
   {
@@ -247,14 +255,6 @@
    "state": "MERGED",
    "title": "Train « vérité » en prod : variante b, consigne v12 validée, définition simple de « formation sélective » (v2x)",
    "url": "https://github.com/matjussu/OrientAI/pull/371",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-12-01T07:55:20Z",
-   "number": 369,
-   "state": "MERGED",
-   "title": "docs(prod): témoins du correctif métiers en prod (B749)",
-   "url": "https://github.com/matjussu/OrientAI/pull/369",
    "repo": "OrientAI"
   },
   {
