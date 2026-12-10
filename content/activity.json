@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-10T19:44:42Z",
+ "genere_le": "2026-12-10T22:17:17Z",
  "prs": [
   {
    "mergedAt": null,
@@ -8,6 +8,14 @@
    "title": "feat(pont-seance): outil de séance simulée sur le vrai chemin du site",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/198",
    "repo": "OrientAI_Platform"
+  },
+  {
+   "mergedAt": "2026-12-10T22:11:29Z",
+   "number": 396,
+   "state": "MERGED",
+   "title": "feat(moteur): BTS à deux séries nommées (B860) - LA FUSION MET EN PROD",
+   "url": "https://github.com/matjussu/OrientAI/pull/396",
+   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-12-10T19:27:33Z",
@@ -256,14 +264,6 @@
    "title": "fix(clairiere): le taux d'accès sans le raccourci « ont reçu une proposition »",
    "url": "https://github.com/matjussu/OrientAI_Platform/pull/197",
    "repo": "OrientAI_Platform"
-  },
-  {
-   "mergedAt": "2026-12-01T08:01:18Z",
-   "number": 371,
-   "state": "MERGED",
-   "title": "Train « vérité » en prod : variante b, consigne v12 validée, définition simple de « formation sélective » (v2x)",
-   "url": "https://github.com/matjussu/OrientAI/pull/371",
-   "repo": "OrientAI"
   },
   {
    "mergedAt": "2026-11-24T16:45:11Z",
