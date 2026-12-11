@@ -1,6 +1,14 @@
 {
- "genere_le": "2026-12-10T22:17:17Z",
+ "genere_le": "2026-12-11T09:27:35Z",
  "prs": [
+  {
+   "mergedAt": null,
+   "number": 397,
+   "state": "OPEN",
+   "title": "docs(backlog): clôture du lot BTS, B860 fermé, état de reprise (documents seuls, ne redéploie pas)",
+   "url": "https://github.com/matjussu/OrientAI/pull/397",
+   "repo": "OrientAI"
+  },
   {
    "mergedAt": null,
    "number": 198,
@@ -239,14 +247,6 @@
    "state": "MERGED",
    "title": "docs(backlog): train vérité en prod (#371), items fermés, B800, ce qui reste en F1",
    "url": "https://github.com/matjussu/OrientAI/pull/373",
-   "repo": "OrientAI"
-  },
-  {
-   "mergedAt": "2026-12-01T10:48:05Z",
-   "number": 372,
-   "state": "MERGED",
-   "title": "docs(prod): traces de la mise en prod du train vérité (01/12) et statut",
-   "url": "https://github.com/matjussu/OrientAI/pull/372",
    "repo": "OrientAI"
   },
   {
